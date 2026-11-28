@@ -1,0 +1,128 @@
+name: v27 spec #4 — tax-loss reversal read (guarded)
+
+# ⚠️ TWO MODES, BOTH ONLY BY HAND.
+#   check  verifies the book and panel against the registry fingerprints and
+#          asks the Referee whether it WOULD authorise. No price, no return,
+#          no K. Safe to run any time.
+#   read   fetches prices, evaluates all nine criteria of tax_loss_reversal_v1,
+#          and SPENDS ONE OF K=5 (read 4/5). Anti-deferral makes it permanent.
+#
+# `read` needs the fingerprints to match, the Referee's authorisation AND
+# confirm_read=true. The research bot (research_bot.yml) is deliberately unable
+# to compute a return; this workflow is the only place that can, and a push can
+# only ever run its validator.
+#
+# The result is uploaded as an artifact. Recording it in
+# data/registry/specifications.json is the operator's commit.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check (free) or read (SPENDS ONE OF K=5, permanent)'
+        type: choice
+        options: [check, read]
+        default: check
+      confirm_read:
+        description: 'Second switch. Required for mode=read. Leave false unless you mean it.'
+        type: boolean
+        default: false
+      book_run_id:
+        description: 'Run id holding the v27-spec4-tax-loss-book artifact (the declared one)'
+        type: string
+        default: '42977153884'
+  push:
+    branches:
+      - 'master'
+      - 'v27/**'
+      - 'v28/**'
+      - 'v29/**'
+      - 'agent/**'
+    paths:
+      - 'run_tax_loss_read.py'
+      - 'validate_tax_loss_read.py'
+      - 'rehearse_tax_loss_availability.py'
+      - 'qt/calendar_time.py'
+      - 'qt/wrc.py'
+      - 'qt/guards.py'
+      - 'qt/referee.py'
+      - 'data/registry/specifications.json'
+      - '.github/workflows/run_tax_loss_read.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps (no yfinance, no requests — the suite cannot reach a price)
+        run: pip install "numpy<2.4" pandas
+      - name: Compile check
+        run: python -m py_compile run_tax_loss_read.py validate_tax_loss_read.py
+      - name: Validate the read on synthetic prices
+        run: python validate_tax_loss_read.py
+      - name: Assert nothing under data/ changed
+        if: always()
+        run: |
+          set -u
+          if ! git diff --quiet -- data/ 2>/dev/null; then
+            echo "::error::validation modified data/ — it must be read-only"
+            git --no-pager diff --stat -- data/
+            exit 1
+          fi
+
+  run:
+    needs: validate
+    # Double gate: a dispatch, and nothing else. mode/confirm_read decide the rest.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      actions: read        # to download the declared book artifact
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: pip install "numpy<2.4" pandas "yfinance>=0.2.40,<2"
+      - name: Fetch the declared book
+        uses: actions/download-artifact@v4
+        with:
+          name: v27-spec4-tax-loss-book
+          path: data/events
+          run-id: ${{ inputs.book_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Run
+        env:
+          QT_TL_MODE: ${{ inputs.mode }}
+          QT_TL_CONFIRM_READ: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'read' && inputs.confirm_read) && '1' || '0' }}
+        run: |
+          set -u
+          echo "mode=$QT_TL_MODE confirm=$QT_TL_CONFIRM_READ book_run=${{ inputs.book_run_id }}"
+          python run_tax_loss_read.py
+      - name: Guard — registry and frozen inputs untouched
+        if: always()
+        run: |
+          set -u
+          for f in data/registry/specifications.json data/registry/v29_specifications.json \
+                   data/universe/v29_universe_pit.csv; do
+            if ! git diff --quiet -- "$f" 2>/dev/null; then
+              echo "::error::$f is frozen and was modified"; exit 1
+            fi
+          done
+          echo "OK — registry and frozen inputs untouched."
+      - name: Upload the read
+        if: inputs.mode == 'read'
+        uses: actions/upload-artifact@v4
+        with:
+          name: v27-spec4-tax-loss-read
+          path: data/events/tax_loss_read_v1.json
+          if-no-files-found: error
