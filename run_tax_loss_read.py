@@ -18,9 +18,17 @@ criteria in docs/V27_SPEC4_TAX_LOSS_REVERSAL.md §⑤ and §⑧.
                     afterwards reopens it.
 
 `read` requires, IN THIS ORDER: both fingerprints matching (exit 5), the
-Referee's authorisation (exit 3), and QT_TL_CONFIRM_READ=1 (exit 4). Inputs
-are checked BEFORE the Referee so a substituted file can never cost a slot,
-and nothing is fetched until all three have passed.
+Referee's authorisation (exit 3), QT_TL_CONFIRM_READ=1 (exit 4), and committed
+code -- from master when in GitHub Actions (exit 8). Inputs are checked BEFORE
+the Referee so a substituted file can never cost a slot, and nothing is
+fetched until all of these have passed. After the fetch, a single book ticker
+or the benchmark without prices refuses the read before any return is
+computed (exit 7).
+
+Revised 2026-11-28 after the integrity review, before any read: buy-and-hold
+book (B1), the declared mean/median rule (B2), fetch coverage (B3), criterion
+2 per live session (S1), stale exits (S2), position counts (S3), provenance
+and price snapshot (S4), and the criterion 8 sensitivity note (S5).
 
 The arithmetic lives in `measure()`, which takes prices as an argument and
 fetches nothing, so validate_tax_loss_read.py can prove it on synthetic
@@ -61,6 +69,9 @@ REGISTRY = os.environ.get("QT_TL_REGISTRY", "data/registry/specifications.json")
 BOOK = os.environ.get("QT_TL_BOOK", "data/events/tax_loss_book.csv")
 PANEL = os.environ.get("QT_TL_PANEL", "data/universe/v29_universe_pit.csv")
 OUT = os.environ.get("QT_TL_OUT", "data/events/tax_loss_read_v1.json")
+PRICES_OUT = os.environ.get("QT_TL_PRICES_OUT", "data/events/tax_loss_read_v1_prices.csv")
+CODE_FILES = ("run_tax_loss_read.py", "rehearse_tax_loss_availability.py",
+              "qt/calendar_time.py", "qt/wrc.py", "qt/guards.py", "qt/referee.py")
 MODE = os.environ.get("QT_TL_MODE", "check").strip().lower()
 CONFIRM = os.environ.get("QT_TL_CONFIRM_READ", "").strip() == "1"
 
@@ -82,6 +93,11 @@ WRC_BLOCK = 5.0                    # stationary bootstrap on a daily series
 WRC_B = 2000
 WRC_SEED = 20261128                # fixed so the read is reproducible
 PRICE_START = "2015-11-01"
+# A position with no actual print in this many sessions up to and including
+# the exit could not have been sold there; it is treated as having stopped
+# trading at its last print. Five sessions is one trading week: shorter gaps
+# are no-trade days in a thin name. Chosen 2026-11-28, before any return.
+STALE_SESSIONS = 5
 
 
 # ── inputs ─────────────────────────────────────────────────────────────────
@@ -124,27 +140,56 @@ def live_sessions(bench: pd.Series, entry: str, exit_: str) -> pd.DatetimeIndex:
     return idx[(idx > pd.Timestamp(entry)) & (idx <= pd.Timestamp(exit_))]
 
 
-def live_returns(closes: pd.Series, entry: str, sessions: pd.DatetimeIndex):
-    """Daily simple returns of one position over `sessions`, or None if the
-    name has no close AT the entry session (it could not have been bought).
+def position_path(closes: pd.Series, entry: str, sessions: pd.DatetimeIndex):
+    """One position's value relative to its entry close, over `sessions`.
+
+    -> {"rel": Series over sessions (price / entry price, forward-filled
+        through no-trade days), "stopped_after": index of the last session it
+        traded on, or None if it traded to the exit, "exit_is_print": bool},
+       or None if the name has no close AT the entry session (it could not
+       have been bought).
 
     ⚠️ DELIBERATE DIFFERENCE from run_value_backtest.py, which reindexes and
-    takes pct_change, so a single missing row reads as NaN and -- under the
-    two-tier rule -- is charged the delisting return. In a $50k ADV universe a
-    day with no row is usually a day with no trade, not a death. Here an
-    interior gap is forward-filled (a zero return); only sessions AFTER the
-    name's last close are NaN, and only those can trigger a delisting charge.
+    takes pct_change, so a single missing row is charged the delisting return.
+    In a $50k ADV universe a day with no row is usually a day with no trade.
+    Here a gap is forward-filled UNLESS it runs into the exit: a name with no
+    actual print in the last STALE_SESSIONS sessions up to and including the
+    exit could not have been sold there, and is treated as having stopped
+    trading at its last print. Fixed 2026-11-28 after the integrity review
+    (S2): before, a halt spanning the exit was valued at its stale pre-halt
+    price, and a ticker that died and was later reused never looked dead,
+    because "last close" was taken over the whole fetched series rather
+    than over the holding window.
     """
     s = closes.dropna()
     e = pd.Timestamp(entry)
-    if e not in s.index:
+    if e not in s.index or len(sessions) == 0:
         return None
-    last = s.index.max()
+    exit_ = sessions[-1]
+    in_window = s[(s.index >= e) & (s.index <= exit_)]
+    last = in_window.index.max()
     grid = pd.DatetimeIndex([e]).append(sessions)
-    path = s.reindex(s.index.union(grid)).sort_index().ffill().reindex(grid)
-    r = path.pct_change().iloc[1:]
-    r[r.index > last] = np.nan
-    return r
+    path = s[s.index <= exit_].reindex(s[s.index <= exit_].index.union(grid)).sort_index().ffill().reindex(grid)
+    rel = (path / float(path.iloc[0])).iloc[1:]
+    after = int((sessions > last).sum())
+    stopped = None
+    if after >= STALE_SESSIONS:
+        stopped = int((sessions <= last).sum()) - 1     # -1: stopped before the first live session
+    return {"rel": rel, "stopped_after": stopped, "exit_is_print": after == 0}
+
+
+def sleeve_values(pos: dict, delisting_return: float) -> np.ndarray:
+    """Value of a 1.0 sleeve on each live session, buy-and-hold.
+
+    Trading: price / entry price. After it stopped: frozen at its last value
+    times (1 + delisting_return), charged ONCE -- the sleeve does not keep
+    falling, it is a loss realised on the day the name disappears."""
+    v = pos["rel"].to_numpy(dtype=float).copy()
+    k = pos["stopped_after"]
+    if k is not None:
+        frozen = (v[k] if k >= 0 else 1.0) * (1.0 + delisting_return)
+        v[k + 1:] = frozen
+    return v
 
 
 def nw_t_within(groups: list, lag: int = NW_LAG) -> float:
@@ -176,55 +221,82 @@ def nw_t_within(groups: list, lag: int = NW_LAG) -> float:
 def measure_cycles(cycles: dict, closes: dict, bench: pd.Series,
                    delisting_return: float) -> dict:
     """Per-cycle daily series and holding-period numbers under one delisting
-    assumption. Flat cycles are REPORTED with zero excess, never dropped."""
+    assumption. Flat cycles are REPORTED with zero excess, never dropped.
+
+    🔑 THE BOOK IS BUY-AND-HOLD. Equal weight at the entry close; each name
+    then drifts; nothing is traded until the exit (§④: "one round trip a
+    year ... nothing is traded in between"). The book's value is the mean of
+    its sleeves, and its daily return is V_t / V_{t-1} - 1.
+
+    Fixed 2026-11-28 after the integrity review (B1). The first version used
+    qt.calendar_time.portfolio_daily_returns, which resets every name to 1/N
+    EVERY DAY. In a microcap universe that daily rebalancing harvests the
+    bid-ask bounce: on synthetic prices with no effect at all -- closes
+    printing at random on a 4% spread -- it produced +6.8% annualised excess,
+    t 4.57 and 10 of 10 positive cycles, clearing seven of nine criteria.
+
+    Cost: 50 bp of the starting capital, taken at entry, so the cycle's net
+    return is EXACTLY the mean of the names' gross holding returns minus
+    50 bp, and the per-name excesses average to the cycle excess.
+    """
+    c_frac = COST_BPS / 10_000.0
     out = {}
     for cyc in sorted(cycles):
         c = cycles[cyc]
         sessions = live_sessions(bench, c["entry"], c["exit"])
-        rets, unpriced = {}, []
+        pos, unpriced = {}, []
         for t in c["names"]:
-            r = live_returns(closes[t], c["entry"], sessions) if t in closes else None
-            if r is None:
+            p = position_path(closes[t], c["entry"], sessions) if t in closes else None
+            if p is None:
                 unpriced.append(t)
             else:
-                rets[t] = r
-        n = len(rets)
+                pos[t] = p
+        n = len(pos)
         b = bench.pct_change().reindex(sessions).fillna(0.0)
         rec = {"cycle": cyc, "entry": c["entry"], "exit": c["exit"],
                "n_named": len(c["names"]), "n_book": n,
                "unpriced_at_entry": sorted(unpriced),
                "n_sessions": int(len(sessions)), "flat": n < MIN_BOOK}
         if rec["flat"] or len(sessions) == 0:
-            rec.update(flat=True, excess_daily=[], book_ret=0.0, bench_ret=0.0,
-                       cycle_excess=0.0, per_name_excess=[], delisted=[])
+            rec.update(flat=True, excess_daily=[], book_daily=[], bench_daily=[],
+                       book_ret=0.0, bench_ret=0.0, cycle_excess=0.0,
+                       per_name_excess=[], per_name_gross=[], delisted=[],
+                       stale_exit=[], min_trading_names=0)
             out[cyc] = rec
             continue
-        frame = pd.DataFrame(rets, index=sessions)
-        delisted = sorted(t for t in frame.columns if frame[t].isna().any())
-        gross = ct.portfolio_daily_returns([(sessions[0], sorted(rets))], frame,
-                                           delisting_return=delisting_return)
-        net = ct.apply_costs(gross, {sessions[0]: 1.0}, COST_BPS)
-        book_ret = float((1.0 + net).prod() - 1.0)
+        names = sorted(pos)
+        V = np.vstack([sleeve_values(pos[t], delisting_return) for t in names])
+        trading = np.vstack([np.arange(len(sessions)) <= (pos[t]["stopped_after"]
+                             if pos[t]["stopped_after"] is not None else len(sessions))
+                             for t in names])
+        W = V.mean(axis=0) - c_frac                     # net book value, start 1.0
+        prev = np.concatenate([[1.0], W[:-1]])
+        net = pd.Series(W / prev - 1.0, index=sessions)
+        book_ret = float(W[-1] - 1.0)
         bench_ret = float((1.0 + b).prod() - 1.0)
-        # Per-name: buy at the entry close, hold to the exit close; a name
-        # that stopped trading keeps its return to the last close and is then
-        # charged the delisting return ONCE. Net of the same 50 bp, so the
-        # per-name and per-cycle medians answer the same net question.
-        # (Deliberate: the declaration names cost only in criterion 3; charging
-        # it here too can only make criteria 6 and 7 harder to clear.)
-        per_name = []
-        for t in frame.columns:
-            r = frame[t]
-            hp = float((1.0 + r.fillna(0.0)).prod() - 1.0)
-            if r.isna().any():
-                hp = (1.0 + hp) * (1.0 + delisting_return) - 1.0
-            per_name.append(hp - COST_BPS / 10_000.0 - bench_ret)
+        gross_hp = V[:, -1] - 1.0
+        # Per-name excess net of the same 50 bp, so the per-name and per-cycle
+        # medians answer the same net question (can only make 6 and 7 harder).
+        per_name = (gross_hp - c_frac - bench_ret).tolist()
         rec.update(excess_daily=(net - b).tolist(), book_daily=net.tolist(),
                    bench_daily=b.tolist(), book_ret=book_ret, bench_ret=bench_ret,
                    cycle_excess=book_ret - bench_ret, per_name_excess=per_name,
-                   delisted=delisted)
+                   per_name_gross=gross_hp.tolist(),
+                   delisted=[t for t in names if pos[t]["stopped_after"] is not None],
+                   stale_exit=[t for t in names if not pos[t]["exit_is_print"]
+                               and pos[t]["stopped_after"] is None],
+                   min_trading_names=int(trading.sum(axis=0).min()))
         out[cyc] = rec
     return out
+
+
+def mean_median_agree(values) -> bool:
+    """The declared rule's test: mean and median on the same side of zero.
+    An empty list cannot agree with anything, so it is False, not vacuous."""
+    v = [float(x) for x in values if x is not None and np.isfinite(x)]
+    if not v:
+        return False
+    return bool((np.mean(v) > 0) == (np.median(v) > 0))
 
 
 def _annualised_excess(book_daily: list, bench_daily: list) -> float:
@@ -275,9 +347,14 @@ def measure(cycles: dict, closes: dict, bench: pd.Series) -> dict:
 
     bar(res["n_sessions"] >= MIN_SESSIONS,
         f"1 measured sessions {res['n_sessions']} vs >= {MIN_SESSIONS}")
-    min_book = min((r["n_book"] for r in counted), default=0)
-    bar(bool(counted) and min_book >= MIN_BOOK,
-        f"2 smallest counted book {min_book} vs >= {MIN_BOOK} "
+    # Criterion 2 is "on EVERY LIVE SESSION": the number of names still
+    # trading, per session, not the count bought at entry. Fixed 2026-11-28
+    # (review S1): comparing the entry count of non-flat cycles with the same
+    # threshold that defines "flat" could never fail.
+    min_trading = min((r["min_trading_names"] for r in counted), default=0)
+    res["min_trading_names"] = min_trading
+    bar(bool(counted) and min_trading >= MIN_BOOK,
+        f"2 fewest names trading on any live session {min_trading} vs >= {MIN_BOOK} "
         f"({len(res['flat_cycles'])} flat cycle(s) reported, not dropped)")
     bar(res["ann_excess"] > 0, f"3 annualised excess net {res['ann_excess']:+.4f} vs > 0")
     bar(res["t_nw_within"] >= MIN_T, f"4 NW t (lag {NW_LAG}, within cycle) "
@@ -297,9 +374,18 @@ def measure(cycles: dict, closes: dict, bench: pd.Series) -> dict:
             pw, ps = _wrc_spa(e)
         else:
             pw = ps = float("nan")
-        sens[str(d)] = {"wrc_p": pw, "spa_p": ps,
+        nd = sum(len(r["delisted"]) for r in m.values())
+        sens[str(d)] = {"wrc_p": pw, "spa_p": ps, "n_stopped_positions": nd,
                         "clears": bool(pw < WRC_BAR and ps < WRC_BAR)}
     res["criterion_8"] = sens
+    # Review S5: with no position that stopped trading, the three assumptions
+    # are the same series and "unchanged across all three" says nothing.
+    res["criterion_8_note"] = (
+        "sensitivity UNINFORMATIVE: 0 positions stopped trading in their window, "
+        "so all three delisting assumptions produce the same series (criterion 9 "
+        "is the declared answer to that)"
+        if all(v["n_stopped_positions"] == 0 for v in sens.values()) else
+        f"{sens[str(DELISTING_BASE)]['n_stopped_positions']} position(s) stopped trading in their window")
     c8 = all(v["clears"] for v in sens.values())
     bar(c8, "8 WRC and SPA p < " + str(WRC_BAR) + " under delisting "
             + ", ".join(f"{k}: {v['wrc_p']:.4f}/{v['spa_p']:.4f}" for k, v in sens.items()))
@@ -332,34 +418,140 @@ def measure(cycles: dict, closes: dict, bench: pd.Series) -> dict:
         f"9 with {res['criterion_9']['phantoms_total']} phantoms: ann excess {ann9:+.4f}, "
         f"{pos9} of {N_CYCLES} positive, median {med9:+.4f}")
 
+    # 🔑 THE DECLARED VERDICT RULE beyond the nine bars (§⑦, registry
+    # verdict_rule): "if the mean and the median disagree, this specification
+    # fails." Missing from the first version (review B2). Interpreted, before
+    # any return exists, as: per NAME and per CYCLE, the mean and the median
+    # must have the same sign (both > 0, or both <= 0). It can only turn a MET
+    # into a NOT MET.
+    per_cycle = [base[c]["cycle_excess"] for c in sorted(base)]
+    agree_name = mean_median_agree(per_name)
+    agree_cycle = mean_median_agree(per_cycle)
+    res["mean_per_cycle"] = float(np.mean(per_cycle)) if per_cycle else float("nan")
+    res["mean_median_rule"] = {
+        "per_name": {"mean": res["mean_per_name"], "median": res["median_per_name"],
+                     "agree": bool(agree_name)},
+        "per_cycle": {"mean": res["mean_per_cycle"], "median": res["median_per_cycle"],
+                      "agree": bool(agree_cycle)},
+        "holds": bool(agree_name and agree_cycle)}
     res["cleared"], res["missed"] = cleared, missed
-    res["verdict"] = "MET" if not missed and len(cleared) == 9 else "NOT MET"
+    res["verdict"] = ("MET" if not missed and len(cleared) == 9
+                      and res["mean_median_rule"]["holds"] else "NOT MET")
+    res["positions"] = {
+        "named": sum(r["n_named"] for r in base.values()),
+        "priced_at_entry": sum(r["n_book"] for r in base.values()),
+        "unpriced_at_entry": sum(len(r["unpriced_at_entry"]) for r in base.values()),
+        "stopped_trading_in_window": sum(len(r["delisted"]) for r in base.values()),
+        "exit_not_an_actual_print": sum(len(r["stale_exit"]) for r in base.values())}
     return res
 
 
 # ── the network, behind every gate ─────────────────────────────────────────
 
+def _download(yf, chunk) -> dict:
+    raw = yf.download(chunk, start=PRICE_START, end="2025-03-01", auto_adjust=True,
+                      progress=False, threads=True, group_by="column")
+    got = {}
+    if raw is None or len(raw) == 0:
+        return got
+    close = raw["Close"] if isinstance(raw.columns, pd.MultiIndex) else raw[["Close"]]
+    if isinstance(close, pd.Series):
+        close = close.to_frame(chunk[0])
+    if len(chunk) == 1 and list(close.columns) != chunk:
+        close.columns = chunk
+    for c in close.columns:
+        x = pd.to_numeric(close[c], errors="coerce").dropna()
+        if len(x):
+            x.index = pd.DatetimeIndex(x.index).tz_localize(None).normalize()
+            got[str(c)] = x
+    return got
+
+
 def fetch(tickers) -> tuple:
-    """(closes_by_ticker, benchmark_closes). Lazy import; only `read` gets here."""
+    """(closes_by_ticker, benchmark_closes). Lazy import; only `read` gets here.
+
+    Missing names are RETRIED in smaller batches (review B3): yfinance returns
+    an empty frame for a rate-limited chunk and an all-NaN column for a failed
+    ticker, and the first version dropped both without a word. Whatever is
+    still missing after the retries stays missing, and `missing_prices`
+    refuses the read before any return is computed."""
     import yfinance as yf
     need = sorted(set(tickers) | {BENCHMARK})
     out = {}
     for k in range(0, len(need), 100):
-        chunk = need[k:k + 100]
-        raw = yf.download(chunk, start=PRICE_START, end="2025-03-01", auto_adjust=True,
-                          progress=False, threads=True, group_by="column")
-        if raw is None or len(raw) == 0:
-            continue
-        close = raw["Close"] if isinstance(raw.columns, pd.MultiIndex) else raw[["Close"]]
-        if isinstance(close, pd.Series):
-            close = close.to_frame(chunk[0])
-        for c in close.columns:
-            s = pd.to_numeric(close[c], errors="coerce").dropna()
-            if len(s):
-                s.index = pd.DatetimeIndex(s.index).tz_localize(None).normalize()
-                out[str(c)] = s
-        print(f"  prices {min(k + 100, len(need))}/{len(need)}")
+        out.update(_download(yf, need[k:k + 100]))
+        print(f"  prices {min(k + 100, len(need))}/{len(need)} -- {len(out)} usable")
+    for attempt, size in enumerate((20, 1), start=1):
+        gap = [t for t in need if t not in out]
+        if not gap:
+            break
+        print(f"  retry {attempt}: {len(gap)} missing, batches of {size}")
+        time.sleep(10)
+        for k in range(0, len(gap), size):
+            out.update(_download(yf, gap[k:k + size]))
     return out, out.get(BENCHMARK)
+
+
+def missing_prices(cycles: dict, closes: dict) -> list:
+    """Every book ticker, and the benchmark, with no price history at all.
+
+    The rehearsal (run 43671860047) priced 1,359 of 1,359, so ANY missing name
+    on the read is a failed download, not the market. A read that went ahead
+    would shrink the books, and the phantom counts with them, and print a
+    permanent verdict on a smaller book (review B3)."""
+    need = {t for c in cycles.values() for t in c["names"]} | {BENCHMARK}
+    return sorted(t for t in need if t not in closes or closes[t] is None
+                  or len(closes[t].dropna()) == 0)
+
+
+def code_refusal(env: dict, porcelain: str) -> "str | None":
+    """Why the read must not run from this code, or None.
+
+    Review S4: the workflow could be dispatched from any branch, and the read
+    code is not fingerprinted in the registry, so a modified script could
+    spend the slot. Two rules: in GitHub Actions only from master; anywhere,
+    only from committed code (the result records the commit and the code's
+    sha256, which then identify exactly what ran)."""
+    if env.get("GITHUB_ACTIONS") == "true" and env.get("GITHUB_REF") != "refs/heads/master":
+        return f"read dispatched from {env.get('GITHUB_REF')!r}; reads run only from refs/heads/master"
+    if porcelain.strip():
+        return "uncommitted changes to the read's code:\n" + porcelain.strip()
+    return None
+
+
+def provenance(receipts: dict) -> dict:
+    """What identifies this read after the fact (review S4)."""
+    import subprocess
+    try:
+        sha = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True,
+                             text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        sha = None
+    # Package metadata, not an import: only `fetch` may bind yfinance.
+    from importlib import metadata
+    try:
+        yfv = metadata.version("yfinance")
+    except metadata.PackageNotFoundError:
+        yfv = None
+    code = {f: gu._canonical_sha256(f) for f in CODE_FILES if os.path.exists(f)}
+    return {"git_sha": sha, "code_sha256": code, "inputs": receipts,
+            "yfinance": yfv, "bootstrap": {"B": WRC_B, "block": WRC_BLOCK, "seed": WRC_SEED},
+            "price_snapshot": PRICES_OUT}
+
+
+def snapshot_prices(cycles: dict, closes: dict, bench: pd.Series) -> pd.DataFrame:
+    """The closes the read used, entry through exit per cycle, long format, so
+    the number can be recomputed after yfinance revises its history."""
+    rows = []
+    for c in cycles.values():
+        lo, hi = pd.Timestamp(c["entry"]), pd.Timestamp(c["exit"])
+        for t in c["names"] + [BENCHMARK]:
+            x = bench if t == BENCHMARK else closes.get(t)
+            if x is None:
+                continue
+            w = x[(x.index >= lo) & (x.index <= hi)]
+            rows.extend((t, d.date().isoformat(), float(v)) for d, v in w.items())
+    return pd.DataFrame(rows, columns=["ticker", "date", "close"]).drop_duplicates()
 
 
 def _jsonable(x):
@@ -384,12 +576,13 @@ def main() -> None:
     fp = spec.get("inputs_fingerprint") or {}
 
     # ── identity first: a substituted input must never cost a slot ────────
+    receipts = {}
     for label, path in (("book", BOOK), ("panel", PANEL)):
         if not os.path.exists(path):
             print(f"[tl] missing {path} -- fetch the declared {label} "
                   f"(book: artifact v27-spec4-tax-loss-book of run 42977153884)")
             sys.exit(6)
-        ok, why, _ = gu.verify_input(path, fp.get(label), strict=True)
+        ok, why, receipts[label] = gu.verify_input(path, fp.get(label), strict=True)
         print(f"[tl] {why}")
         if not ok:
             print("[tl] REFUSING -- the inputs are not provably the declared ones.")
@@ -411,21 +604,44 @@ def main() -> None:
         print(f"\n[tl] Referee would allow this read ({v.reason}), but "
               f"QT_TL_CONFIRM_READ is not set. REFUSING: a read is permanent.")
         sys.exit(4)
+    import subprocess
+    try:
+        porcelain = subprocess.run(["git", "status", "--porcelain", "--", *CODE_FILES],
+                                   capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError) as exc:
+        porcelain = f"git unavailable ({exc}); cannot prove the code is committed"
+    why_not = code_refusal(dict(os.environ), porcelain)
+    if why_not:
+        print(f"\n[tl] REFUSING: {why_not}"); sys.exit(8)
     print(f"\n[tl] ⚠️ AUTHORISED READ -- {v.reason}. Anti-deferral applies from here.")
 
     cycles = cycles_from_book(read_book(BOOK))
     names = sorted({t for c in cycles.values() for t in c["names"]})
     closes, bench = fetch(names)
-    if bench is None or bench.empty:
-        print(f"[tl] no {BENCHMARK} history -- the benchmark is declared and "
-              f"cannot be substituted"); sys.exit(1)
+    gone = missing_prices(cycles, closes)
+    if gone:
+        print(f"\n[tl] REFUSING: {len(gone)} of {len(names) + 1} tickers have no price "
+              f"after retries ({', '.join(gone[:20])}{' ...' if len(gone) > 20 else ''}).")
+        print("[tl] The rehearsal priced every one, so this is a failed download. NO "
+              "return was computed. Re-dispatch later.")
+        sys.exit(7)
     res = measure(cycles, closes, bench)
     res["read_at"] = today
+    res["provenance"] = provenance(receipts)
+    os.makedirs(os.path.dirname(PRICES_OUT) or ".", exist_ok=True)
+    snapshot_prices(cycles, closes, bench).to_csv(PRICES_OUT, index=False)
+    res["provenance"]["price_snapshot_sha256"] = gu._canonical_sha256(PRICES_OUT)
     print("\n" + "=" * 74 + "\nTHE READ\n" + "=" * 74)
     for c in res["cleared"]:
         print(f"  CLEAR  {c}")
     for m in res["missed"]:
         print(f"  MISS   {m}")
+    mm = res["mean_median_rule"]
+    print(f"  {'CLEAR' if mm['holds'] else 'MISS '}  mean/median agree -- per name "
+          f"{mm['per_name']['mean']:+.4f}/{mm['per_name']['median']:+.4f}, per cycle "
+          f"{mm['per_cycle']['mean']:+.4f}/{mm['per_cycle']['median']:+.4f}")
+    print(f"  positions: {res['positions']}")
+    print(f"  criterion 8: {res['criterion_8_note']}")
     print(f"\n  VERDICT: {res['verdict']}")
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
