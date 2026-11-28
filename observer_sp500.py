@@ -228,6 +228,7 @@ def prices_pass(universe: str) -> None:
         slim = {k: ({"val": v["val"], "end": v["end"], "basis": v["basis"]} if v else None)
                 for k, v in f.items()}
         rows[t].update({"price": p, "facts": slim, "ratios": sp500.ratios(f, p),
+                        "risk": sp500.risk(px) if px.dropna().size else None,
                         "shares_class_shared": sum(1 for x in comps.values()
                                                    if x.get("cik") == c.get("cik")) > 1})
     med = sp500.sector_medians(rows)

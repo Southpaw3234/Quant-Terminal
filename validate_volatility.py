@@ -166,6 +166,15 @@ def test_outputs():
           f"{d['vol_ann_pct']}% vs the generator's {implied:.1f}%")
     check("realized-is-reported-beside-the-forecast",
           d["realized_63d_ann_pct"] > 0)
+    r = vol.log_returns_pct(px)
+    want = float(r.iloc[-vol.LONG_RUN:].std(ddof=1) * math.sqrt(252))
+    check("long-run-realized-is-the-last-five-years-hand-computed",
+          abs(d["realized_long_ann_pct"] - round(want, 1)) < 1e-9
+          and d["realized_long_sessions"] == min(len(r), vol.LONG_RUN),
+          f"{d['realized_long_ann_pct']} vs {want:.1f}")
+    short = vol.describe(px.iloc[:400])
+    check("long-run-on-short-history-uses-what-exists-and-says-so",
+          short["realized_long_sessions"] == 399, f"{short['realized_long_sessions']}")
     check("every-figure-says-how-to-read-it",
           "not which way" in d["how_to_read"] and "not a target" in d["how_to_read"])
     banned = ("buy", "sell", "hold", "target_price", "score", "signal",

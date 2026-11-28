@@ -186,6 +186,37 @@ def test_base_rates():
           small[0]["abnormal"]["sufficient"] is False
           and small[0]["n_events"] == 5)
 
+    check("one-month-ledger-gets-no-range",
+          r["abnormal_median_range"] is None,
+          "all 40 events fall in 2024-01: one cluster cannot support a range")
+
+    # Median range, resampled by month (added 2026-11-28).
+    spread = {f"2023-{m:02d}": [0.01 * (m - 6) + 0.001 * j for j in range(10)]
+              for m in range(1, 13)}
+    spread.update({f"2024-{m:02d}": [0.01 * (6 - m) + 0.001 * j for j in range(10)]
+                   for m in range(1, 13)})
+    g = act.median_range(spread)
+    allv = sorted(v for vs in spread.values() for v in vs)
+    med = act.quantile(allv, 0.5)
+    check("range-straddles-the-median", g["lo"] <= med <= g["hi"],
+          f"{g['lo']} .. {med} .. {g['hi']}")
+    check("range-is-reproducible", act.median_range(spread) == g)
+    check("range-counts-months-not-events", g["clusters"] == 24)
+    # Same 240 values, each its own cluster vs bunched in 24 months: the
+    # bunched version must not look MORE certain.
+    flat = {f"k{i}": [v] for i, v in enumerate(allv)}
+    gf = act.median_range(flat)
+    check("bunching-never-narrows-the-range",
+          (g["hi"] - g["lo"]) >= (gf["hi"] - gf["lo"]) - 1e-12,
+          f"bunched {g['hi'] - g['lo']:.4f} vs independent {gf['hi'] - gf['lo']:.4f}")
+    check("too-few-months-is-None",
+          act.median_range({f"2024-{m:02d}": [0.1] for m in range(1, act.MIN_CLUSTERS)}) is None)
+    spread_rows = [{"event_type": "x", "horizon": "63", "event_ts": f"{k}-15",
+                    "abnormal_ret": str(v), "event_ret": str(v), "control": "SPY"}
+                   for k, vs in spread.items() for v in vs]
+    check("base-rate-carries-the-range",
+          act.base_rates(spread_rows, src, ctx)[0]["abnormal_median_range"] == g)
+
     check("known-type-returns-its-rates",
           act.lookup("form4_cluster_buy", rates) == rates)
     miss = act.lookup("8k_item_2.02", rates)
@@ -497,7 +528,9 @@ def test_no_verdict():
               "describing a spent ledger spends nothing; evaluating a "
               "criterion would")
     roots = {m.split(".")[0] for m in _imports(act)}
-    check("pure-module-is-stdlib-only", roots <= {"__future__", "math"},
+    # `random` added 2026-11-28 for median_range's cluster bootstrap: stdlib,
+    # and always seeded there, so the same ledger gives the same range.
+    check("pure-module-is-stdlib-only", roots <= {"__future__", "math", "random"},
           f"{sorted(roots)}")
     check("positions-are-read-without-pandas",
           "csv.DictReader" in inspect.getsource(agent.read_csv_rows),

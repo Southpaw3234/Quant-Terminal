@@ -56,6 +56,25 @@ def price_stats(closes: pd.Series, bench: pd.Series) -> dict:
     return out
 
 
+RISK_KEYS = ("status", "model", "n", "vol_21d_ann_pct", "loss_1d_99_pct",
+             "band_21d_pct", "realized_63d_ann_pct", "fallback_reason")
+
+
+def risk(closes: pd.Series) -> dict:
+    """Bad-day and one-month figures for one company, from qt.volatility.
+
+    Added 2026-11-28: the page's risk calculator offered only SPY and IWM,
+    so a reader looking up a company they hold had no dollar figure for it.
+    The nightly lookup pass downloads ~13 months of closes, which is enough
+    for qt.volatility's EWMA (>= 250 sessions) but not for GJR-GARCH (>= 1000),
+    so these names are EWMA by construction and say so in `model`. Only the
+    fields the page uses are kept, to hold the published file's size down.
+    """
+    from qt import volatility as vol
+    d = vol.describe(pd.Series(closes, dtype="float64").dropna().sort_index())
+    return {k: d.get(k) for k in RISK_KEYS}
+
+
 def ratios(f: dict, p: dict) -> dict:
     """Every ratio for one company. None where it would mislead."""
     price = p.get("price")

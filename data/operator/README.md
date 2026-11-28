@@ -1,5 +1,13 @@
 # Operator inputs
 
+> ⚠️ **This repository is public** (checked 2026-11-28), and so is the
+> `agent-output` branch the nightly run publishes to. Anything written here,
+> and the exposure figures computed from it, can be read by anyone: tickers,
+> dollar amounts, stance and messages. Use rounded amounts or names you don't
+> mind sharing, or make the repository private first (the dashboard reads
+> `agent-output` over raw.githubusercontent.com, so a private repo would need
+> another way to serve it).
+
 Two files the operator owns. The agents READ them and never write them.
 
 ## `stance.json`

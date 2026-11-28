@@ -157,6 +157,20 @@ def test_small_caps():
     check("us-gaap-is-recorded", cfx.reporting(cf({"Assets": []}))["standard"] == "US GAAP")
 
 
+def test_risk():
+    print("\neach company gets its own bad-day figures (added 2026-11-28)")
+    px = series(n=280, seed=3)
+    r = sp500.risk(px)
+    check("thirteen-months-is-enough-for-a-figure", r["status"] == "ok", str(r))
+    check("thirteen-months-is-EWMA-and-says-so", r["model"] == "EWMA" and r["fallback_reason"],
+          "GJR-GARCH needs ~4 years; the lookup pass downloads ~13 months")
+    check("only-the-fields-the-page-uses", set(r) == set(sp500.RISK_KEYS))
+    check("loss-bound-is-a-loss", r["loss_1d_99_pct"] < 0)
+    short = sp500.risk(series(n=120, seed=4))
+    check("too-little-history-gives-no-numbers",
+          short["status"] == "insufficient_history" and short["loss_1d_99_pct"] is None)
+
+
 def main():
     print("=" * 70)
     print("S&P 500 and watched-company lookup — pure logic, no network")
@@ -166,6 +180,7 @@ def main():
     test_ratios()
     test_medians_and_verdicts()
     test_small_caps()
+    test_risk()
     print("\n" + "=" * 70)
     print(f"{len(PASS)} passed, {len(FAIL)} failed")
     if FAIL:

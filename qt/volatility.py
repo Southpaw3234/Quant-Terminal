@@ -59,6 +59,7 @@ FHS_WINDOW = 1000              # standardized returns used for the tail quantile
 HORIZON = 21                   # sessions, about a month
 TAIL = 0.01                    # 99% one-day loss bound
 BAND = 0.05                    # 95% one-month band (two-sided 90%: 5th and 95th)
+LONG_RUN = 1260                # sessions, about five years, for the long-run figure
 
 
 # ── inputs ───────────────────────────────────────────────────────────────────
@@ -222,6 +223,12 @@ def describe(closes: pd.Series) -> dict:
     band = [(math.exp(-zb * s21 / 100) - 1) * 100,
             (math.exp(zb * s21 / 100) - 1) * 100]
     rv = float(r.iloc[-63:].std(ddof=1) * math.sqrt(TRADING_DAYS))
+    # Long-run realized volatility, beside the short window. Added 2026-11-28
+    # after the dashboard told readers small caps "swing far more" on a night
+    # IWM's forecast sat BELOW SPY's (both ~31% over the month): the short
+    # window can reverse the usual ordering, the long one shows what is
+    # usual. Over the full history when it is shorter than LONG_RUN.
+    rl = float(r.iloc[-LONG_RUN:].std(ddof=1) * math.sqrt(TRADING_DAYS))
     return dict(
         base, status="ok", model=model,
         vol_1d_pct=round(s1, 3),
@@ -230,6 +237,8 @@ def describe(closes: pd.Series) -> dict:
         loss_1d_99_pct=None if loss is None else round(loss, 2),
         band_21d_pct=[round(band[0], 1), round(band[1], 1)],
         realized_63d_ann_pct=round(rv, 1),
+        realized_long_ann_pct=round(rl, 1),
+        realized_long_sessions=int(min(len(r), LONG_RUN)),
         fallback_reason=reason or None,
         how_to_read=(
             f"How far this has tended to move, not which way. One day in a "
