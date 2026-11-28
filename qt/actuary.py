@@ -112,6 +112,44 @@ def distribution(values, min_n: int = MIN_N) -> dict:
             "share_positive": round(sum(1 for v in vals if v > 0) / n, 4)}
 
 
+MIN_CLUSTERS = 12          # calendar months; fewer cannot support a range
+RANGE_REPS = 200           # bootstrap resamples; seeded, so every run agrees
+
+
+def median_range(by_cluster: dict, level: float = 0.90,
+                 reps: int = RANGE_REPS, seed: int = 0) -> "dict | None":
+    """How far the median could plausibly move, resampling whole MONTHS.
+
+    Added 2026-11-28. Events bunch: twenty 8-Ks filed in one bad March are
+    not twenty independent observations, and a plain n=2,766 overstates how
+    sure a median is. Resampling calendar months whole (a cluster bootstrap)
+    keeps each bunch together, so the range widens where events bunch.
+
+    `by_cluster` maps a cluster key (an event month) to that month's values.
+    -> {lo, hi, level, clusters, reps, method}, or None below MIN_CLUSTERS
+    months -- never a range computed from too few.
+    """
+    import random
+    groups = {k: _clean(v) for k, v in (by_cluster or {}).items()}
+    keys = sorted(k for k, v in groups.items() if v)
+    if len(keys) < MIN_CLUSTERS:
+        return None
+    rng = random.Random(seed)
+    meds = []
+    for _ in range(reps):
+        vals = []
+        for _ in keys:
+            vals.extend(groups[keys[rng.randrange(len(keys))]])
+        vals.sort()
+        meds.append(quantile(vals, 0.5))
+    meds.sort()
+    tail = (1 - level) / 2
+    return {"lo": round(quantile(meds, tail), 6),
+            "hi": round(quantile(meds, 1 - tail), 6),
+            "level": level, "clusters": len(keys), "reps": reps,
+            "method": "median resampled by whole calendar month of the event"}
+
+
 def insufficient(event_type: str, why: str) -> dict:
     """The answer for an event type with no usable history."""
     return {"event_type": event_type, "n": 0, "sufficient": False,
@@ -245,6 +283,15 @@ def base_rates(rows: list, source: dict, registry: dict,
                       "No pre-registered verdict is recorded for this ledger."))
         if condition:
             how += f" Covers only: {condition}."
+        by_month = {}
+        for i, r in enumerate(grp):
+            ts = str(r.get("event_ts") or "")[:7]
+            # A row with no date is its own cluster rather than being pooled
+            # into an invented one.
+            by_month.setdefault(ts or f"undated-{i}", []).append(
+                r.get("abnormal_ret"))
+        abn = distribution([r.get("abnormal_ret") for r in grp], min_n)
+        rng = median_range(by_month) if abn.get("sufficient") else None
         out.append({
             "event_type": applies_to or et,
             "ledger_event_type": et,
@@ -254,8 +301,9 @@ def base_rates(rows: list, source: dict, registry: dict,
             "horizon_bars": int(horizon) if horizon.isdigit() else None,
             "control": controls[0] if len(controls) == 1 else controls,
             "n_events": len(grp),
-            "abnormal": distribution([r.get("abnormal_ret") for r in grp],
-                                     min_n),
+            "abnormal": abn,
+            # None when too few months to say; the page then says so.
+            "abnormal_median_range": rng,
             "raw": distribution([r.get("event_ret") for r in grp], min_n),
             "exits": exits,
             "sample": {"from": dates[0] if dates else None,

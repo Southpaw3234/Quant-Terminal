@@ -1,0 +1,30 @@
+[vol] pool 2945, run-1 excluded 150, drawn 60 (seed 7) + SPY, IWM
+[vol] 25/62  30s
+
+[vol] evaluated 35 stocks; skipped 25
+
+── ALL: 35 stocks
+  A  QLIKE median  3.6505  blow-ups  0  beats EWMA   0%  | 21d median  6.7869  | 99% breach median 1.71%  Kupiec-rejected  63%  | 90% band held 87.8% of 1925 (below: 6.5%, claims 5%)
+  B  QLIKE median  3.6505  blow-ups  0  beats EWMA   0%  | 21d median  6.7869  | 99% breach median 0.94%  Kupiec-rejected   6%  | 90% band held 87.8% of 1925 (below: 6.5%, claims 5%)
+  C  QLIKE median  3.6442  blow-ups  1  beats EWMA  57%  | 21d median  6.8950  | 99% breach median 0.94%  Kupiec-rejected  34%  | 90% band held 90.7% of 1925 (below: 5.1%, claims 5%)
+  P  QLIKE median  3.6505  blow-ups  0  beats EWMA  31%  | 21d median  6.7869  | 99% breach median 1.03%  Kupiec-rejected   6%  | 90% band held 88.8% of 1925 (below: 6.1%, claims 5%)
+
+── GARCH-ELIGIBLE: 14 stocks
+  A  QLIKE median  3.6031  blow-ups  0  beats EWMA   0%  | 21d median  6.6890  | 99% breach median 1.54%  Kupiec-rejected  50%  | 90% band held 88.3% of 770 (below: 5.5%, claims 5%)
+  B  QLIKE median  3.6031  blow-ups  0  beats EWMA   0%  | 21d median  6.6890  | 99% breach median 0.94%  Kupiec-rejected   7%  | 90% band held 88.3% of 770 (below: 5.5%, claims 5%)
+  C  QLIKE median  3.5513  blow-ups  0  beats EWMA  79%  | 21d median  6.6139  | 99% breach median 0.85%  Kupiec-rejected  14%  | 90% band held 92.7% of 770 (below: 3.2%, claims 5%)
+  P  QLIKE median  3.5556  blow-ups  0  beats EWMA  79%  | 21d median  6.6053  | 99% breach median 1.07%  Kupiec-rejected   7%  | 90% band held 90.8% of 770 (below: 4.4%, claims 5%)
+
+── NOT ELIGIBLE (policy = EWMA-FHS): 21 stocks
+  A  QLIKE median  3.6505  blow-ups  0  beats EWMA   0%  | 21d median  6.7869  | 99% breach median 1.71%  Kupiec-rejected  71%  | 90% band held 87.4% of 1155 (below: 7.2%, claims 5%)
+  B  QLIKE median  3.6505  blow-ups  0  beats EWMA   0%  | 21d median  6.7869  | 99% breach median 1.03%  Kupiec-rejected   5%  | 90% band held 87.4% of 1155 (below: 7.2%, claims 5%)
+  C  QLIKE median  3.6442  blow-ups  1  beats EWMA  43%  | 21d median  7.0287  | 99% breach median 1.03%  Kupiec-rejected  48%  | 90% band held 89.4% of 1155 (below: 6.4%, claims 5%)
+  P  QLIKE median  3.6505  blow-ups  0  beats EWMA   0%  | 21d median  6.7869  | 99% breach median 1.03%  Kupiec-rejected   5%  | 90% band held 87.4% of 1155 (below: 7.2%, claims 5%)
+  SPY: A q0.975 breach 2.14% band 50/55  B q0.975 breach 0.68% band 50/55  C q0.908 breach 1.45% band 53/55  P q0.894 breach 1.11% band 53/55
+  IWM: A q1.739 breach 1.62% band 48/55  B q1.739 breach 0.51% band 48/55  C q1.742 breach 1.03% band 48/55  P q1.736 breach 0.94% band 49/55
+
+  eligible stocks: GJR used in 632 of 784 refit blocks (81%); refused: {'persistence': 152}
+
+[vol] wrote C:/Users/cornw/AppData/Local/Temp/claude/43630e13df064cf2/d2761d5b-83b7-4c72-b2f2-7bb7e0289d27/scratchpad/vol_eval_band.json. No return predicted, K unchanged.
+
+[exited with code 0]

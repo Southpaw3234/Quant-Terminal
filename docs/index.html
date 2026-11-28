@@ -151,6 +151,7 @@ section{padding-top:56px}
 .chan .send[aria-disabled="true"]{opacity:.45;cursor:not-allowed}
 .chan .hint{font-size:.78rem;color:var(--muted);line-height:1.5}
 .note{font-size:.86rem;color:var(--muted);line-height:1.55;font-style:italic}
+.asof{font-size:.82em;color:var(--muted);font-style:normal;white-space:nowrap}
 .brief{background:var(--surface);border:1px solid var(--rule);border-radius:4px;
   padding:18px 20px;box-shadow:var(--shadow)}
 .brief .meta{font-family:"IBM Plex Mono",monospace;font-size:.72rem;
@@ -393,7 +394,7 @@ table.tv th:first-child,table.tv td:first-child{text-align:left}
     <p>General principles most beginners are never told. They are education, not advice about any particular investment.</p>
   </div>
   <div class="grid">
-    <div class="card pcard"><h3>Risk and reward travel together</h3><p>Anything that can rise a lot can fall a lot. Small companies and Bitcoin swing far more than the S&amp;P 500; the "bad day" figures on this page show how much more.</p></div>
+    <div class="card pcard"><h3>Risk and reward travel together</h3><p>Anything that can rise a lot can fall a lot. Over the long run, small companies have swung more than the S&amp;P 500, and Bitcoin far more. That isn't true every month: the "bad day" figures on this page show tonight's sizes, and the risk card says which is jumpier right now.</p></div>
     <div class="card pcard"><h3>Time is your cushion</h3><p>Money you need within a few years is exposed to whatever the market does in those years. Stocks have tended to recover from falls, but some falls took years, and Bitcoin has dropped 75–85% after each past peak.</p></div>
     <div class="card pcard"><h3>Don't put everything in one place</h3><p>One company can fail outright. A fund holding hundreds of companies (like SPY) spreads that risk. The bots' <em>Exposure</em> section measures how concentrated you are, once you declare holdings.</p></div>
     <div class="card pcard"><h3>Nobody reliably times the market</h3><p>This project tested several ideas for beating the market with strict rules, and every one failed. Be wary of anyone, or any chart, that claims to know what happens next.</p></div>
@@ -1146,6 +1147,29 @@ function plainDark(msg){
   document.getElementById("calc-out").textContent = "No risk figures are available.";
 }
 
+/* Volatility helpers. monthVol prefers the one-month forecast and falls back
+   to tomorrow's annualised figure only for runs published before 2026-11-28,
+   which did not carry it. */
+function monthVol(v){ return v && v.vol_21d_ann_pct != null ? v.vol_21d_ann_pct : (v || {}).vol_ann_pct; }
+function asOf(d){ return d ? ' <span class="asof">(as of ' + esc(d) + ")</span>" : ""; }
+function asOfMonth(d){ return d ? ' <span class="asof">(figure for ' + esc(String(d).slice(0, 7)) + ")</span>" : ""; }
+function yearsOf(n){ var y = Math.round(n / 252); return y >= 2 ? y + " years" : n >= 200 ? "year" : n + " trading days"; }
+/* Small companies usually swing more than large ones, but not every month.
+   Say which is true tonight, from the published figures, instead of asserting
+   it (the page used to assert it on a night it was false). */
+function sizeOrder(spy, iwm){
+  if (!spy || !iwm || spy.status !== "ok" || iwm.status !== "ok") return "";
+  var now = monthVol(iwm) > monthVol(spy) ? "more" : "less";
+  var s = "<br><b>Small vs large companies:</b> right now the small-company fund is expected to swing " +
+    (now === "more" ? "more" : "<b>no more</b>") + " than the S&amp;P 500 (" + monthVol(iwm) + "% vs " + monthVol(spy) + "% a year over the next month).";
+  if (iwm.realized_long_ann_pct && spy.realized_long_ann_pct)
+    s += " Over the last " + yearsOf(Math.min(iwm.realized_long_sessions, spy.realized_long_sessions)) + " it swung " +
+      iwm.realized_long_ann_pct + "% a year against " + spy.realized_long_ann_pct + "%" +
+      (iwm.realized_long_ann_pct > spy.realized_long_ann_pct ? ", so small companies have usually been the jumpier of the two." : ".");
+  if (now === "less") s += " Short stretches like this happen when trouble is centred on the biggest companies.";
+  return s;
+}
+
 function renderPlain(brief, an, mac){
   var el = document.getElementById("plain");
   var series = {};
@@ -1166,22 +1190,31 @@ function renderPlain(brief, an, mac){
     cards.push(pcard("A bad day, in dollars", "", "<ul>" + bad.join("") + "</ul>",
       "<b>In practice:</b> if those amounts, scaled to your position, would make you sell in a panic, the position is too big for you right now. Use the calculator below for any amount or name." +
       (spy && spy.realized_63d_ann_pct ? '<br><b>Why they are this size:</b> these figures scale with how much prices are swinging, and stocks are swinging ' +
-        (spy.vol_ann_pct / spy.realized_63d_ann_pct).toFixed(1) + '× their pace of the last three months. See <a href="#market-sec">How much stocks are swinging</a> for why.' : "")));
+        (monthVol(spy) / spy.realized_63d_ann_pct).toFixed(1) + '× their pace of the last three months. See <a href="#market-sec">How much stocks are swinging</a>.' : "") +
+      sizeOrder(spy, iwm)));
 
   // 4. company news tonight vs an ordinary day
   var today = (an && an.observed_today) || [];
   var rates = (an && an.base_rates) || [];
   var ref = {};
-  rates.forEach(function(r){ if (r.event_type === "universe_any_day") ref[r.horizon_bars] = r.abnormal; });
+  var refRange = {};
+  rates.forEach(function(r){ if (r.event_type === "universe_any_day"){ ref[r.horizon_bars] = r.abnormal; refRange[r.horizon_bars] = r.abnormal_median_range; } });
   var newsLines = today.filter(function(e){ return !/9\.01|direction_not_observed/.test(e.event_type); })
     .sort(function(a, b){ return b.count - a.count; }).slice(0, 7).map(function(e){
       var r63 = (e.base_rates || []).filter(function(b){ return b.horizon_bars === 63 && b.abnormal && b.abnormal.sufficient; })[0];
       var hist = "";
       if (r63 && ref[63] && ref[63].sufficient){
         var diff = r63.abnormal.median - ref[63].median;
-        hist = Math.abs(diff) < 0.02 ? " — historically about the same as an ordinary day"
+        // Added 2026-11-28: a difference is called "worse"/"better" only when
+        // the event's median range (resampled by month, so bunched filings
+        // are not counted as independent) clears the ordinary day's range.
+        // Older runs without ranges fall back to the fixed 2-point rule.
+        var er = r63.abnormal_median_range, rr = refRange[63];
+        var clear = er && rr ? (er.hi < rr.lo || er.lo > rr.hi) : Math.abs(diff) >= 0.02;
+        hist = !clear ? " — historically within the range of an ordinary day" +
+            (er ? " (median " + pctS(r63.abnormal.median) + ", plausible range " + pctS(er.lo) + " to " + pctS(er.hi) + ")" : "")
           : " — historically " + Math.abs(diff * 100).toFixed(1) + " pts " + (diff < 0 ? "worse" : "better") +
-            " than an ordinary day over 3 months (median)";
+            " than an ordinary day over 3 months (median" + (er ? "; plausible range " + pctS(er.lo) + " to " + pctS(er.hi) + " vs SPY" : "") + ")";
         hist += r63.basis === "described" ? ", a pattern never tested" : r63.registry && r63.registry.verdict ? ", tested: " + r63.registry.verdict : "";
       } else if (r63){
         hist = " — 3-month median " + pctS(r63.abnormal.median) + " vs SPY";
@@ -1216,7 +1249,10 @@ function renderPlain(brief, an, mac){
     ex.status === "ok"
       ? "<p>Your declared positions are measured in the <em>Exposure</em> and <em>Risk</em> sections of the brief below.</p>"
       : "<p><b>No positions are declared</b>, so the bots cannot tell you how concentrated you are or what your holdings could lose on a bad day — the two numbers most likely to matter for a decision.</p>",
-    ex.status === "ok" ? "" : "<b>To fix:</b> add your holdings (ticker, dollars) to <code>data/operator/positions.csv</code>, and open a thesis for anything you are weighing."));
+    (ex.status === "ok" ? "" : "<b>To fix:</b> add your holdings (ticker, dollars) to <code>data/operator/positions.csv</code>, and open a thesis for anything you are weighing.") +
+    // Added 2026-11-28: the repository is public, and so is everything the
+    // nightly run publishes from it. Say so where the instruction is given.
+    "<br><b>Before you do:</b> this project's repository is public, and so are the files the bots publish each night. Your holdings, their dollar sizes and your theses would be visible to anyone. Use rounded amounts or tickers you don't mind sharing, or make the repository private first (this page would then need another way to read the bots' output)."));
 
   el.innerHTML = cards.join("");
   setupCalc(vols);
@@ -1238,9 +1274,12 @@ function setupCalc(vols){
       (v.loss_1d_99_pct == null ? "n/a" : money(a * v.loss_1d_99_pct / 100)) + "</b> on " + money(a) +
       ". About <b>9 months in 10</b>, a month from now it would be somewhere between <b>" + money(lo) +
       " down</b> and <b>" + money(hi) + " up</b>, if conditions stay as they are." +
-      '<br><span class="note">Swings about ' + v.vol_ann_pct + "%/yr now (" + v.realized_63d_ann_pct +
-      "% over the last 3 months) · " + esc(v.model) + (v.fallback_reason ? " — " + esc(v.fallback_reason) : "") +
-      ". How far, never which way.</span>";
+      '<br><span class="note">Expected to swing about ' + monthVol(v) + "%/yr over the next month (" + v.realized_63d_ann_pct +
+      "% over the last 3 months" + (v.realized_long_ann_pct ? ", " + v.realized_long_ann_pct + "% over the last " + yearsOf(v.realized_long_sessions) : "") +
+      ") · " + esc(v.model) + (v.fallback_reason ? " — " + esc(v.fallback_reason) : "") +
+      (v.model === "EWMA" ? ". This method assumes today's pace lasts the whole month, so after a jumpy spell its monthly figure runs high" : "") +
+      ". Tested on 35 stocks over 2021–2025, this monthly range held about 89% of months rather than 90%, and falls past its low end came about 6% of the time rather than 5% (7% for thinly traded stocks). Treat the low end as a little optimistic. How far, never which way." +
+      asOf(v.last_session) + "</span>";
   }
   sel.onchange = upd; amt.oninput = upd; upd();
 }
@@ -1290,7 +1329,7 @@ var M = {   // label, format, word if above sector, word if below, what it means
     "How much the price has typically moved, scaled to a year. The S&P 500 is usually around 15–20%.", "How far, not which way."],
   beta_1y: ["Beta (1 year)", "x", "moves more with the market than most peers", "moves less with the market than most peers",
     "How much the price has moved for each 1% move in the S&P 500. 1 = in step; below 0 = tended to move the opposite way this past year.",
-    "Changes over time; a single year can be unusual (an oil shock, for example)."]
+    "Changes over time; a single year can be unusual (an oil shock, for example). It is measured against SPY, whose daily moves are dominated by its biggest companies, mostly technology. In a year when those few companies drive the index, steady businesses such as food, household goods and energy can show a beta near or below zero even though they still rise and fall with the wider economy."]
 };
 var GROUPS = [
   ["How the market values it", ["pe", "ps", "pb", "fcf_yield"]],
@@ -1361,7 +1400,7 @@ function lookupCard(t){
     (c.added ? " · in the S&amp;P 500 since " + esc(String(c.added).slice(0, 4)) : "") + "</p></div>" +
     '<div class="lk-px"><div class="big">' + (p.price != null ? "$" + p.price.toLocaleString("en-US", {minimumFractionDigits: 2, maximumFractionDigits: 2}) : "—") + "</div>" +
     '<div class="lk-meta">close ' + esc(p.last_session || "") + (p.low_52w != null ? " · 1-yr range $" + p.low_52w + "–$" + p.high_52w : "") + "</div></div></div>";
-  if (hit.u === "watched") h += '<p class="note" style="font-style:normal">One of the ~1,000 small US companies the bots watch. Small companies can be <b>far more volatile</b> than the S&amp;P 500, trade less, and are more likely to run into trouble; the "bad day" figures above show how much more they swing. Being on the watched list is not a recommendation.</p>';
+  if (hit.u === "watched") h += '<p class="note" style="font-style:normal">One of the ~1,000 small US companies the bots watch. Small companies have usually been <b>more volatile</b> than the S&amp;P 500 over the long run, trade less, and are more likely to run into trouble. Their swings vary a lot from one company to the next, and some months the S&amp;P 500 itself swings as much. Being on the watched list is not a recommendation.</p>';
   h += '<p class="lk-sum">' + summary(t, c, med) + "</p>";
   if (noIncome) h += '<div class="warn">' + noIncomeWhy(c) + "</div>";
   h += '<div class="lk-facts"><div><span>Market value</span><b>' + bigUsd(r.market_cap) + "</b></div>" +
@@ -1381,6 +1420,19 @@ function lookupCard(t){
     });
     h += "</div>";
   });
+  // Its own bad-day figures (added 2026-11-28). Before, only SPY and IWM had
+  // them, so a reader holding this company had no dollar figure for it.
+  var rk = c.risk;
+  if (rk && rk.status === "ok" && rk.loss_1d_99_pct != null){
+    h += '<h4 class="lk-g">What a bad stretch could cost</h4><p>Per <b>$10,000</b> held: on about 1 trading day in 100 it has lost more than <b>' +
+      money(100 * rk.loss_1d_99_pct) + "</b>. About 9 months in 10, a month later it would be between <b>" + money(100 * rk.band_21d_pct[0]) +
+      " down</b> and <b>" + money(100 * rk.band_21d_pct[1]) + " up</b>, if conditions stay as they are.</p>" +
+      '<p class="note">Expected to swing about ' + rk.vol_21d_ann_pct + "% a year over the next month (" + rk.realized_63d_ann_pct +
+      "% over the last 3 months) · " + esc(rk.model) + ", from about a year of prices, which assumes today's pace lasts the whole month." +
+      " Tested on other stocks, this kind of monthly range held about 87% of months rather than 90%, so treat the low end as optimistic. How far, never which way.</p>";
+  } else if (rk) {
+    h += '<p class="note" style="font-style:normal">No bad-day figure: ' + esc(rk.fallback_reason || "too little price history") + ".</p>";
+  }
   var per = f.revenue || f.net_income || f.assets;
   h += '<p class="note" style="font-style:normal;margin-top:12px">Figures from SEC filings' + (per ? " for the period ended " + esc(per.end) + " (" + esc(per.basis) + ")" : "") +
     "; prices to " + esc(p.last_session || "?") + ". Peer median = the middle company of the " + (med.n || "?") + " " + esc(c.sector) + " companies among the " + esc(U.peers) +
@@ -1450,6 +1502,12 @@ function setupLookup(sets){
   });
   var m = /#lookup=([^&]+)/.exec(location.hash);
   if (m) showLookup(decodeURIComponent(m[1]));
+  // A link to #lookup=X on an already-open page changes only the hash; the
+  // page did not react to that before 2026-11-28.
+  window.addEventListener("hashchange", function(){
+    var h = /#lookup=([^&]+)/.exec(location.hash);
+    if (h){ inp.value = decodeURIComponent(h[1]); showLookup(inp.value); }
+  });
 }
 (function(){
   var get = function(u){ return fetchJson(AGENT_RAW + "fundamentals/" + u + ".json").catch(function(){ return null; }); };
@@ -1481,14 +1539,14 @@ function newsFor(key, mac){
 function ch1y(s){ return s && s.year_ago != null ? s.value - s.year_ago : null; }
 function f2(x){ return (x > 0 ? "+" : "") + x.toFixed(2); }
 function whyBox(points, drivers, news){
-  var h = '<div class="whybox"><div class="wl">Why this may be happening</div>';
+  var h = '<div class="whybox"><div class="wl">What else is moving (context, not causes)</div>';
   if (points.length) h += "<ul>" + points.map(function(p){ return "<li>" + p + "</li>"; }).join("") + "</ul>";
   if (drivers) h += "<p><b>What usually drives this:</b> " + drivers + "</p>";
   if (news && news.length) h += '<p class="nw"><b>In tonight\'s news (may be related):</b> ' + news.map(function(n){
       var u = safeUrl(n.url);
       return u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(n.headline) + "</a>" : esc(n.headline);
     }).join(" · ") + "</p>";
-  return h + '<p class="caveat">The bots measure what happened, not why. These are likely contributors checked against tonight\'s data, not proven causes.</p></div>';
+  return h + '<p class="caveat">The bots measure what happened, not why. Readings that move together are often reacting to the same news; one is not shown to cause another.</p></div>';
 }
 function explain(g, an, mac){
   var S = {};
@@ -1501,7 +1559,7 @@ function explain(g, an, mac){
   var P = [], D = "";
   var up = g.level !== "good";
   if (g.key === "swings"){
-    if (vix && dV != null && dV > 0) P.push("The VIX fear gauge is " + vix.value.toFixed(1) + ", up from " + vix.year_ago.toFixed(1) + " a year ago: investors are paying more to protect themselves against big moves.");
+    if (vix && dV != null && dV > 0) P.push("The VIX fear gauge is " + vix.value.toFixed(1) + ", up from " + vix.year_ago.toFixed(1) + " a year ago. It is the options market's own estimate of the same swings, so it confirms the reading rather than explaining it.");
     if (hy && dH != null && dH > 0.1) P.push("Lenders charge riskier companies " + dH.toFixed(2) + " points more than a year ago, a sign of caution that often comes with choppier stock prices.");
     if (t10 && d10 != null && Math.abs(d10) > 0.4) P.push("Long-term interest rates are " + f2(d10) + " points from a year ago (10-year at " + t10.value + "%). " + (d10 > 0 ? "Higher rates make companies' future profits worth less today, which unsettles prices." : "Falling rates often reflect worries about growth."));
     if (inf != null && inf > 0.03) P.push("Inflation is running at " + (inf * 100).toFixed(1) + "%, which keeps investors guessing about what the Federal Reserve will do next.");
@@ -1509,26 +1567,25 @@ function explain(g, an, mac){
            : "swings shrink when there are few surprises and investors are confident about growth and interest rates.";
   } else if (g.key === "vix"){
     if (hy && dH != null) P.push("Lenders' extra charge for risky borrowers is " + (dH >= 0 ? "up " : "down ") + Math.abs(dH).toFixed(2) + " points on the year, " + (dH > 0 ? "the same caution showing up in the bond market." : "so the bond market is calmer than the options market."));
-    if (spy && spy.realized_63d_ann_pct) P.push("Stocks are expected to swing about " + spy.vol_ann_pct + "% a year, against " + spy.realized_63d_ann_pct + "% over the last three months; the VIX rises when recent moves get bigger.");
+    if (spy && spy.realized_63d_ann_pct) P.push("The bots' own forecast for the S&amp;P 500 over the next month is about " + monthVol(spy) + "% a year, against " + spy.realized_63d_ann_pct + "% over the last three months. The VIX and that forecast are two measures of the same thing, so they usually move together.");
     if (inf != null && inf > 0.03 && t2 && ff && t2.value > ff.value) P.push("With inflation at " + (inf * 100).toFixed(1) + "%, markets expect the Fed may raise rates (the 2-year rate of " + t2.value + "% is above the Fed's " + ff.value + "%), an uncertainty investors pay to protect against.");
     D = up ? "the VIX rises when investors rush to buy insurance (options) against a fall — typically around wars, energy shocks, elections, or uncertainty about interest rates."
            : "the VIX stays low when investors see few threats and feel no need to buy protection.";
   } else if (g.key === "credit"){
-    if (vix && dV != null && dV > 0) P.push("The VIX is up " + dV.toFixed(1) + " points on the year: the general rise in caution is reaching lenders too.");
+    if (vix && dV != null && dV > 0) P.push("The VIX is also up " + dV.toFixed(1) + " points on the year: stock and bond investors are both more cautious, probably about the same things.");
     if (t10 && d10 != null && d10 > 0.3) P.push("Interest rates are higher than a year ago (10-year " + t10.value + "% vs " + t10.year_ago + "%), so companies that must refinance their debt face bigger bills, and lenders price that in.");
-    if (un && dU != null && dU <= 0.1) P.push("Unemployment has not risen (" + un.value + "% vs " + un.year_ago + "% a year ago), so this looks more like nervousness than companies actually failing to repay.");
+    if (un && dU != null && dU <= 0.1) P.push("Unemployment has not risen (" + un.value + "% vs " + un.year_ago + "% a year ago), so wider spreads are not, so far, coming with a weakening job market.");
     else if (un && dU != null && dU > 0.1) P.push("Unemployment is up " + dU.toFixed(1) + " points on the year, a sign of a slowing economy that makes lenders warier.");
     D = up ? "spreads widen when lenders worry more companies will struggle to repay — because the economy may slow, or because loans must be refinanced at higher rates — and when investors in general pull back from risk."
            : "spreads stay steady or narrow when the economy looks healthy and investors are comfortable taking risk.";
   } else if (g.key === "jobs"){
     if (un && dU != null) P.push("Unemployment is " + un.value + "%, " + (dU < 0 ? "down " : "up ") + Math.abs(dU).toFixed(1) + " points from " + un.year_ago + "% a year ago.");
     if (cl && cl.year_ago) P.push((cl.value < cl.year_ago ? "Fewer" : "More") + " people are filing new unemployment claims each week than a year ago (" + Math.round(cl.value / 1000) + "k vs " + Math.round(cl.year_ago / 1000) + "k), which means " + (cl.value < cl.year_ago ? "fewer layoffs." : "more layoffs."));
-    if (inf != null && inf > 0.03) P.push("Inflation of " + (inf * 100).toFixed(1) + "% suggests demand is still strong — the same spending that keeps prices rising keeps businesses hiring.");
     D = g.level === "good" ? "jobs hold up or improve when businesses see enough demand to keep and add staff, usually because consumers keep spending."
            : "jobs weaken when demand slows and businesses cut costs; higher interest rates, which make borrowing for expansion expensive, often play a part.";
   } else if (g.key === "inflation"){
-    if (un && un.value < 4.5) P.push("The job market is strong (" + un.value + "% unemployment), so people keep spending and businesses can keep raising prices.");
-    if (t10 && d10 != null && d10 > 0.3) P.push("Long-term interest rates rose " + d10.toFixed(2) + " points over the year, which is what you'd expect if investors think inflation will stay high.");
+    if (un && un.value < 4.5) P.push("Unemployment is low (" + un.value + "%). A tight job market usually goes with firm spending, which makes it easier for businesses to raise prices.");
+    if (t10 && d10 != null && d10 > 0.3) P.push("Long-term interest rates rose " + d10.toFixed(2) + " points over the year, which fits investors expecting inflation to stay high, though rates also move on growth and government borrowing.");
     if (usd$ && usd$.year_ago){
       var dd = usd$.value / usd$.year_ago - 1;
       if (dd > 0.01) P.push("The US dollar is " + (dd * 100).toFixed(1) + "% stronger than a year ago, which usually makes imports cheaper — so it is working against inflation, not causing it.");
@@ -1541,7 +1598,10 @@ function explain(g, an, mac){
     if (t2 && ff) P.push("The 2-year rate (" + t2.value + "%) is " + (t2.value > ff.value ? "above" : "below") + " the Fed's current rate (" + ff.value + "%), which usually means investors expect the Fed to " + (t2.value > ff.value ? "raise" : "cut") + " rates" + (inf != null && t2.value > ff.value ? " — likely because inflation is " + (inf * 100).toFixed(1) + "%." : "."));
     D = "short-term rates follow what the Fed is expected to do; long-term rates follow expected growth and inflation over many years. A flat or inverted curve means markets expect tight Fed policy now and slower growth later.";
   }
-  return whyBox(P, D, newsFor(g.key, mac));
+  // Keyword-matched headlines were dropped from the gauges on 2026-11-28:
+  // broad keywords attached e.g. a sanctions story to US stock swings. The
+  // full headline list stays in the brief, newest first, uncurated.
+  return whyBox(P, D, []);
 }
 
 function btcWhy(c){
@@ -1582,13 +1642,19 @@ function gaugesFrom(an, mac){
   var spy = (((an || {}).volatility || {}).names || {}).SPY;
   var out = [];
   if (spy && spy.status === "ok" && spy.realized_63d_ann_pct){
-    var r = spy.vol_ann_pct / spy.realized_63d_ann_pct;
+    // Deliberate change 2026-11-28: the ratio uses the ONE-MONTH forecast,
+    // not tomorrow's annualised. Tomorrow's figure spikes after one big day
+    // and mostly fades within weeks; the month is what a holder lives through.
+    // The thresholds are unchanged, so the same night can read one step calmer.
+    var r = monthVol(spy) / spy.realized_63d_ann_pct;
     var L = r < 0.9 ? ["good", "Calmer than usual"] : r <= 1.25 ? ["good", "Normal"]
           : r <= 1.6 ? ["warn", "Jumpier than usual"] : ["bad", "Much jumpier than usual"];
     out.push({key: "swings", short: "bigger price swings", title: "How much stocks are swinging",
       level: L[0], word: L[1], big: r.toFixed(1) + "× <small>usual</small>",
-      what: "how far the S&amp;P 500 (the 500 largest US companies) is expected to move day to day, compared with its last three months.",
-      now: "expected swings of about " + spy.vol_ann_pct + "% a year, against " + spy.realized_63d_ann_pct + "% over the last three months.",
+      what: "how far the S&amp;P 500 (the 500 largest US companies) is expected to move over the next month, compared with its last three months.",
+      now: "expected swings of about " + monthVol(spy) + "% a year over the next month, against " + spy.realized_63d_ann_pct + "% over the last three months" +
+        (spy.realized_long_ann_pct ? " and " + spy.realized_long_ann_pct + "% over the last five years" : "") +
+        ". Tomorrow alone: about " + spy.vol_ann_pct + "%." + asOf(spy.last_session),
       why: "bigger swings mean any stock or fund you own can drop (or jump) further, faster. It says nothing about which way.",
       rule: "green under 1.25×, amber to 1.6×, red above"});
   }
@@ -1598,7 +1664,7 @@ function gaugesFrom(an, mac){
     out.push({key: "vix", short: "elevated fear", title: "The fear gauge (VIX)",
       level: L2[0], word: L2[1], big: v.toFixed(1),
       what: "a number from the options market showing how much movement investors are paying to protect against over the next month.",
-      now: v.toFixed(1) + (S.VIXCLS.year_ago != null ? ", against " + S.VIXCLS.year_ago.toFixed(1) + " a year ago." : "."),
+      now: v.toFixed(1) + (S.VIXCLS.year_ago != null ? ", against " + S.VIXCLS.year_ago.toFixed(1) + " a year ago." : ".") + asOf(S.VIXCLS.as_of),
       why: "when it is high, investors are nervous and prices tend to move sharply. Long-term investors often treat fear as a time for patience, not panic.",
       rule: "green under 20, amber 20–30, red 30 and above"});
   }
@@ -1610,7 +1676,7 @@ function gaugesFrom(an, mac){
     out.push({key: "credit", short: "nervous lenders", title: "How nervous lenders are",
       level: L3[0], word: L3[1], big: hy.value.toFixed(2) + " pts",
       what: "the extra interest riskier companies pay to borrow, compared with the US government (the high-yield credit spread).",
-      now: hy.value.toFixed(2) + " points" + (d != null ? ", " + (d >= 0 ? "up " : "down ") + Math.abs(d).toFixed(2) + " from a year ago." : "."),
+      now: hy.value.toFixed(2) + " points" + (d != null ? ", " + (d >= 0 ? "up " : "down ") + Math.abs(d).toFixed(2) + " from a year ago." : ".") + asOf(hy.as_of),
       why: "when lenders get nervous, smaller and indebted companies feel it first, and stock prices often follow. Rising spreads are an early warning sign.",
       rule: "green if up 0.25 pts or less on the year, amber to +1 pt, red above +1 pt or at 5 pts"});
   }
@@ -1622,8 +1688,9 @@ function gaugesFrom(an, mac){
     out.push({key: "jobs", short: "a softening job market", title: "Jobs",
       level: L4[0], word: L4[1], big: un.value + "% <small>unemployed</small>",
       what: "the share of people looking for work who can't find it, and the weekly count of new unemployment claims.",
-      now: un.value + "% unemployment, against " + un.year_ago + "% a year ago" +
-        (cl ? "; " + Math.round(cl.value / 1000) + "k new claims last week" + (cl.year_ago ? " (" + Math.round(cl.year_ago / 1000) + "k a year ago)" : "") : "") + ".",
+      now: un.value + "% unemployment, against " + un.year_ago + "% a year ago" + asOfMonth(un.as_of) +
+        (cl ? "; " + Math.round(cl.value / 1000) + "k new claims last week" + (cl.year_ago ? " (" + Math.round(cl.year_ago / 1000) + "k a year ago)" : "") + asOf(cl.as_of) : "") +
+        ". Unemployment is a monthly figure, so it lags the daily gauges.",
       why: "people with jobs keep spending, which keeps company profits up. A fast rise in unemployment has often come with recessions and falling markets.",
       rule: "green if unemployment is within +0.2 pts of a year ago, amber to +0.5, red above"});
   }
@@ -1634,18 +1701,26 @@ function gaugesFrom(an, mac){
     out.push({key: "inflation", short: "high inflation", title: "Inflation",
       level: L5[0], word: L5[1], big: (inf * 100).toFixed(1) + "% <small>a year</small>",
       what: "how much prices for everyday goods rose over the last twelve months (the consumer price index). The Federal Reserve aims for about 2%.",
-      now: "prices are " + (inf * 100).toFixed(1) + "% higher than a year earlier (as of " + esc(cpi.as_of) + ").",
+      now: "prices are " + (inf * 100).toFixed(1) + "% higher than a year earlier" + asOfMonth(cpi.as_of) +
+        ". This is a monthly figure, so it lags the daily gauges by several weeks.",
       why: "high inflation eats the value of cash and pushes the Fed to keep interest rates high, which tends to weigh on stock prices, especially smaller companies.",
       rule: "green at 2.5% or less, amber to 4%, red above"});
   }
-  var cv = S.T10Y2Y;
-  if (cv){
-    var L6 = cv.value < 0 ? ["bad", "Inverted"] : cv.value < 0.5 ? ["warn", "Flat"] : ["good", "Normal"];
+  // The gap is computed from the two yields printed on the card, so the card
+  // adds up. Until 2026-11-28 it showed FRED's separate T10Y2Y series, which
+  // is published a day later than DGS10/DGS2: "4.91% and 4.63%, gap 0.24".
+  // T10Y2Y is used only when either yield is missing.
+  var gap = null, gapAsOf = null;
+  if (S.DGS10 && S.DGS2){ gap = S.DGS10.value - S.DGS2.value; gapAsOf = S.DGS10.as_of === S.DGS2.as_of ? S.DGS10.as_of : null; }
+  else if (S.T10Y2Y){ gap = S.T10Y2Y.value; gapAsOf = S.T10Y2Y.as_of; }
+  if (gap != null){
+    var L6 = gap < 0 ? ["bad", "Inverted"] : gap < 0.5 ? ["warn", "Flat"] : ["good", "Normal"];
     out.push({key: "curve", short: "a flat yield curve", title: "Interest rates and the yield curve",
-      level: L6[0], word: L6[1], big: cv.value.toFixed(2) + " pts",
+      level: L6[0], word: L6[1], big: gap.toFixed(2) + " pts",
       what: "the gap between 10-year and 2-year US government interest rates. Normally longer loans pay more.",
       now: "10-year " + (S.DGS10 ? S.DGS10.value + "%" : "n/a") + ", 2-year " + (S.DGS2 ? S.DGS2.value + "%" : "n/a") +
-        ", gap " + cv.value.toFixed(2) + " pts; the Fed's own rate is " + (S.DFF ? S.DFF.value + "%" : "n/a") + ".",
+        ", gap " + gap.toFixed(2) + " pts" + asOf(gapAsOf || (S.DGS10 && S.DGS2 ? S.DGS10.as_of + " and " + S.DGS2.as_of : null)) +
+        "; the Fed's own rate is " + (S.DFF ? S.DFF.value + "%" + asOf(S.DFF.as_of) : "n/a") + ".",
       why: "when short rates are above long ones (\"inverted\"), recessions have often followed within a year or two. Higher rates also make borrowing costlier for companies and households.",
       rule: "green at 0.5 pts or more, amber 0–0.5, red below 0"});
   }

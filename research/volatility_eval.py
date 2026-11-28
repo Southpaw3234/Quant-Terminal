@@ -17,8 +17,11 @@ parameters estimated only on earlier data (GJR refit every 21 sessions):
                 the stock is eligible, B everywhere else
 
 Scores: 1-day QLIKE (median, win rates, count of catastrophic stocks),
-21-day QLIKE, and the 99% one-day loss bound's breach rate with a Kupiec
-test. A RISK model on price data: it predicts no return, is not a
+21-day QLIKE, the 99% one-day loss bound's breach rate with a Kupiec
+test, and (added 2026-11-28) the COVERAGE of the 90% one-month band that
+describe() publishes: the share of non-overlapping 21-session windows whose
+summed log return landed inside +/-1.645 x sqrt(h21). That band assumes a
+normal month and had never been checked; 90% is what it claims. A RISK model on price data: it predicts no return, is not a
 pre-registered specification, and spends no K.
 
     python research/volatility_eval.py            # 150 drawn, seed 7
@@ -128,6 +131,9 @@ def evaluate(r: pd.Series) -> dict:
 
     ev = idx[e0:]
     real21 = r2[::-1].rolling(H).sum()[::-1]
+    # Summed log return over the same 21 sessions h21 forecasts (r[t..t+20]).
+    ret21 = r[::-1].rolling(H).sum()[::-1]
+    zb = stats.norm.ppf(1 - vol.BAND)
     out = {"eligible": bool(elig), "gates": gates, "n_eval": int(len(ev)),
            "zero_share": round(float((r.iloc[:e0] == 0).mean()), 4), "m": {}}
     specs = {"A": (ew, f["A_q"], H * ew), "B": (ew, f["B_q"], H * ew),
@@ -145,9 +151,18 @@ def evaluate(r: pd.Series) -> dict:
         bound = q[okq] * np.sqrt(h[okq])
         x = int((r.reindex(ev)[okq] < bound).sum())
         n = int(okq.sum())
+        # Non-overlapping windows only (every H-th session), so each month
+        # counts once and the coverage share is not inflated by overlap.
+        mb = h21.notna() & (h21 > 0) & ret21.reindex(ev).notna()
+        mb &= pd.Series(np.arange(len(ev)) % H == 0, index=ev)
+        half = zb * np.sqrt(h21[mb])
+        inside = (ret21.reindex(ev)[mb].abs() <= half)
         out["m"][name] = {"qlike": ql, "qlike21": ql21, "n": n,
                           "exceed": x / n if n else None,
-                          "kupiec_p": kupiec(n, x)}
+                          "kupiec_p": kupiec(n, x),
+                          "band_n": int(mb.sum()),
+                          "band_inside": int(inside.sum()),
+                          "band_low_breach": int((ret21.reindex(ev)[mb] < -half).sum())}
     return out
 
 
@@ -200,11 +215,16 @@ def main() -> None:
                            if v["m"][m]["exceed"] is not None])
             beatB = np.mean([v["m"][m]["qlike"] < v["m"]["B"]["qlike"]
                              for v in group.values()])
+            bn = sum(v["m"][m].get("band_n", 0) for v in group.values())
+            bi = sum(v["m"][m].get("band_inside", 0) for v in group.values())
+            bl = sum(v["m"][m].get("band_low_breach", 0) for v in group.values())
             print(f"  {m}  QLIKE median {np.nanmedian(q):7.4f}  "
                   f"blow-ups {int(np.sum(q > CATASTROPHE)):>2}  "
                   f"beats EWMA {beatB:4.0%}  | 21d median "
                   f"{np.nanmedian(q21):7.4f}  | 99% breach median "
-                  f"{np.median(ex):.2%}  Kupiec-rejected {np.mean(kp < 0.05):4.0%}")
+                  f"{np.median(ex):.2%}  Kupiec-rejected {np.mean(kp < 0.05):4.0%}"
+                  f"  | 90% band held {bi / bn if bn else float('nan'):.1%} of {bn}"
+                  f" (below: {bl / bn if bn else float('nan'):.1%}, claims 5%)")
     summary(stocks, "ALL")
     summary({k: v for k, v in stocks.items() if v["eligible"]}, "GARCH-ELIGIBLE")
     summary({k: v for k, v in stocks.items() if not v["eligible"]},
@@ -213,7 +233,8 @@ def main() -> None:
         if tk in res:
             v = res[tk]["m"]
             print(f"  {tk}: " + "  ".join(
-                f"{m} q{v[m]['qlike']:.3f} breach {v[m]['exceed']:.2%}"
+                f"{m} q{v[m]['qlike']:.3f} breach {v[m]['exceed']:.2%} "
+                f"band {v[m]['band_inside']}/{v[m]['band_n']}"
                 for m in "ABCP"))
     g = [v["gates"] for v in stocks.values() if v["eligible"]]
     if g:
