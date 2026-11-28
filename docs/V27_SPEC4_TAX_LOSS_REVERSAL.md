@@ -1,7 +1,7 @@
 # Specification #4 — tax-loss selling reversal
 
-**Status:** ⚪ **DRAFT, UNBLOCKED 2026-11-15. Nothing is declared. K is 3/5
-and untouched.** The availability rehearsal showed the universe cannot
+**Status:** ⚪ **DRAFT, UNBLOCKED 2026-11-15; PRIOR SIGNED 2026-11-28 (10%, §⑨).
+Nothing is declared. K is 3/5 and untouched.** The availability rehearsal showed the universe cannot
 contain departures that have no price history (§⓿). The operator chose to
 **pre-register a bound** for that gap rather than buy data: it is criterion 9
 in §⑧. What still has to happen before declaring is in §⑨.
@@ -504,6 +504,28 @@ committed before the read.
 On the prior: five of five reads have returned NOT MET, and this is the
 most-studied anomaly of the three candidates. A signed prior above the
 project's 15% baseline would need an argument this document does not make.
+
+### ✍️ Prior — signed 2026-11-28
+
+> **P(tax-loss selling reversal clears every pre-registered bar in §⑧,
+> criteria 1–9) = 10%, signed Southpaw3234, 2026-11-28.**
+
+Recorded before declaration and before any return has been computed for
+this book: the only data seen so far is the count-only rehearsal in §⓿ (run
+`43671860047`). Below the project's 15% baseline. The number is the
+operator's, given in their own words; no argument beyond it is recorded.
+
+The declaration must copy this into the registry as `result.prior` with
+`result.prior_signed_at: "2026-11-28"`. ⚠️ **One ordering question for the
+declaration:** the input fingerprint above was first written down on
+2026-11-15, before this prior. `validate_qt_phase1.test_pre_read_ordering`
+requires `prior_signed_at <= inputs_fingerprint.recorded_at`. The
+fingerprint must therefore be **re-taken and recorded at declaration**,
+dated then, and must equal the hash above (any mismatch means the input
+moved and the read is refused). Neither the 11-15 rehearsal nor the
+fingerprint computed a return, so the intent of the rule, a prior fixed
+before anyone saw how the data behaved, holds. That reasoning is the
+operator's to accept at declaration, not this document's to assume.
 
 ---
 
