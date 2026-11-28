@@ -85,13 +85,14 @@ def test_hand_computed():
     cyc, cl, b = world(book_daily=0.001, years=[2016])
     m = rx.measure_cycles(cyc, cl, b, rx.DELISTING_BASE)[2016]
     n = len(rx.live_sessions(b, cyc[2016]["entry"], cyc[2016]["exit"]))
-    want = (1 + 0.001 - 0.005) * (1.001) ** (n - 1) - 1
+    want = 1.001 ** n - 1 - 0.005
     check("book-return-hand-computed", abs(m["book_ret"] - want) < 1e-12,
-          f"{m['book_ret']:.10f} vs {want:.10f}: +0.1%/day, 50 bp charged once on the first live day")
+          f"{m['book_ret']:.10f} vs {want:.10f}: +0.1%/day held for {n} sessions, "
+          f"less 50 bp of starting capital, once")
     check("cost-charged-once-per-cycle",
-          abs(m["book_daily"][0] - (0.001 - 0.005)) < 1e-12
-          and all(abs(x - 0.001) < 1e-12 for x in m["book_daily"][1:]),
-          "one round trip a year, not one a day")
+          abs(m["book_daily"][0] - (1.001 - 0.005 - 1)) < 1e-12
+          and abs((1 + pd.Series(m["book_daily"])).prod() - 1 - want) < 1e-12,
+          "one round trip a year, taken at entry; the daily path compounds to the cycle return")
     check("sessions-are-entry-exclusive-exit-inclusive",
           m["n_sessions"] == n and rx.live_sessions(b, cyc[2016]["entry"], cyc[2016]["exit"])[0]
           > pd.Timestamp(cyc[2016]["entry"]),
@@ -142,10 +143,10 @@ def test_delisting():
     alive[t_dead] = series(0.0)
     m_alive = rx.measure_cycles(cyc, alive, b, -0.30)[2019]
     n = len(cyc[2019]["names"])
-    diff = sum(m["book_daily"]) - sum(m_alive["book_daily"])
-    check("death-charged-once-in-the-daily-series", abs(diff - (-0.30 / n)) < 1e-12,
-          f"summed daily difference {diff:+.6f} vs {-0.30 / n:+.6f}: exactly one "
-          f"-30%/n hit for the dead name, not one per remaining day")
+    diff = m["book_ret"] - m_alive["book_ret"]
+    check("death-charged-once-in-the-book", abs(diff - (-0.30 / n)) < 1e-12,
+          f"book difference {diff:+.6f} vs {-0.30 / n:+.6f}: the dead sleeve loses 30% "
+          f"once and is frozen, not charged again each remaining day")
     m100 = rx.measure_cycles(cyc, cl, b, -1.0)[2019]
     pn100 = dict(zip(sorted(cyc[2019]["names"]), m100["per_name_excess"]))
     check("sensitivity-reaches-total-loss", abs(pn100[t_dead] - (-1.0 - 0.005)) < 1e-12)
@@ -219,6 +220,132 @@ def test_verdicts():
     want = sum(reh.phantom_count(c["n_book"]) for c in good["cycles"] if not c["flat"])
     check("criterion-9-uses-the-declared-phantom-rule", p9["phantoms_total"] == want == 30,
           f"{p9['phantoms_total']} phantoms: ceil(2% x 150) = 3 per cycle")
+
+
+# ── 1b. the integrity review's findings, 2026-11-28 ─────────────────────────
+
+def test_buy_and_hold():
+    print("\nthe book is bought once and held (review B1)")
+    cyc, cl, b = world(years=[2017], names=8)
+    rng = np.random.default_rng(7)
+    for t in cyc[2017]["names"]:
+        cl[t] = pd.Series(100 * np.cumprod(1 + rng.normal(0.001, 0.03, len(IDX))), index=IDX)
+    m = rx.measure_cycles(cyc, cl, b, rx.DELISTING_BASE)[2017]
+    want = float(np.mean(m["per_name_gross"])) - 0.005
+    check("book-is-mean-of-held-names-minus-cost", abs(m["book_ret"] - want) < 1e-12,
+          f"{m['book_ret']:.10f} vs {want:.10f} on names with DIFFERENT paths; a daily "
+          f"rebalance would differ here (every earlier fixture had identical paths)")
+    check("per-name-excess-averages-to-cycle-excess",
+          abs(np.mean(m["per_name_excess"]) - m["cycle_excess"]) < 1e-12)
+
+    cyc, cl, b = world(years=range(2015, 2025), names=200)
+    rng = np.random.default_rng(1)
+    for y in cyc:
+        for t in cyc[y]["names"]:
+            side = rng.integers(0, 2, len(IDX))
+            cl[t] = pd.Series(100 * (1 + 0.02 * (2 * side - 1)), index=IDX)
+    r = rx.measure(cyc, cl, b)
+    gone = {m[:2].strip() for m in r["missed"]}
+    check("bid-ask-bounce-world-is-NOT-MET",
+          r["verdict"] == "NOT MET" and {"3", "5", "7"} <= gone and r["ann_excess"] < 0,
+          f"no effect, closes at random on a 4% spread: ann excess {r['ann_excess']:+.4f}, "
+          f"{r['positive_cycles']}/10 positive. Daily rebalancing turned this into "
+          f"+6.8%, t 4.57, 10/10 and cleared seven criteria")
+
+
+def test_criterion_2_can_fail():
+    print("\ncriterion 2 counts names still trading (review S1)")
+    cyc, cl, b = world(book_daily=0.004, years=range(2015, 2025), names=6)
+    s = rx.live_sessions(b, cyc[2022]["entry"], cyc[2022]["exit"])
+    for t in cyc[2022]["names"][:2]:
+        cl[t] = series(0.004)[IDX <= s[3]]
+    r = rx.measure(cyc, cl, b)
+    check("two-deaths-leave-four-trading-and-criterion-2-misses",
+          r["min_trading_names"] == 4 and any(m.startswith("2 ") for m in r["missed"]),
+          "a 6-name book losing two names trades on with 4, below the declared 5. "
+          "The first version could not fail this criterion at all")
+    cyc2, cl2, b2 = world(book_daily=0.004, years=range(2015, 2025), names=6)
+    r2 = rx.measure(cyc2, cl2, b2)
+    check("criterion-2-clears-when-every-session-has-5", r2["min_trading_names"] == 6
+          and not any(m.startswith("2 ") for m in r2["missed"]))
+
+
+def test_stale_exit():
+    print("\na halt across the exit is not a sale at a stale price (review S2)")
+    cyc, cl, b = world(years=[2020], names=6)
+    s = rx.live_sessions(b, cyc[2020]["entry"], cyc[2020]["exit"])
+    names = sorted(cyc[2020]["names"])
+    halted, thin, reused = names[0], names[1], names[2]
+    x = series(0.0)
+    cl[halted] = x[(x.index <= s[-8]) | (x.index > s[-1] + pd.Timedelta(days=10))]
+    cl[thin] = x[(x.index <= s[-4]) | (x.index > s[-1])]
+    cl[reused] = x[(x.index <= s[4]) | (x.index > s[-1] + pd.Timedelta(days=60))]
+    m = rx.measure_cycles(cyc, cl, b, -0.30)[2020]
+    check("halt-spanning-the-exit-is-a-stop",
+          halted in m["delisted"],
+          "no print in the last 7 sessions up to the exit: it could not be sold there, "
+          "even though it trades again in February")
+    check("ticker-reused-after-death-still-dead", reused in m["delisted"],
+          "the last close is taken within the holding window, not over the whole series")
+    check("short-gap-before-exit-flagged-not-charged",
+          thin not in m["delisted"] and thin in m["stale_exit"],
+          "3 quiet sessions before the exit are a thin name, not a death; the exit "
+          "price is not an actual print, and the read counts how often that happens")
+
+
+def test_mean_median_rule():
+    print("\nthe declared mean/median rule (review B2)")
+    check("rule-agree", rx.mean_median_agree([0.1, 0.2, -0.05]) is True)
+    check("rule-lottery-tickets-disagree", rx.mean_median_agree([-0.04] * 6 + [0.5] * 4) is False,
+          "spec #2's shape: the median name lost, a few large winners made the mean positive")
+    check("rule-empty-is-not-vacuous", rx.mean_median_agree([]) is False)
+    cyc, cl, b = world(years=range(2015, 2025), names=10)
+    for y in cyc:
+        for i, t in enumerate(sorted(cyc[y]["names"])):
+            cl[t] = series(-0.0004 if i < 6 else 0.004)
+    r = rx.measure(cyc, cl, b)
+    check("lottery-book-fails-the-rule", r["mean_median_rule"]["per_name"]["agree"] is False
+          and r["verdict"] == "NOT MET",
+          f"per name mean {r['mean_median_rule']['per_name']['mean']:+.4f}, median "
+          f"{r['mean_median_rule']['per_name']['median']:+.4f}")
+    cyc, cl, b = world(book_daily=0.004, names=150)
+    for y in cyc:
+        rng = np.random.default_rng(y)
+        for t in cyc[y]["names"]:
+            cl[t] = pd.Series(100 * np.cumprod(1 + 0.004 + rng.normal(0, 0.002, len(IDX))), index=IDX)
+    real = rx.mean_median_agree
+    rx.mean_median_agree = lambda v: False
+    try:
+        forced = rx.measure(cyc, cl, b)
+    finally:
+        rx.mean_median_agree = real
+    check("verdict-requires-the-rule",
+          len(forced["cleared"]) == 9 and forced["verdict"] == "NOT MET",
+          "all nine bars clear on the strong world, the rule is forced to fail, and "
+          "the verdict must be NOT MET (behavioural, not a reading of the source)")
+
+
+def test_fetch_coverage_and_code():
+    print("\na failed download or uncommitted code refuses the read (review B3, S4)")
+    cyc, cl, b = world(years=[2016, 2017], names=6)
+    full = dict(cl, IWM=b)
+    check("complete-prices-pass", rx.missing_prices(cyc, full) == [])
+    part = {k: v for k, v in full.items() if k not in ("S20163", "IWM")}
+    part["S20171"] = pd.Series([np.nan, np.nan], index=IDX[:2])
+    check("missing-and-empty-and-benchmark-refused",
+          rx.missing_prices(cyc, part) == ["IWM", "S20163", "S20171"],
+          "a rate-limited chunk or an all-NaN column must stop the read, not shrink the book")
+    check("actions-off-master-refused",
+          rx.code_refusal({"GITHUB_ACTIONS": "true", "GITHUB_REF": "refs/heads/v27/x"}, "") is not None)
+    check("actions-master-clean-allowed",
+          rx.code_refusal({"GITHUB_ACTIONS": "true", "GITHUB_REF": "refs/heads/master"}, "") is None)
+    check("uncommitted-code-refused", rx.code_refusal({}, " M run_tax_loss_read.py\n") is not None)
+    snap = rx.snapshot_prices(cyc, cl, b)
+    lo = min(pd.Timestamp(c["entry"]) for c in cyc.values())
+    hi = max(pd.Timestamp(c["exit"]) for c in cyc.values())
+    d = pd.to_datetime(snap["date"])
+    check("price-snapshot-covers-the-windows-only",
+          len(snap) > 0 and d.min() >= lo and d.max() <= hi and "IWM" in set(snap["ticker"]))
 
 
 # ── 2. the declaration ──────────────────────────────────────────────────────
@@ -368,6 +495,11 @@ def main():
     test_flat_and_unpriced()
     test_newey_west_within()
     test_verdicts()
+    test_buy_and_hold()
+    test_criterion_2_can_fail()
+    test_stale_exit()
+    test_mean_median_rule()
+    test_fetch_coverage_and_code()
     test_constants_match_registry()
     test_structure()
     test_ticker_na()

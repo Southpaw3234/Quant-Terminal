@@ -87,6 +87,13 @@ jobs:
       contents: read
       actions: read        # to download the declared book artifact
     steps:
+      # Review S4: a read dispatched from a branch could run modified code.
+      # The script refuses too (exit 8); this stops it before anything installs.
+      - name: Reads run only from master
+        if: inputs.mode == 'read' && github.ref != 'refs/heads/master'
+        run: |
+          echo "::error::mode=read dispatched from ${{ github.ref }}; reads run only from refs/heads/master"
+          exit 8
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -119,10 +126,15 @@ jobs:
             fi
           done
           echo "OK — registry and frozen inputs untouched."
-      - name: Upload the read
-        if: inputs.mode == 'read'
+      # always(): if the guard above fails after a verdict was printed, the
+      # slot is spent and the evidence must still be kept (review S4).
+      - name: Upload the read and the prices it used
+        if: always() && inputs.mode == 'read'
         uses: actions/upload-artifact@v4
         with:
           name: v27-spec4-tax-loss-read
-          path: data/events/tax_loss_read_v1.json
-          if-no-files-found: error
+          path: |
+            data/events/tax_loss_read_v1.json
+            data/events/tax_loss_read_v1_prices.csv
+          if-no-files-found: warn
+          retention-days: 90
