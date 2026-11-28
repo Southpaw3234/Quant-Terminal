@@ -288,6 +288,80 @@
           "WRC/SPA at p < alpha/K_declared = 0.02 is REQUIRED for a pass, with unread slots charged (qt.wrc.event_study_correction)"
         ]
       }
+    },
+    "tax_loss_reversal_v1": {
+      "spec_id": "tax_loss_reversal_v1",
+      "declared_at": "2026-11-28",
+      "read_at": "",
+      "params": {
+        "source_document": "docs/V27_SPEC4_TAX_LOSS_REVERSAL.md -- authoritative prose; this entry copies its \u00a7\u2464 parameters and \u00a7\u2467 criteria verbatim in substance",
+        "hypothesis": "TAX-LOSS SELLING REVERSAL. Within a universe too small for arbitrage capital, the names most exposed to year-end loss realisation (bottom quintile of calendar-year-to-date return) are priced below IWM in late December and recover relative to it through January. LONG-ONLY, hedged with IWM.",
+        "universe": "data/universe/v29_universe_pit.csv -- frozen, point-in-time, ADV $50k-$5M, price >= $2; 152,006 name-months, 3,259 tickers, 2015-09-30 .. 2025-08-31",
+        "membership": "as of the month-end ON OR BEFORE the formation date (30 November)",
+        "ranking_metric": "total return from the prior 31 December close to the formation close (calendar year-to-date, not trailing 12 months)",
+        "selection": "BOTTOM QUINTILE of that metric among eligible names",
+        "entry": "first session ON OR AFTER 15 December, at the close",
+        "exit": "first session ON OR AFTER 31 January, at the close",
+        "cycles": "10: Dec 2015 -> Jan 2016, through Dec 2024 -> Jan 2025",
+        "weighting": "equal, within the book",
+        "minimum_book": "5 names; below that the cycle is flat and REPORTED, not dropped",
+        "benchmark": "IWM, held only while the book is live",
+        "flat_days": "excluded from the measured series; excess is zero by construction",
+        "round_trip_cost_bps": 50,
+        "cost_rule": "charged once per cycle on full turnover",
+        "delisting_assumption": "-30% base case; criterion 8 re-evaluated at 0% and -100% and the verdict must be unchanged",
+        "survivorship_bound": "each cycle charged phantom positions at -100%: 2% of that cycle's book, rounded up, never fewer than 3 (54 phantoms against 2,453 real positions on the rehearsed book)",
+        "standard_error": "Newey-West, lag 10, within cycle",
+        "reality_check": "WRC AND SPA, p < 0.0167 (the V29 panel's family bar 0.05/3, chosen by the operator 2026-11-15 as the stricter of 0.0167 and the v27 bar 0.02); unread slots charged",
+        "criteria": [
+          "1. measured sessions >= 250",
+          "2. book size >= 5 names on every live session of every counted cycle",
+          "3. annualised excess over IWM, net of cost, > 0",
+          "4. Newey-West t on daily excess >= 2.0",
+          "5. cycles with positive excess >= 7 of 10",
+          "6. median PER-NAME holding-period excess > 0",
+          "7. median PER-CYCLE excess > 0",
+          "8. WRC AND SPA p < 0.0167, unchanged under -30%, 0% and -100% delisting",
+          "9. criteria 3, 5 and 7 restated WITH the phantom positions in: each still clears (criterion 4 is NOT restated: a phantom has no daily path)"
+        ],
+        "verdict_rule": "ALL NINE must clear. Any single miss is NOT MET. If the mean and the median disagree, the specification fails.",
+        "selection_code": "extract_tax_loss_book.py, validated by validate_extract_tax_loss.py (selection provably blind to any post-formation outcome)",
+        "book_file": "data/events/tax_loss_book.csv, built by run 42977153884 (artifact v27-spec4-tax-loss-book)",
+        "read_code": "NOT YET WRITTEN. Must refuse any book or panel whose CRLF-normalised sha256 differs from inputs_fingerprint, and must call qt.referee.authorize_read before computing any return.",
+        "terminal_date": "2027-03-31 (programme terminal, unchanged)"
+      },
+      "inputs_fingerprint": {
+        "recorded_at": "2026-11-28",
+        "recorded_at_utc": "2026-11-28T08:45:57Z",
+        "method": "qt.agentio.sha256_normalised (CRLF-normalised sha256)",
+        "book": {
+          "path": "data/events/tax_loss_book.csv",
+          "source": "artifact v27-spec4-tax-loss-book of run 42977153884, re-downloaded 2026-11-28",
+          "sha256": "52b61b0b4dc8412a0aee5e4ea9521f6e1d8726431bfa350202ffbe058c89a17f"
+        },
+        "panel": {
+          "path": "data/universe/v29_universe_pit.csv",
+          "sha256": "3b48776cc092aa910f31398c0c5355bde4c3641b2959764acbf78d9fa88773f7"
+        },
+        "note": "Re-taken at declaration, AFTER the prior was signed (2026-11-28, commit fc8c220). Both hashes equal those first noted in the source document on 2026-11-15 during the count-only rehearsal, so the inputs did not move. Neither the 2026-11-15 noting nor this one computed a return."
+      },
+      "availability_rehearsal": {
+        "run": "43671860047",
+        "date": "2026-11-15",
+        "kind": "count only -- no return computed, Referee not consulted, K unchanged",
+        "found": "10 of 10 cycles carry a book; 2,453 positions across 1,359 tickers; 1,359 of 1,359 with usable price history; 0 of 2,453 stopped trading inside their window -- i.e. the universe is survivors, which is why criterion 9 exists"
+      },
+      "result": {
+        "prior": "P(tax_loss_reversal_v1 clears every pre-registered bar, criteria 1-9) = 10%, signed Southpaw3234, 2026-11-28 -- recorded BEFORE declaration and before any return was computed for this book (commit fc8c220). Below the 15% project prior. The number is the operator's; no argument beyond it was recorded.",
+        "prior_signed_at": "2026-11-28",
+        "declaration_note": "Declared 2026-11-28. A DECLARATION SPENDS NOTHING; only a read does. K stays 3/5 until this specification is read. Changing any parameter above is a NEW specification and a different slot.",
+        "caveats_to_travel_with_any_number": [
+          "TEN DECEMBERS, NOT THREE HUNDRED DAYS. ~300 daily observations are ten correlated annual episodes; the effective sample is close to ten. A daily t overstates the evidence; criterion 5 does the real work.",
+          "THE UNIVERSE IS SURVIVORS. The price source serves no history for companies that stopped trading. Criterion 9 is a pre-registered penalty for that, not a correction of it.",
+          "THE MOST-STUDIED CALENDAR ANOMALY. Published as decayed on institutional universes; this tests only whether it survives below them.",
+          "A PASS WOULD NOT ESTABLISH capacity, persistence, or that the mechanism is tax-loss selling rather than another December effect (source document \u00a7\u2469)."
+        ]
+      }
     }
   }
 }

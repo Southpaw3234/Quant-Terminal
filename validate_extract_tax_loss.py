@@ -262,19 +262,45 @@ def test_declared_parameters():
           "§⑥: ten Decembers is the effective sample size, not 300 days")
 
 
-def test_spec4_tax_loss_not_declared():
-    print("\nthe slot is still unspent")
+def test_spec4_tax_loss_declared():
+    print("\nthe declaration matches the code that selects the book")
     import json
     from pathlib import Path
     specs = json.loads(
         Path("data/registry/specifications.json").read_text(encoding="utf-8")
     ).get("specifications", {})
-    # ⚠️ TRIPWIRE. MEANT to go red the day this specification is declared.
-    check("tax-loss-not-declared",
-          not any(s.startswith("tax_loss") for s in specs),
-          f"no tax_loss specification in the registry — the extractor "
-          f"exists, the slot does not. {len(specs)} declared, and declaring "
-          f"is what spends K, not this file")
+    # Was the tripwire `tax-loss-not-declared`, MEANT to go red the day this
+    # specification was declared. It went red on 2026-11-28 when the operator
+    # declared tax_loss_reversal_v1, and is replaced by checks on the
+    # declaration itself: present once, unread, prior first, and saying the
+    # same thing as the extractor -- a registry and an extractor that
+    # disagree would make the read measure something nobody declared.
+    tl = [k for k in specs if k.startswith("tax_loss")]
+    check("tax-loss-declared-once", tl == ["tax_loss_reversal_v1"], f"{tl}")
+    s = specs.get("tax_loss_reversal_v1") or {}
+    p, res, fp = s.get("params") or {}, s.get("result") or {}, s.get("inputs_fingerprint") or {}
+    check("tax-loss-declared-unread", not s.get("read_at"),
+          "declaring spends nothing; a read_at here would mean slot 4 is spent")
+    check("tax-loss-prior-signed-first",
+          res.get("prior_signed_at", "~") <= s.get("declared_at", "")
+          and res.get("prior_signed_at", "~") <= fp.get("recorded_at", ""),
+          f"prior {res.get('prior_signed_at')} / declared {s.get('declared_at')} "
+          f"/ inputs {fp.get('recorded_at')}")
+    check("tax-loss-fingerprints-pinned",
+          (fp.get("book") or {}).get("sha256") == "52b61b0b4dc8412a0aee5e4ea9521f6e1d8726431bfa350202ffbe058c89a17f"
+          and (fp.get("panel") or {}).get("sha256") == "3b48776cc092aa910f31398c0c5355bde4c3641b2959764acbf78d9fa88773f7",
+          "the read must refuse any other book or panel")
+    text = json.dumps(p)
+    check("tax-loss-declaration-matches-extractor",
+          "15 December" in p.get("entry", "") and ex.ENTRY_DAY == 15 and ex.ENTRY_MONTH == 12
+          and "31 January" in p.get("exit", "") and ex.EXIT_DAY == 31 and ex.EXIT_MONTH == 1
+          and "BOTTOM QUINTILE" in p.get("selection", "") and ex.QUANTILE == 0.20
+          and p.get("minimum_book", "").startswith(f"{ex.MIN_BOOK} names")
+          and f"Dec {ex.FIRST_CYCLE}" in p.get("cycles", "") and f"Dec {ex.LAST_CYCLE}" in p.get("cycles", "")
+          and ex.BENCHMARK in p.get("benchmark", "")
+          and ex.PANEL in text,
+          "entry, exit, quantile, minimum book, cycles, benchmark and panel")
+
 
 
 def test_rehearsal_refuses_a_survivor_universe():
@@ -399,7 +425,7 @@ def main():
     test_ytd_returns()
     test_build_keeps_thin_cycles_visible()
     test_declared_parameters()
-    test_spec4_tax_loss_not_declared()
+    test_spec4_tax_loss_declared()
     test_rehearsal_refuses_a_survivor_universe()
 
     print("\n" + "=" * 70)
