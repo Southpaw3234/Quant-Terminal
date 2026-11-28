@@ -1,7 +1,9 @@
 # Specification #4 — tax-loss selling reversal
 
-**Status:** ⚪ **DRAFT, UNBLOCKED 2026-11-15; PRIOR SIGNED 2026-11-28 (10%, §⑨).
-Nothing is declared. K is 3/5 and untouched.** The availability rehearsal showed the universe cannot
+**Status:** 🔵 **DECLARED 2026-11-28 as `tax_loss_reversal_v1`; prior signed
+first, the same day (10%, §⑨). Unread. K is 3/5 and untouched — a declaration
+spends nothing; the read will be 4/5.** The input fingerprints were re-taken at
+declaration and match those noted on 2026-11-15. The availability rehearsal showed the universe cannot
 contain departures that have no price history (§⓿). The operator chose to
 **pre-register a bound** for that gap rather than buy data: it is criterion 9
 in §⑧. What still has to happen before declaring is in §⑨.
