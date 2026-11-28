@@ -1227,7 +1227,10 @@ function renderPlain(brief, an, mac){
     cards.push(pcard("Company news on " + (an.day || "the last filing day"), "",
       "<ul>" + newsLines.join("") + "</ul>" +
       (ref[63] ? "" : '<p class="note">The "ordinary day" comparison appears from the next nightly run.</p>'),
-      "<b>In practice:</b> a type that matches an ordinary day tells you little on its own. A listing-rule warning or new distress language at a company you hold is a reason to read its filing today."));
+      "<b>In practice:</b> a type that matches an ordinary day tells you little on its own. A listing-rule warning or new distress language at a company you hold is a reason to read its filing today." +
+      // Added 2026-11-28: the price source has no history for companies that
+      // stopped trading (838/838 and 1,359/1,359 complete in two rehearsals).
+      "<br><b>A known gap:</b> these histories only include companies that still trade. Companies that failed after events like these are missing, so real outcomes were somewhat worse than shown, most of all for warning-type events."));
 
   // 5. insiders
   var clusters = (an && an.cluster_events) || [];
