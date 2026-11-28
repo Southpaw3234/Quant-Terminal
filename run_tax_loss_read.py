@@ -579,8 +579,9 @@ def main() -> None:
     receipts = {}
     for label, path in (("book", BOOK), ("panel", PANEL)):
         if not os.path.exists(path):
-            print(f"[tl] missing {path} -- fetch the declared {label} "
-                  f"(book: artifact v27-spec4-tax-loss-book of run 42977153884)")
+            print(f"[tl] missing {path} -- the declared {label} (book: committed at "
+                  f"data/events/tax_loss_book.csv since 2026-11-28; first built by "
+                  f"run 42977153884)")
             sys.exit(6)
         ok, why, receipts[label] = gu.verify_input(path, fp.get(label), strict=True)
         print(f"[tl] {why}")

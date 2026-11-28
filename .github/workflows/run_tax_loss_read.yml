@@ -27,10 +27,6 @@ on:
         description: 'Second switch. Required for mode=read. Leave false unless you mean it.'
         type: boolean
         default: false
-      book_run_id:
-        description: 'Run id holding the v27-spec4-tax-loss-book artifact (the declared one)'
-        type: string
-        default: '42977153884'
   push:
     branches:
       - 'master'
@@ -47,6 +43,7 @@ on:
       - 'qt/guards.py'
       - 'qt/referee.py'
       - 'data/registry/specifications.json'
+      - 'data/events/tax_loss_book.csv'
       - '.github/workflows/run_tax_loss_read.yml'
 
 permissions:
@@ -85,7 +82,6 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: read
-      actions: read        # to download the declared book artifact
     steps:
       # Review S4: a read dispatched from a branch could run modified code.
       # The script refuses too (exit 8); this stops it before anything installs.
@@ -100,27 +96,25 @@ jobs:
           python-version: '3.11'
       - name: Install deps
         run: pip install "numpy<2.4" pandas "yfinance>=0.2.40,<2"
-      - name: Fetch the declared book
-        uses: actions/download-artifact@v4
-        with:
-          name: v27-spec4-tax-loss-book
-          path: data/events
-          run-id: ${{ inputs.book_run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+      # The declared book is committed at data/events/tax_loss_book.csv
+      # (2026-11-28). It used to be fetched from run 42977153884's artifact,
+      # which expires 2027-02-09 -- seven weeks before the 2027-03-31 terminal
+      # date. The script still refuses it unless its sha256 matches the
+      # registry, so the committed copy is held to the same identity check.
       - name: Run
         env:
           QT_TL_MODE: ${{ inputs.mode }}
           QT_TL_CONFIRM_READ: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'read' && inputs.confirm_read) && '1' || '0' }}
         run: |
           set -u
-          echo "mode=$QT_TL_MODE confirm=$QT_TL_CONFIRM_READ book_run=${{ inputs.book_run_id }}"
+          echo "mode=$QT_TL_MODE confirm=$QT_TL_CONFIRM_READ"
           python run_tax_loss_read.py
       - name: Guard — registry and frozen inputs untouched
         if: always()
         run: |
           set -u
           for f in data/registry/specifications.json data/registry/v29_specifications.json \
-                   data/universe/v29_universe_pit.csv; do
+                   data/universe/v29_universe_pit.csv data/events/tax_loss_book.csv; do
             if ! git diff --quiet -- "$f" 2>/dev/null; then
               echo "::error::$f is frozen and was modified"; exit 1
             fi
