@@ -374,6 +374,87 @@ def test_constants_match_registry():
           "the read imports the rehearsal's phantom functions rather than restating them")
 
 
+def test_amendment_a1():
+    print("\namendment A1: listed tickers with no history are held and charged, 2026-11-29")
+    cyc, cl, b = world(book_daily=0.0, years=[2019])
+    names = sorted(cyc[2019]["names"])
+    gone, priced = names[0], names[1]
+    s = rx.live_sessions(b, cyc[2019]["entry"], cyc[2019]["exit"])
+    del cl[gone]
+    cl[priced] = series(0.003)
+    listed = frozenset({gone, priced})
+
+    vals = {}
+    for d in (-0.30, 0.0, -1.0):
+        m = rx.measure_cycles(cyc, cl, b, d, listed)[2019]
+        vals[d] = dict(zip(sorted(n for n in names), m["per_name_gross"]))[gone]
+    check("a1-charged-at-the-declared-delisting-return",
+          abs(vals[-0.30] + 0.30) < 1e-12 and abs(vals[0.0]) < 1e-12 and abs(vals[-1.0] + 1.0) < 1e-12,
+          f"gross {vals[-0.30]:+.4f} / {vals[0.0]:+.4f} / {vals[-1.0]:+.4f} under -30% / 0% / -100%: "
+          f"the sleeve is 0.70 / 1.00 / 0.00 from the first live session")
+    m = rx.measure_cycles(cyc, cl, b, -0.30, listed)[2019]
+    check("a1-counts-in-the-book-not-as-trading",
+          m["n_book"] == 6 and m["unpriced_at_entry"] == [] and m["a1_charged"] == [gone]
+          and m["min_trading_names"] == 5 and gone in m["delisted"],
+          f"n_book {m['n_book']}, trading {m['min_trading_names']}, charged {m['a1_charged']}")
+    want = 1.003 ** len(s) - 1
+    got = dict(zip(names, m["per_name_gross"]))[priced]
+    check("a1-listed-ticker-that-prices-uses-its-prices",
+          abs(got - want) < 1e-12 and priced not in m["a1_charged"],
+          f"{got:.8f} vs {want:.8f}: the list exempts a refusal, it does not override a price")
+    m0 = rx.measure_cycles(cyc, cl, b, -0.30)[2019]
+    check("a1-inverted-without-the-list-the-name-is-dropped",
+          m0["unpriced_at_entry"] == [gone] and m0["n_book"] == 5 and m0["a1_charged"] == [],
+          "proves the list is what changes the treatment: the old path drops it (survivor bias)")
+
+    full = dict(cl, IWM=b)
+    check("a1-unlisted-missing-still-refuses",
+          rx.missing_prices(cyc, full) == [gone] and rx.missing_prices(cyc, full, listed) == [],
+          "exit 7 stays for every ticker A1 does not name")
+    nob = {k: v for k, v in full.items() if k != "IWM"}
+    check("a1-never-excuses-the-benchmark",
+          rx.missing_prices(cyc, nob, frozenset({"IWM", gone})) == ["IWM"])
+
+    cyc10, cl10, b10 = world(book_daily=0.001, years=range(2015, 2025), names=8)
+    g10 = sorted(cyc10[2022]["names"])[0]
+    del cl10[g10]
+    r = rx.measure(cyc10, cl10, b10, frozenset({g10}))
+    check("a1-reaches-every-criterion-8-sensitivity",
+          all(v["n_stopped_positions"] == 1 for v in r["criterion_8"].values())
+          and r["positions"]["a1_charged_at_entry"] == 1 and "amendment A1" in r["criterion_8_note"],
+          f"{ {k: v['n_stopped_positions'] for k, v in r['criterion_8'].items()} }")
+
+    reg = json.load(open("data/registry/specifications.json", encoding="utf-8"))
+    spec = reg["specifications"]["tax_loss_reversal_v1"]
+    lst = rx.a1_tickers(spec)
+    check("a1-list-read-from-the-registry",
+          lst == frozenset({"ACHV", "CHAI", "DDC", "EVFM", "EZRA", "ITGR", "KPTI",
+                            "RAASY", "SNTI", "SOS", "SSTI", "TBIO"}), f"{sorted(lst)}")
+    check("a1-absent-means-empty", rx.a1_tickers({}) == frozenset())
+    try:
+        rx.a1_tickers({"amendments": [{"id": "A1", "no_history_tickers": "ACHV"}]})
+        bad = False
+    except ValueError:
+        bad = True
+    check("a1-malformed-fails-closed", bad, "a string where a list belongs refuses the read")
+    lits = {n.value for n in ast.walk(ast.parse(inspect.getsource(rx)))
+            if isinstance(n, ast.Constant) and isinstance(n.value, str)}
+    check("a1-no-ticker-literal-in-the-script", not (lits & set(lst)),
+          "the list lives in the dated registry entry; editable code cannot widen it")
+    a = [x for x in spec.get("amendments", []) if x.get("id") == "A1"][0]
+    rec = spec["inputs_fingerprint"]["recorded_at"]
+    check("a1-recorded-after-inputs-and-before-any-read",
+          rec <= a["recorded_at"] and (not spec.get("read_at") or a["recorded_at"] <= spec["read_at"])
+          and a.get("chosen_without_prices") is True,
+          f"inputs {rec} <= A1 {a['recorded_at']} <= read {spec.get('read_at') or 'unread'}")
+    main = [f for f in ast.walk(ast.parse(inspect.getsource(rx)))
+            if isinstance(f, ast.FunctionDef) and f.name == "main"][0]
+    calls = {n.func.id: len(n.args) for n in ast.walk(main)
+             if isinstance(n, ast.Call) and isinstance(n.func, ast.Name)
+             and n.func.id in ("measure", "missing_prices")}
+    check("a1-main-hands-the-list-to-both", calls == {"measure": 4, "missing_prices": 3}, f"{calls}")
+
+
 # ── 3. structure: what the code COULD do ────────────────────────────────────
 
 def _imports_at_module_level(mod) -> set:
@@ -398,8 +479,8 @@ def test_structure():
                         for n in ast.walk(f))]
     check("only-fetch-imports-yfinance", fetchers == ["fetch"], f"{fetchers}")
     check("measure-takes-prices-as-arguments",
-          list(inspect.signature(rx.measure).parameters) == ["cycles", "closes", "bench"],
-          "the arithmetic is handed prices; it cannot fetch its own")
+          list(inspect.signature(rx.measure).parameters) == ["cycles", "closes", "bench", "no_history"],
+          "the arithmetic is handed prices (and A1's list); it cannot fetch its own")
     main = [f for f in ast.walk(ast.parse(inspect.getsource(rx)))
             if isinstance(f, ast.FunctionDef) and f.name == "main"][0]
 
@@ -501,6 +582,7 @@ def main():
     test_mean_median_rule()
     test_fetch_coverage_and_code()
     test_constants_match_registry()
+    test_amendment_a1()
     test_structure()
     test_ticker_na()
     test_switches()

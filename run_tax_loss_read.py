@@ -218,8 +218,40 @@ def nw_t_within(groups: list, lag: int = NW_LAG) -> float:
     return float(mu / math.sqrt(S / n))
 
 
+def a1_tickers(spec: dict) -> frozenset:
+    """The tickers amendment A1 covers, read from the REGISTRY entry.
+
+    A1 (approved 2026-11-29, spec §⑪): two read dispatches (runs 46232895592,
+    46233886267) refused because yfinance no longer serves 10 tickers it
+    priced at the 2026-11-15 rehearsal, and 2 more fail on CI. The list lives
+    in the registry, not in this script, so it is fixed in the dated record
+    and editable code cannot widen it.
+
+    Fails closed: an amendments field that is present but malformed raises,
+    and the read stops before any price is fetched."""
+    out = set()
+    for a in spec.get("amendments") or []:
+        if not isinstance(a, dict) or a.get("id") != "A1":
+            continue
+        lst = a.get("no_history_tickers")
+        if not isinstance(lst, list) or not lst or not all(isinstance(t, str) and t.strip() for t in lst):
+            raise ValueError("amendment A1 is present but its no_history_tickers is malformed")
+        out |= {t.strip().upper() for t in lst}
+    return frozenset(out)
+
+
+def _a1_position(sessions: pd.DatetimeIndex) -> dict:
+    """A1's treatment: held, but stopped before the first live session.
+
+    sleeve_values then freezes it at 1.0 x (1 + delisting_return) from the
+    first live session -- the existing death path, no new arithmetic. It
+    counts in n_book and never as trading (criterion 2)."""
+    return {"rel": pd.Series(1.0, index=sessions), "stopped_after": -1,
+            "exit_is_print": False}
+
+
 def measure_cycles(cycles: dict, closes: dict, bench: pd.Series,
-                   delisting_return: float) -> dict:
+                   delisting_return: float, no_history: frozenset = frozenset()) -> dict:
     """Per-cycle daily series and holding-period numbers under one delisting
     assumption. Flat cycles are REPORTED with zero excess, never dropped.
 
@@ -238,15 +270,23 @@ def measure_cycles(cycles: dict, closes: dict, bench: pd.Series,
     Cost: 50 bp of the starting capital, taken at entry, so the cycle's net
     return is EXACTLY the mean of the names' gross holding returns minus
     50 bp, and the per-name excesses average to the cycle excess.
+
+    ⚠️ DELIBERATE DIFFERENCE, amendment A1 (2026-11-29): a name in
+    `no_history` with no close at entry is NOT dropped as unpriced -- the
+    rehearsal priced it at entry, so dropping it would be survivor bias. It
+    is held and charged as stopped before the first live session.
     """
     c_frac = COST_BPS / 10_000.0
     out = {}
     for cyc in sorted(cycles):
         c = cycles[cyc]
         sessions = live_sessions(bench, c["entry"], c["exit"])
-        pos, unpriced = {}, []
+        pos, unpriced, a1 = {}, [], []
         for t in c["names"]:
             p = position_path(closes[t], c["entry"], sessions) if t in closes else None
+            if p is None and t in no_history and len(sessions):
+                p = _a1_position(sessions)
+                a1.append(t)
             if p is None:
                 unpriced.append(t)
             else:
@@ -255,7 +295,7 @@ def measure_cycles(cycles: dict, closes: dict, bench: pd.Series,
         b = bench.pct_change().reindex(sessions).fillna(0.0)
         rec = {"cycle": cyc, "entry": c["entry"], "exit": c["exit"],
                "n_named": len(c["names"]), "n_book": n,
-               "unpriced_at_entry": sorted(unpriced),
+               "unpriced_at_entry": sorted(unpriced), "a1_charged": sorted(a1),
                "n_sessions": int(len(sessions)), "flat": n < MIN_BOOK}
         if rec["flat"] or len(sessions) == 0:
             rec.update(flat=True, excess_daily=[], book_daily=[], bench_daily=[],
@@ -313,13 +353,17 @@ def _wrc_spa(excess: list) -> tuple:
     return float(p_w), float(p_s)
 
 
-def measure(cycles: dict, closes: dict, bench: pd.Series) -> dict:
+def measure(cycles: dict, closes: dict, bench: pd.Series,
+            no_history: frozenset = frozenset()) -> dict:
     """Every criterion of §⑧. Returns the numbers AND the verdict.
 
     Each bar is reported as cleared or missed, so a near miss reads as a
     near miss. ALL NINE must clear; any single miss is NOT MET.
+
+    `no_history` is amendment A1's list; it reaches every delisting
+    sensitivity, so criterion 8 re-prices A1's names at 0% and -100% too.
     """
-    base = measure_cycles(cycles, closes, bench, DELISTING_BASE)
+    base = measure_cycles(cycles, closes, bench, DELISTING_BASE, no_history)
     counted = [r for r in base.values() if not r["flat"]]
     book_d = [x for r in counted for x in r["book_daily"]]
     bench_d = [x for r in counted for x in r["bench_daily"]]
@@ -368,7 +412,7 @@ def measure(cycles: dict, closes: dict, bench: pd.Series) -> dict:
     # unchanged across them, so it clears only if it clears under every one.
     sens = {}
     for d in DELISTING_SENSITIVITIES:
-        m = base if d == DELISTING_BASE else measure_cycles(cycles, closes, bench, d)
+        m = base if d == DELISTING_BASE else measure_cycles(cycles, closes, bench, d, no_history)
         e = [x for r in m.values() if not r["flat"] for x in r["excess_daily"]]
         if len(e) >= 2:
             pw, ps = _wrc_spa(e)
@@ -385,7 +429,10 @@ def measure(cycles: dict, closes: dict, bench: pd.Series) -> dict:
         "so all three delisting assumptions produce the same series (criterion 9 "
         "is the declared answer to that)"
         if all(v["n_stopped_positions"] == 0 for v in sens.values()) else
-        f"{sens[str(DELISTING_BASE)]['n_stopped_positions']} position(s) stopped trading in their window")
+        f"{sens[str(DELISTING_BASE)]['n_stopped_positions']} position(s) stopped trading in their window"
+        + (f", of which {n_a1} are amendment A1's, charged at entry because the price "
+           f"source no longer serves them"
+           if (n_a1 := sum(len(r["a1_charged"]) for r in base.values())) else ""))
     c8 = all(v["clears"] for v in sens.values())
     bar(c8, "8 WRC and SPA p < " + str(WRC_BAR) + " under delisting "
             + ", ".join(f"{k}: {v['wrc_p']:.4f}/{v['spa_p']:.4f}" for k, v in sens.items()))
@@ -441,6 +488,7 @@ def measure(cycles: dict, closes: dict, bench: pd.Series) -> dict:
         "named": sum(r["n_named"] for r in base.values()),
         "priced_at_entry": sum(r["n_book"] for r in base.values()),
         "unpriced_at_entry": sum(len(r["unpriced_at_entry"]) for r in base.values()),
+        "a1_charged_at_entry": sum(len(r["a1_charged"]) for r in base.values()),
         "stopped_trading_in_window": sum(len(r["delisted"]) for r in base.values()),
         "exit_not_an_actual_print": sum(len(r["stale_exit"]) for r in base.values())}
     return res
@@ -492,16 +540,19 @@ def fetch(tickers) -> tuple:
     return out, out.get(BENCHMARK)
 
 
-def missing_prices(cycles: dict, closes: dict) -> list:
-    """Every book ticker, and the benchmark, with no price history at all.
+def missing_prices(cycles: dict, closes: dict, allowed: frozenset = frozenset()) -> list:
+    """Every book ticker, and the benchmark, with no price history at all,
+    EXCEPT tickers amendment A1 lists (`allowed`), which measure_cycles holds
+    and charges instead. The benchmark is never allowed to be missing.
 
-    The rehearsal (run 43671860047) priced 1,359 of 1,359, so ANY missing name
-    on the read is a failed download, not the market. A read that went ahead
-    would shrink the books, and the phantom counts with them, and print a
-    permanent verdict on a smaller book (review B3)."""
+    The rehearsal (run 43671860047) priced 1,359 of 1,359, so ANY other
+    missing name on the read is a failed download, not the market. A read
+    that went ahead would shrink the books, and the phantom counts with them,
+    and print a permanent verdict on a smaller book (review B3)."""
     need = {t for c in cycles.values() for t in c["names"]} | {BENCHMARK}
-    return sorted(t for t in need if t not in closes or closes[t] is None
-                  or len(closes[t].dropna()) == 0)
+    return sorted(t for t in need if (t not in closes or closes[t] is None
+                                      or len(closes[t].dropna()) == 0)
+                  and (t == BENCHMARK or t not in allowed))
 
 
 def code_refusal(env: dict, porcelain: str) -> "str | None":
@@ -574,6 +625,10 @@ def main() -> None:
     if not spec:
         print(f"[tl] {SPEC_ID} is not declared in {REGISTRY}"); sys.exit(1)
     fp = spec.get("inputs_fingerprint") or {}
+    try:
+        no_history = a1_tickers(spec)
+    except ValueError as exc:
+        print(f"[tl] REFUSING: {exc}"); sys.exit(1)
 
     # ── identity first: a substituted input must never cost a slot ────────
     receipts = {}
@@ -588,6 +643,8 @@ def main() -> None:
         if not ok:
             print("[tl] REFUSING -- the inputs are not provably the declared ones.")
             sys.exit(5)
+    print(f"[tl] amendment A1 covers {len(no_history)} ticker(s) from the registry"
+          + (f": {', '.join(sorted(no_history))}" if no_history else ""))
 
     # ── the gate ──────────────────────────────────────────────────────────
     r = ref.Referee(registry_path=REGISTRY)
@@ -619,14 +676,25 @@ def main() -> None:
     cycles = cycles_from_book(read_book(BOOK))
     names = sorted({t for c in cycles.values() for t in c["names"]})
     closes, bench = fetch(names)
-    gone = missing_prices(cycles, closes)
+    gone = missing_prices(cycles, closes, no_history)
     if gone:
         print(f"\n[tl] REFUSING: {len(gone)} of {len(names) + 1} tickers have no price "
-              f"after retries ({', '.join(gone[:20])}{' ...' if len(gone) > 20 else ''}).")
+              f"after retries and are not covered by amendment A1 "
+              f"({', '.join(gone[:20])}{' ...' if len(gone) > 20 else ''}).")
         print("[tl] The rehearsal priced every one, so this is a failed download. NO "
               "return was computed. Re-dispatch later.")
         sys.exit(7)
-    res = measure(cycles, closes, bench)
+    listed = sorted(t for t in no_history if t in names)
+    a1_missing = [t for t in listed if t not in closes]
+    print(f"[tl] amendment A1: {len(listed)} listed ticker(s) in the book; "
+          f"{len(a1_missing)} unpriced and charged as stopped at entry "
+          f"({', '.join(a1_missing) or 'none'}).")
+    res = measure(cycles, closes, bench, no_history)
+    res["amendment_1"] = {
+        "listed_in_book": listed, "unpriced": a1_missing,
+        "priced": [t for t in listed if t in closes],
+        "charged_positions": [{"cycle": c["cycle"], "ticker": t}
+                              for c in res["cycles"] for t in c.get("a1_charged", [])]}
     res["read_at"] = today
     res["provenance"] = provenance(receipts)
     os.makedirs(os.path.dirname(PRICES_OUT) or ".", exist_ok=True)

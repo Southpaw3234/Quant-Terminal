@@ -572,6 +572,20 @@ def test_pre_read_ordering():
                 check(f"prereg-inputs-before-read-{sid}", recorded <= read_at,
                       f"inputs {recorded} <= read {read_at} — the read refuses "
                       f"without a fingerprint recorded first")
+            # Pre-read amendments (first: tax_loss_reversal_v1 A1, 2026-11-29).
+            # An amendment is legitimate only because no return had been seen,
+            # so its date must sit after the inputs and before any read.
+            for a in spec.get("amendments") or []:
+                aid, at = a.get("id", "?"), a.get("recorded_at") or ""
+                check(f"prereg-amendment-{aid}-dated-{sid}", bool(at),
+                      f"amendment {aid} recorded_at {at or 'MISSING'}")
+                if at and recorded:
+                    check(f"prereg-amendment-{aid}-after-inputs-{sid}", recorded <= at,
+                          f"inputs {recorded} <= amendment {at}")
+                if at and read_at:
+                    check(f"prereg-amendment-{aid}-before-read-{sid}", at <= read_at,
+                          f"amendment {at} <= read {read_at} — an amendment made "
+                          f"after a read is renegotiation")
 
 
 def main():
