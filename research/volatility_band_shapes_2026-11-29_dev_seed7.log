@@ -1,0 +1,43 @@
+$LESL: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$BGI: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$LGMK: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+
+3 Failed downloads:
+['LESL', 'BGI', 'LGMK']: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+[vol] pool 2945, run-1 excluded 150, drawn 150 (seed 7) + SPY, IWM
+[vol] 25/152  31s
+[vol] 125/152  150s
+
+[vol] evaluated 94 stocks; skipped 56
+
+── ALL: 94 stocks
+  A  QLIKE median  3.5828  blow-ups  1  beats EWMA   0%  | 21d median  6.6051  | 99% breach median 1.71%  Kupiec-rejected  67%  | 90% band held 88.0% of 5170 (below: 6.5%, claims 5%)
+  B  QLIKE median  3.5828  blow-ups  1  beats EWMA   0%  | 21d median  6.6051  | 99% breach median 1.03%  Kupiec-rejected   3%  | 90% band held 88.0% of 5170 (below: 6.5%, claims 5%)
+  C  QLIKE median  3.5690  blow-ups  2  beats EWMA  66%  | 21d median  6.5787  | 99% breach median 0.98%  Kupiec-rejected  28%  | 90% band held 91.5% of 5170 (below: 4.7%, claims 5%)
+  P  QLIKE median  3.4845  blow-ups  1  beats EWMA  38%  | 21d median  6.5643  | 99% breach median 1.03%  Kupiec-rejected   3%  | 90% band held 89.2% of 5170 (below: 6.0%, claims 5%)
+
+── GARCH-ELIGIBLE: 42 stocks
+  A  QLIKE median  3.0093  blow-ups  1  beats EWMA   0%  | 21d median  6.1410  | 99% breach median 1.71%  Kupiec-rejected  62%  | 90% band held 88.6% of 2310 (below: 5.8%, claims 5%)
+  B  QLIKE median  3.0093  blow-ups  1  beats EWMA   0%  | 21d median  6.1410  | 99% breach median 0.94%  Kupiec-rejected   2%  | 90% band held 88.6% of 2310 (below: 5.8%, claims 5%)
+  C  QLIKE median  2.9964  blow-ups  0  beats EWMA  86%  | 21d median  6.0619  | 99% breach median 0.98%  Kupiec-rejected   7%  | 90% band held 92.1% of 2310 (below: 4.1%, claims 5%)
+  P  QLIKE median  2.9898  blow-ups  1  beats EWMA  86%  | 21d median  6.0619  | 99% breach median 1.03%  Kupiec-rejected   2%  | 90% band held 91.2% of 2310 (below: 4.6%, claims 5%)
+
+── NOT ELIGIBLE (policy = EWMA-FHS): 52 stocks
+  A  QLIKE median  4.2557  blow-ups  0  beats EWMA   0%  | 21d median  7.4345  | 99% breach median 1.79%  Kupiec-rejected  71%  | 90% band held 87.6% of 2860 (below: 7.1%, claims 5%)
+  B  QLIKE median  4.2557  blow-ups  0  beats EWMA   0%  | 21d median  7.4345  | 99% breach median 1.03%  Kupiec-rejected   4%  | 90% band held 87.6% of 2860 (below: 7.1%, claims 5%)
+  C  QLIKE median  4.2623  blow-ups  2  beats EWMA  50%  | 21d median  7.6154  | 99% breach median 0.98%  Kupiec-rejected  44%  | 90% band held 91.0% of 2860 (below: 5.1%, claims 5%)
+  P  QLIKE median  4.2557  blow-ups  0  beats EWMA   0%  | 21d median  7.4345  | 99% breach median 1.03%  Kupiec-rejected   4%  | 90% band held 87.6% of 2860 (below: 7.1%, claims 5%)
+  SPY: A q0.975 breach 2.14% band 50/55  B q0.975 breach 0.68% band 50/55  C q0.908 breach 1.45% band 53/55  P q0.894 breach 1.11% band 53/55
+  IWM: A q1.739 breach 1.62% band 48/55  B q1.739 breach 0.51% band 48/55  C q1.742 breach 1.03% band 48/55  P q1.736 breach 0.94% band 49/55
+
+  eligible stocks: GJR used in 1996 of 2352 refit blocks (85%); refused: {'persistence': 343, 'fit': 8, 'tail': 5}
+
+── ONE-MONTH BAND SHAPE, seed 7: 5170 windows, 55 calendar months, 94 stocks (2860 windows on not-eligible names)
+  N  held 89.2% (claims 90%)  below 6.0%  above 4.9%  | not-eligible: held 87.6%, below 7.1% (claims 5%)
+  E  held 90.1% (claims 90%)  below 5.1%  above 4.8%  | not-eligible: held 88.2%, below 6.0% (claims 5%)
+  M  held 92.1% (claims 90%)  below 4.2%  above 3.7%  | not-eligible: held 91.2%, below 4.7% (claims 5%)
+  E vs N: (a) error 0.06% vs 0.83%, improvement 90% CI [-0.83%, +1.30%]  (b) 0.98% vs 2.10%, CI [+0.38%, +1.75%]  (c) 0.16% vs 0.15%  -> QUALIFIES
+  M vs N: (a) error 2.05% vs 0.83%, improvement 90% CI [-2.71%, +1.20%]  (b) 0.31% vs 2.10%, CI [-0.42%, +2.97%]  (c) 1.27% vs 0.15%  -> does not qualify
+  RULE PICKS: E
+
+[vol] wrote C:/Users/cornw/AppData/Local/Temp/claude/d4c36439be3a8960/d2761d5b-83b7-4c72-b2f2-7bb7e0289d27/scratchpad/band_dev.json. No return predicted, K unchanged.

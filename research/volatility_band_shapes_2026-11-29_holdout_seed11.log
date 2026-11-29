@@ -1,0 +1,58 @@
+$SPKL: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$LRHC: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$MERC: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$ADIL: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$GOEVQ: possibly delisted; no price data found  (1d 2015-06-01 -> 2025-09-01)
+$PHGE: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$PTLE: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+$AEAE: possibly delisted; no timezone found
+$BWMN: possibly delisted; no price data found  (1d 2015-06-01 -> 2025-09-01)
+$NSTS: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+
+10 Failed downloads:
+['SPKL', 'LRHC', 'MERC', 'ADIL', 'PHGE', 'PTLE', 'NSTS']: Data doesn't exist for startDate = 1433131200, endDate = 1756699200
+['GOEVQ', 'BWMN']: possibly delisted; no price data found  (1d 2015-06-01 -> 2025-09-01)
+['AEAE']: possibly delisted; no timezone found
+[vol] development sample (seed 7, 150) excluded
+[vol] pool 2945, run-1 excluded 150, drawn 300 (seed 11) + SPY, IWM
+[vol] 50/302  65s
+[vol] 125/302  188s
+[vol] 150/302  210s
+[vol] 200/302  270s
+[vol] 225/302  301s
+[vol] 250/302  336s
+[vol] 275/302  361s
+
+[vol] evaluated 187 stocks; skipped 113
+
+── ALL: 187 stocks
+  A  QLIKE median  3.5757  blow-ups  1  beats EWMA   0%  | 21d median  6.6928  | 99% breach median 1.71%  Kupiec-rejected  65%  | 90% band held 88.7% of 10285 (below: 6.0%, claims 5%)
+  B  QLIKE median  3.5757  blow-ups  1  beats EWMA   0%  | 21d median  6.6928  | 99% breach median 1.03%  Kupiec-rejected   2%  | 90% band held 88.7% of 10285 (below: 6.0%, claims 5%)
+  C  QLIKE median  3.5421  blow-ups  7  beats EWMA  70%  | 21d median  6.7199  | 99% breach median 0.94%  Kupiec-rejected  25%  | 90% band held 91.7% of 10285 (below: 4.3%, claims 5%)
+  P  QLIKE median  3.5415  blow-ups  1  beats EWMA  41%  | 21d median  6.6628  | 99% breach median 1.03%  Kupiec-rejected   3%  | 90% band held 90.5% of 10285 (below: 5.0%, claims 5%)
+
+── GARCH-ELIGIBLE: 94 stocks
+  A  QLIKE median  3.2590  blow-ups  0  beats EWMA   0%  | 21d median  6.3610  | 99% breach median 1.71%  Kupiec-rejected  62%  | 90% band held 88.3% of 5170 (below: 6.3%, claims 5%)
+  B  QLIKE median  3.2590  blow-ups  0  beats EWMA   0%  | 21d median  6.3610  | 99% breach median 1.03%  Kupiec-rejected   0%  | 90% band held 88.3% of 5170 (below: 6.3%, claims 5%)
+  C  QLIKE median  3.1885  blow-ups  0  beats EWMA  83%  | 21d median  6.2447  | 99% breach median 0.94%  Kupiec-rejected  16%  | 90% band held 91.7% of 5170 (below: 4.2%, claims 5%)
+  P  QLIKE median  3.1885  blow-ups  0  beats EWMA  82%  | 21d median  6.2447  | 99% breach median 1.07%  Kupiec-rejected   2%  | 90% band held 91.7% of 5170 (below: 4.3%, claims 5%)
+
+── NOT ELIGIBLE (policy = EWMA-FHS): 93 stocks
+  A  QLIKE median  4.0779  blow-ups  1  beats EWMA   0%  | 21d median  7.3000  | 99% breach median 1.71%  Kupiec-rejected  69%  | 90% band held 89.2% of 5115 (below: 5.8%, claims 5%)
+  B  QLIKE median  4.0779  blow-ups  1  beats EWMA   0%  | 21d median  7.3000  | 99% breach median 1.03%  Kupiec-rejected   3%  | 90% band held 89.2% of 5115 (below: 5.8%, claims 5%)
+  C  QLIKE median  4.2458  blow-ups  7  beats EWMA  57%  | 21d median  7.6270  | 99% breach median 0.94%  Kupiec-rejected  34%  | 90% band held 91.7% of 5115 (below: 4.4%, claims 5%)
+  P  QLIKE median  4.0779  blow-ups  1  beats EWMA   0%  | 21d median  7.3000  | 99% breach median 1.03%  Kupiec-rejected   3%  | 90% band held 89.2% of 5115 (below: 5.8%, claims 5%)
+  SPY: A q0.975 breach 2.14% band 50/55  B q0.975 breach 0.68% band 50/55  C q0.908 breach 1.45% band 53/55  P q0.894 breach 1.11% band 53/55
+  IWM: A q1.739 breach 1.62% band 48/55  B q1.739 breach 0.51% band 48/55  C q1.742 breach 1.03% band 48/55  P q1.736 breach 0.94% band 49/55
+
+  eligible stocks: GJR used in 4767 of 5264 refit blocks (91%); refused: {'persistence': 465, 'fit': 1, 'tail': 31}
+
+── ONE-MONTH BAND SHAPE, seed 11: 10285 windows, 55 calendar months, 187 stocks (5115 windows on not-eligible names)
+  N  held 90.5% (claims 90%)  below 5.0%  above 4.5%  | not-eligible: held 89.2%, below 5.8% (claims 5%)
+  E  held 91.2% (claims 90%)  below 4.3%  above 4.5%  | not-eligible: held 89.3%, below 5.2% (claims 5%)
+  M  held 92.5% (claims 90%)  below 3.9%  above 3.7%  | not-eligible: held 91.4%, below 4.4% (claims 5%)
+  E vs N: (a) error 1.16% vs 0.45%, improvement 90% CI [-0.93%, +0.47%]  (b) 0.18% vs 0.79%, CI [-0.53%, +0.90%]  (c) 0.47% vs 0.48%  -> does not qualify
+  M vs N: (a) error 2.46% vs 0.45%, improvement 90% CI [-2.25%, -0.90%]  (b) 0.60% vs 0.79%, CI [-1.25%, +1.60%]  (c) 1.33% vs 0.48%  -> does not qualify
+  RULE PICKS: N  (N stays)
+
+[vol] wrote C:/Users/cornw/AppData/Local/Temp/claude/d4c36439be3a8960/d2761d5b-83b7-4c72-b2f2-7bb7e0289d27/scratchpad/band_holdout.json. No return predicted, K unchanged.
