@@ -636,11 +636,17 @@ new arithmetic.
 | **Hold at 0% (flat)** | Also measured anyway, as criterion 8's 0% sensitivity. As the base case it would assume these names did as well as cash, while the spec's declared view is that disappearing small caps lost money. |
 | **Wait for paid data** | Possible, but it means paying for data before the 2027-03-31 terminal date. A1 does not rule it out: if those prices arrive before the read, listed names that price are used. |
 
-**A1 can only make a pass harder.** It applies the base-case −30% to names
-that may in fact have survived (ITGR almost certainly did). On a book of
-173–311 names that is roughly 0.3–0.7 percentage points off the affected
-cycles' returns. That direction is deliberate: if the read passes, it passes
-with these names charged as losers.
+**A1 is harsher than dropping the names, and harsher than the truth unless
+a listed name lost more than 30% in its window.** It applies the base-case
+−30% to names that may in fact have survived (ITGR almost certainly did). On
+a book of 173–311 names that is roughly 0.3–0.7 percentage points off the
+affected cycles' returns. For a listed name that really did lose more than
+30% in its window, A1 is kinder than the truth on criteria 3, 5, 6, 7 and 9;
+only criterion 8's −100% sensitivity covers that case. That cannot be known
+without looking at the prices, which is the point of not looking. The effect
+is at most 7 of 300 names in a cycle. *(Wording corrected 2026-11-29 after
+the integrity review, N1: the draft said "can only make a pass harder",
+which holds in expectation, not in every case.)*
 
 #### The two that price locally
 
@@ -713,3 +719,21 @@ wired:
 * It does not make the data survivor-free. It stops the free source's
   deletions from making the book *more* survivor-biased than it was on the
   date it was declared.
+
+### Integrity review, 2026-11-29
+
+No blocking findings. Fixed before merge: S1 (`priced_at_entry` counted A1's
+unpriced names as priced), S2 (A1's names were counted as stopping *in* the
+window; now `n_a1_charged_at_entry`, and the result's field is
+`amendment_1.applied_to` as promised above), S3 (the registry, which now
+changes the computation, is in the committed-code check and its sha256 in
+the provenance), N1 (wording above), N2 (`read_at` is a UTC day), N3
+(per-session and argument-identity checks), N4 (a duplicate A1 entry refuses).
+
+**Recorded, not fixed (outside this change):** `Referee.save()`
+(`qt/referee.py`) writes only its own dataclass fields. Called on the real
+registry it would erase `amendments` and `inputs_fingerprint`, after which
+the amendment ordering check would skip silently. Nothing calls it on the
+real registry today (recording a read is the operator's commit), and
+`validate_tax_loss_read::a1-list-read-from-the-registry` would go red if it
+happened.
