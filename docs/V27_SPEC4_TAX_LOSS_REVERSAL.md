@@ -737,3 +737,43 @@ the amendment ordering check would skip silently. Nothing calls it on the
 real registry today (recording a read is the operator's commit), and
 `validate_tax_loss_read::a1-list-read-from-the-registry` would go red if it
 happened.
+
+---
+
+## ⑫ The read, 2026-11-29: NOT MET
+
+Run `46241047258`, dispatched from master at `063b81a`, 2026-11-29T08:06Z,
+under amendment A1. **Read 4 of 5. Spent.** The result and the price snapshot
+it used are committed as `data/events/tax_loss_read_v1.json` and
+`data/events/tax_loss_read_v1_prices.csv`, with their sha256 in the registry.
+A1 applied to all 12 listed tickers: 30 positions charged as stopped before
+the first live session. Every other ticker priced.
+
+| | criterion | measured | bar |
+|---|---|---|---|
+| ✅ | 1 measured sessions | 304 | ≥ 250 |
+| ✅ | 2 fewest names trading | 170 | ≥ 5 |
+| ✅ | 3 annualised excess, net | +0.8342 | > 0 |
+| ❌ | **4 Newey-West t, lag 10 within cycle** | **1.80** | ≥ 2.0 |
+| ✅ | 5 positive cycles | 8 of 10 | ≥ 7 |
+| ❌ | **6 median per-name excess** | **−0.0112** | > 0 |
+| ✅ | 7 median per-cycle excess | +0.0688 | > 0 |
+| ❌ | **8 WRC / SPA p (−30% / 0% / −100%)** | **0.031 / 0.0225 / 0.047** | < 0.0167 under all three |
+| ✅ | 9 with 54 phantoms | +0.5242 ann., 7 of 10, median +0.0446 | |
+| ❌ | **mean / median rule** | per name +0.0863 / −0.0112 | same sign |
+
+**What it says.** The book made money on average and in most years, but
+the typical name did not beat IWM: a minority of large winners carries the
+mean, which is the shape §⑦ and the mean/median rule were declared to catch.
+After counting the search, it is not distinguishable from chance. The
+verdict does not turn on A1: under the 0% assumption, where A1's names are
+flat rather than −30%, criterion 8 still misses, and criterion 4 misses
+independently. The 2020 cycle (+34.8% excess) is about four times any other;
+it is recorded as measured, and nothing is excluded after the fact. The
++83% annualised figure annualises six-week holds and is not a return anyone
+would earn. The universe is survivors, which flatters the book, and it still
+missed.
+
+**Anti-deferral.** This read is spent. No bug found afterwards reopens it,
+and no bar moves. Under CLAUDE.md §0 the programme stays closed; this read
+does not change that. K: 4 of 5 spent, 1 remaining, terminal 2027-03-31.

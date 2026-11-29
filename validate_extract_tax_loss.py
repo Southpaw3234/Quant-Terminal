@@ -279,8 +279,27 @@ def test_spec4_tax_loss_declared():
     check("tax-loss-declared-once", tl == ["tax_loss_reversal_v1"], f"{tl}")
     s = specs.get("tax_loss_reversal_v1") or {}
     p, res, fp = s.get("params") or {}, s.get("result") or {}, s.get("inputs_fingerprint") or {}
-    check("tax-loss-declared-unread", not s.get("read_at"),
-          "declaring spends nothing; a read_at here would mean slot 4 is spent")
+    # Was "tax-loss-declared-unread" until the read, 2026-11-29 (run
+    # 46241047258, NOT MET, slot 4 of 5). The read is now the fact to guard:
+    # recorded once, after amendment A1, with the files it produced intact.
+    rd = res.get("read") or {}
+    check("tax-loss-read-recorded",
+          s.get("read_at") == "2026-11-29" and res.get("verdict") == "NOT MET"
+          and rd.get("verdict") == "NOT MET" and rd.get("run_id") == "46241047258",
+          "read 4/5, spent; anti-deferral -- nothing found afterwards reopens it")
+    a1 = [a for a in s.get("amendments") or [] if a.get("id") == "A1"]
+    check("tax-loss-read-after-amendment",
+          len(a1) == 1 and a1[0].get("recorded_at", "~") <= s.get("read_at", ""))
+    # CRLF-normalised sha256, the method the read itself uses, so a Windows
+    # checkout and a Linux one agree.
+    import os
+    from qt import guards as gu
+    files = rd.get("files") or {}
+    check("tax-loss-read-files-listed", set(files) == {"result", "price_snapshot"}, f"{sorted(files)}")
+    for label, f in files.items():
+        ok = os.path.exists(f["path"]) and gu._canonical_sha256(f["path"]) == f["sha256"]
+        check(f"tax-loss-read-file-intact-{label}", ok,
+              f"{f['path']} matches the sha256 recorded with the read")
     check("tax-loss-prior-signed-first",
           res.get("prior_signed_at", "~") <= s.get("declared_at", "")
           and res.get("prior_signed_at", "~") <= fp.get("recorded_at", ""),
