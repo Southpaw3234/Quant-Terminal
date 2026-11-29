@@ -230,9 +230,11 @@ def a1_tickers(spec: dict) -> frozenset:
     Fails closed: an amendments field that is present but malformed raises,
     and the read stops before any price is fetched."""
     out = set()
-    for a in spec.get("amendments") or []:
-        if not isinstance(a, dict) or a.get("id") != "A1":
-            continue
+    a1s = [a for a in (spec.get("amendments") or []) if isinstance(a, dict) and a.get("id") == "A1"]
+    # Review N4: a second A1 entry would silently widen the list. Refuse.
+    if len(a1s) > 1:
+        raise ValueError(f"{len(a1s)} entries claim to be amendment A1; there is exactly one")
+    for a in a1s:
         lst = a.get("no_history_tickers")
         if not isinstance(lst, list) or not lst or not all(isinstance(t, str) and t.strip() for t in lst):
             raise ValueError("amendment A1 is present but its no_history_tickers is malformed")
@@ -418,21 +420,26 @@ def measure(cycles: dict, closes: dict, bench: pd.Series,
             pw, ps = _wrc_spa(e)
         else:
             pw = ps = float("nan")
-        nd = sum(len(r["delisted"]) for r in m.values())
+        # Review S2: A1's names never traded in the window; count them apart.
+        nd = sum(len(r["delisted"]) - len(r["a1_charged"]) for r in m.values())
+        na1 = sum(len(r["a1_charged"]) for r in m.values())
         sens[str(d)] = {"wrc_p": pw, "spa_p": ps, "n_stopped_positions": nd,
+                        "n_a1_charged_at_entry": na1,
                         "clears": bool(pw < WRC_BAR and ps < WRC_BAR)}
     res["criterion_8"] = sens
     # Review S5: with no position that stopped trading, the three assumptions
     # are the same series and "unchanged across all three" says nothing.
+    # A1's charged names also differ across the three, so they count as
+    # informative -- but are named apart (review S2).
+    b8 = sens[str(DELISTING_BASE)]
     res["criterion_8_note"] = (
-        "sensitivity UNINFORMATIVE: 0 positions stopped trading in their window, "
-        "so all three delisting assumptions produce the same series (criterion 9 "
-        "is the declared answer to that)"
-        if all(v["n_stopped_positions"] == 0 for v in sens.values()) else
-        f"{sens[str(DELISTING_BASE)]['n_stopped_positions']} position(s) stopped trading in their window"
-        + (f", of which {n_a1} are amendment A1's, charged at entry because the price "
-           f"source no longer serves them"
-           if (n_a1 := sum(len(r["a1_charged"]) for r in base.values())) else ""))
+        "sensitivity UNINFORMATIVE: 0 positions stopped trading in their window "
+        "and none charged under amendment A1, so all three delisting assumptions "
+        "produce the same series (criterion 9 is the declared answer to that)"
+        if b8["n_stopped_positions"] == 0 and b8["n_a1_charged_at_entry"] == 0 else
+        f"{b8['n_stopped_positions']} position(s) stopped trading in their window; "
+        f"{b8['n_a1_charged_at_entry']} charged at entry under amendment A1 because the "
+        f"price source no longer serves them")
     c8 = all(v["clears"] for v in sens.values())
     bar(c8, "8 WRC and SPA p < " + str(WRC_BAR) + " under delisting "
             + ", ".join(f"{k}: {v['wrc_p']:.4f}/{v['spa_p']:.4f}" for k, v in sens.items()))
@@ -486,10 +493,14 @@ def measure(cycles: dict, closes: dict, bench: pd.Series,
                       and res["mean_median_rule"]["holds"] else "NOT MET")
     res["positions"] = {
         "named": sum(r["n_named"] for r in base.values()),
-        "priced_at_entry": sum(r["n_book"] for r in base.values()),
+        # Review S1: n_book includes A1's held-but-unpriced names; "priced"
+        # must not count them, or full coverage is claimed and it is false.
+        "in_book": sum(r["n_book"] for r in base.values()),
+        "priced_at_entry": sum(r["n_book"] - len(r["a1_charged"]) for r in base.values()),
         "unpriced_at_entry": sum(len(r["unpriced_at_entry"]) for r in base.values()),
         "a1_charged_at_entry": sum(len(r["a1_charged"]) for r in base.values()),
-        "stopped_trading_in_window": sum(len(r["delisted"]) for r in base.values()),
+        "stopped_trading_in_window": sum(len(r["delisted"]) - len(r["a1_charged"])
+                                         for r in base.values()),
         "exit_not_an_actual_print": sum(len(r["stale_exit"]) for r in base.values())}
     return res
 
@@ -585,7 +596,10 @@ def provenance(receipts: dict) -> dict:
     except metadata.PackageNotFoundError:
         yfv = None
     code = {f: gu._canonical_sha256(f) for f in CODE_FILES if os.path.exists(f)}
-    return {"git_sha": sha, "code_sha256": code, "inputs": receipts,
+    # Review S3: amendment A1's list lives in the registry and changes the
+    # computation, so the registry the read used is identified too.
+    reg_sha = gu._canonical_sha256(REGISTRY) if os.path.exists(REGISTRY) else None
+    return {"git_sha": sha, "code_sha256": code, "registry_sha256": reg_sha, "inputs": receipts,
             "yfinance": yfv, "bootstrap": {"B": WRC_B, "block": WRC_BLOCK, "seed": WRC_SEED},
             "price_snapshot": PRICES_OUT}
 
@@ -649,7 +663,9 @@ def main() -> None:
     # ── the gate ──────────────────────────────────────────────────────────
     r = ref.Referee(registry_path=REGISTRY)
     print(r.status())
-    today = time.strftime("%Y-%m-%d")
+    # UTC, review N2: the registry's dates are UTC days; a local evening
+    # read must not stamp a day earlier than the amendment it runs under.
+    today = time.strftime("%Y-%m-%d", time.gmtime())
     v = r.authorize_read(SPEC_ID, today)
     if MODE == "check":
         print(f"\n[tl] CHECK ONLY. Inputs match. The Referee "
@@ -664,7 +680,9 @@ def main() -> None:
         sys.exit(4)
     import subprocess
     try:
-        porcelain = subprocess.run(["git", "status", "--porcelain", "--", *CODE_FILES],
+        # The registry too (review S3): an uncommitted edit to A1's list
+        # would change the computation as surely as an edit to the code.
+        porcelain = subprocess.run(["git", "status", "--porcelain", "--", *CODE_FILES, REGISTRY],
                                    capture_output=True, text=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError) as exc:
         porcelain = f"git unavailable ({exc}); cannot prove the code is committed"
@@ -691,7 +709,8 @@ def main() -> None:
           f"({', '.join(a1_missing) or 'none'}).")
     res = measure(cycles, closes, bench, no_history)
     res["amendment_1"] = {
-        "listed_in_book": listed, "unpriced": a1_missing,
+        "listed_in_book": listed,
+        "applied_to": a1_missing,                    # the name spec §⑪ promises (review S2)
         "priced": [t for t in listed if t in closes],
         "charged_positions": [{"cycle": c["cycle"], "ticker": t}
                               for c in res["cycles"] for t in c.get("a1_charged", [])]}

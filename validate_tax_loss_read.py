@@ -420,9 +420,9 @@ def test_amendment_a1():
     del cl10[g10]
     r = rx.measure(cyc10, cl10, b10, frozenset({g10}))
     check("a1-reaches-every-criterion-8-sensitivity",
-          all(v["n_stopped_positions"] == 1 for v in r["criterion_8"].values())
+          all(v["n_a1_charged_at_entry"] == 1 for v in r["criterion_8"].values())
           and r["positions"]["a1_charged_at_entry"] == 1 and "amendment A1" in r["criterion_8_note"],
-          f"{ {k: v['n_stopped_positions'] for k, v in r['criterion_8'].items()} }")
+          f"{ {k: v['n_a1_charged_at_entry'] for k, v in r['criterion_8'].items()} }")
 
     reg = json.load(open("data/registry/specifications.json", encoding="utf-8"))
     spec = reg["specifications"]["tax_loss_reversal_v1"]
@@ -449,10 +449,65 @@ def test_amendment_a1():
           f"inputs {rec} <= A1 {a['recorded_at']} <= read {spec.get('read_at') or 'unread'}")
     main = [f for f in ast.walk(ast.parse(inspect.getsource(rx)))
             if isinstance(f, ast.FunctionDef) and f.name == "main"][0]
-    calls = {n.func.id: len(n.args) for n in ast.walk(main)
+    # Review N3: the argument must BE the registry list, not any 4th/3rd arg.
+    calls = {n.func.id: (len(n.args), isinstance(n.args[-1], ast.Name) and n.args[-1].id)
+             for n in ast.walk(main)
              if isinstance(n, ast.Call) and isinstance(n.func, ast.Name)
              and n.func.id in ("measure", "missing_prices")}
-    check("a1-main-hands-the-list-to-both", calls == {"measure": 4, "missing_prices": 3}, f"{calls}")
+    check("a1-main-hands-the-list-to-both",
+          calls == {"measure": (4, "no_history"), "missing_prices": (3, "no_history")}, f"{calls}")
+
+    print("\namendment A1, after the integrity review (S1-S3, N2-N4)")
+    # N3: per session, not the minimum -- stopped_after=0 would pass a min check.
+    cyc, cl, b = world(book_daily=0.0, years=[2019])
+    g = sorted(cyc[2019]["names"])[0]
+    del cl[g]
+    m = rx.measure_cycles(cyc, cl, b, -0.30, frozenset({g}))[2019]
+    n = len(cyc[2019]["names"])
+    check("a1-loss-lands-on-the-first-live-session",
+          abs(m["book_daily"][0] - ((1 - 0.30 / n - 0.005) - 1)) < 1e-12
+          and all(abs(x) < 1e-12 for x in m["book_daily"][1:]),
+          f"day 1 {m['book_daily'][0]:+.6f}: the -30%/n drop and the 50 bp on the first "
+          f"session, nothing after -- the name never trades in the window")
+    pos = rx._a1_position(rx.live_sessions(b, cyc[2019]["entry"], cyc[2019]["exit"]))
+    check("a1-position-never-trading", pos["stopped_after"] == -1 and not pos["exit_is_print"])
+    # S1 and S2: the positions block must not claim coverage A1 papered over.
+    cyc10, cl10, b10 = world(book_daily=0.001, years=range(2015, 2025), names=8)
+    g10 = sorted(cyc10[2022]["names"])[0]
+    del cl10[g10]
+    r = rx.measure(cyc10, cl10, b10, frozenset({g10}))
+    p = r["positions"]
+    check("a1-not-counted-as-priced",
+          p["in_book"] == 80 and p["priced_at_entry"] == 79 and p["a1_charged_at_entry"] == 1,
+          f"{p}: 80 held, 79 priced -- not 80 of 80")
+    check("a1-not-counted-as-stopping-in-window",
+          p["stopped_trading_in_window"] == 0
+          and all(v["n_stopped_positions"] == 0 and v["n_a1_charged_at_entry"] == 1
+                  for v in r["criterion_8"].values())
+          and "UNINFORMATIVE" not in r["criterion_8_note"],
+          "the rehearsal's '0 stopped in window' stays comparable; A1 is named apart, and "
+          "the sensitivity is informative because A1's names differ across the three")
+    # N4: a second A1 widens nothing.
+    try:
+        rx.a1_tickers({"amendments": [{"id": "A1", "no_history_tickers": ["X"]},
+                                      {"id": "A1", "no_history_tickers": ["Y"]}]})
+        dup = False
+    except ValueError:
+        dup = True
+    check("a1-duplicate-entry-refused", dup, "two entries claiming A1 refuse the read")
+    src = inspect.getsource(rx.main)
+    tree = ast.parse(inspect.getsource(rx))
+    porcelain = [n for n in ast.walk(tree) if isinstance(n, ast.List)
+                 and any(isinstance(e, ast.Constant) and e.value == "--porcelain" for e in n.elts)]
+    check("a1-registry-in-the-committed-code-check",
+          len(porcelain) == 1 and any(isinstance(e, ast.Name) and e.id == "REGISTRY"
+                                      for e in porcelain[0].elts),
+          "an uncommitted edit to A1's list must refuse the read like an edit to the code (S3)")
+    prov = inspect.getsource(rx.provenance)
+    check("a1-provenance-records-the-registry", '"registry_sha256"' in prov
+          and "_canonical_sha256(REGISTRY)" in prov)
+    check("read-date-is-utc", 'time.gmtime()' in src and 'time.strftime("%Y-%m-%d")' not in src,
+          "N2: a local evening read must not stamp a day before the amendment")
 
 
 # ── 3. structure: what the code COULD do ────────────────────────────────────
