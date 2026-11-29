@@ -308,6 +308,42 @@ table.tv th:first-child,table.tv td:first-child{text-align:left}
 .lk-c .muted{color:var(--muted);font-style:italic}
 .lk-d{grid-column:1/-1;margin:0}
 @media(max-width:640px){.lk-row{grid-template-columns:1fr auto}.lk-m,.lk-c{grid-column:1/-1}.lk-px{text-align:left}}
+/* -- the bots, talking (net) -- */
+.net-card{margin-top:22px}
+.net-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.net-btn{font-family:"IBM Plex Mono",monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;
+  background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);border-radius:3px;
+  padding:5px 12px;cursor:pointer}
+.net-btn:disabled{opacity:.5;cursor:default}
+.net-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#net-svg{display:block;width:100%;min-width:620px;height:auto}
+#net-svg .nd rect{fill:var(--sunk);stroke:var(--rule);stroke-width:1.2;transition:fill .4s,stroke .4s,stroke-width .3s}
+#net-svg .nd text{fill:var(--muted);font-family:"IBM Plex Mono",monospace;transition:fill .4s}
+#net-svg .nd .t{font-size:11.5px;font-weight:600;letter-spacing:.06em}
+#net-svg .nd .s{font-size:10.5px}
+#net-svg .nd .tm{font-size:9.5px}
+#net-svg .nd.lit rect{fill:var(--surface);stroke:var(--accent)}
+#net-svg .nd.lit .t{fill:var(--ink)}
+#net-svg .nd.pulse rect{stroke-width:2.8}
+#net-svg .nd:focus{outline:none}
+#net-svg .nd:focus rect,#net-svg .nd:hover rect{stroke:var(--ink);cursor:pointer}
+#net-svg .ed{fill:none;stroke:var(--rule);stroke-width:1.6;transition:stroke .4s}
+#net-svg .ed.on.fresh{stroke:var(--accent)}
+#net-svg .ed.on.stale{stroke:var(--open)}
+#net-svg .ed.on.bad{stroke:var(--miss);stroke-dasharray:5 4}
+#net-svg .ed.on.unk{stroke:var(--muted);stroke-dasharray:2 4}
+#net-svg .pk.fresh{fill:var(--accent)} #net-svg .pk.stale{fill:var(--open)}
+#net-svg .pk.bad{fill:var(--miss)} #net-svg .pk.unk{fill:var(--muted)}
+#net-svg .lane{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.14em;fill:var(--muted)}
+.net-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.78rem;color:var(--muted)}
+.net-legend i{display:inline-block;width:18px;height:0;border-top:2px solid;vertical-align:middle;margin-right:6px}
+.net-log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;
+  border-top:1px solid var(--rule-soft);padding-top:12px;font-size:.84rem;line-height:1.5}
+.net-log li{display:grid;grid-template-columns:6.2em 1fr;gap:10px;opacity:0;transform:translateY(4px);
+  transition:opacity .35s,transform .35s}
+.net-log li.in{opacity:1;transform:none}
+.net-log .tm{font-family:"IBM Plex Mono",monospace;font-size:.76rem;color:var(--muted);padding-top:1px}
+#net-cap{min-height:3.1em;font-style:normal}
 @media (max-width:640px){.wrap{padding:0 20px 72px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -400,6 +436,26 @@ table.tv th:first-child,table.tv td:first-child{text-align:left}
     <div class="card pcard"><h3>Nobody reliably times the market</h3><p>This project tested several ideas for beating the market with strict rules, and every one failed. Be wary of anyone, or any chart, that claims to know what happens next.</p></div>
     <div class="card pcard"><h3>Size before story</h3><p>Before buying, decide how much you could lose without it changing your life, and size the position to that. The calculator above turns tonight's risk figures into dollars.</p></div>
     <div class="card pcard"><h3>Write down why, and what would change your mind</h3><p>Before you act, write one sentence on why, and one on what would prove you wrong. It is the simplest protection against panic selling and against holding a loser out of hope.</p></div>
+  </div>
+</section>
+
+<section id="net-sec">
+  <div class="col stack">
+    <h2>The bots, talking to each other</h2>
+    <p>Every night the bots run in order, and each one leaves a file that the next one reads. Nothing is passed by word of mouth: if a file is missing or too old, the bot reading it says so and goes dark for that part instead of falling back on yesterday's. The diagram replays last night's run, using the times those files were actually written.</p>
+  </div>
+  <div class="card net-card" id="net-card">
+    <div class="net-head"><span class="k" id="net-clock">Loading last night's run&hellip;</span>
+      <button type="button" class="net-btn" id="net-play" disabled>Replay</button></div>
+    <div class="net-scroll"><svg id="net-svg" viewBox="0 0 760 336" role="img"
+      aria-labelledby="net-svg-t"><title id="net-svg-t">How the bots hand files to each other</title></svg></div>
+    <div class="net-legend"><span><i style="border-color:var(--accent)"></i>input was fresh</span>
+      <span><i style="border-color:var(--open)"></i>input was stale</span>
+      <span><i style="border-color:var(--miss);border-top-style:dashed"></i>input refused</span>
+      <span><i style="border-color:var(--muted);border-top-style:dotted"></i>check not published</span></div>
+    <p class="note" id="net-cap">Hover over or tap a bot to see what it reads and writes.</p>
+    <ol class="net-log" id="net-log" aria-live="polite"></ol>
+    <p class="note">Line colours are the CHIEF OF STAFF's age check on each file, taken from last night's brief. LIBRARIAN and ACTUARY run the same check on what they read and refuse a stale input themselves. The replay is spaced out so it can be followed; the times shown are the real ones.</p>
   </div>
 </section>
 
@@ -2024,11 +2080,253 @@ function renderBrief(d){
   }
 }
 
+/* -- The bots, talking to each other ------------------------------------
+   Replays the last pipeline run from chief/latest.json: `inputs` holds the
+   CHIEF OF STAFF's age check on each upstream file (its timestamp, fresh /
+   stale / missing, and why). Edges are the files each bot reads, as wired in
+   librarian_diff.py, actuary.py and chief_of_staff.py. OBSERVER prices has no
+   published check, so its edge is drawn as "not published" -- never as fresh. */
+var NET_NODES = {
+  filings:  {x:10,  y:20,  t:"OBSERVER", s:"filings",
+             d:"Reads SEC EDGAR for 8-K and Form 4 filings by the watched companies. Writes observations/. Read by LIBRARIAN, ACTUARY and CHIEF OF STAFF."},
+  macro:    {x:10,  y:100, t:"OBSERVER", s:"macro & news",
+             d:"Collects economic series from FRED, plus headlines. Each item states its own age. Writes macro/. Read by CHIEF OF STAFF."},
+  prices:   {x:10,  y:180, t:"OBSERVER", s:"prices",
+             d:"Fetches daily closes for the risk section. The prices themselves are not published. Read by ACTUARY."},
+  snapshot: {x:10,  y:260, t:"SNAPSHOT", s:"daily universe",
+             d:"A separate, earlier job: which names pass the eligibility screen, and where the benchmarks closed. Writes daily.json. Read by CHIEF OF STAFF."},
+  librarian:{x:232, y:40,  t:"LIBRARIAN", s:"filing language",
+             d:"Compares declared phrases in the new filings with each company's previous ones. Reads OBSERVER's filings and refuses to run if they are stale. Writes briefs/."},
+  actuary:  {x:232, y:200, t:"ACTUARY", s:"base rates & risk",
+             d:"Looks up what followed past events of the same type (a description, not a forecast) and describes how far each name tends to move. Reads filings, prices and the LIBRARIAN brief. Writes analysis/."},
+  chief:    {x:448, y:128, w:156, h:74, t:"CHIEF OF STAFF", s:"composes the brief",
+             d:"Checks the age of all five inputs, then writes one page. Your stance changes the order, never a number. Writes chief/latest.json."},
+  page:     {x:646, y:96,  w:104, t:"THIS PAGE", s:"dashboard",
+             d:"Reads chief/latest.json from the agent-output branch when you load it."},
+  discord:  {x:646, y:200, w:104, t:"DISCORD", s:"alert",
+             d:"A message linking the brief, sent only after the brief is published. Delivery is not recorded in the brief."}
+};
+// [from, to, key in brief.inputs] -- "__brief" is the brief itself.
+var NET_EDGES = [
+  ["filings","librarian","observations"], ["filings","actuary","observations"],
+  ["filings","chief","observations"], ["macro","chief","macro"],
+  ["prices","actuary",null], ["snapshot","chief","daily snapshot"],
+  ["librarian","actuary","librarian"], ["librarian","chief","librarian"],
+  ["actuary","chief","analysis"], ["chief","page","__brief"], ["chief","discord","__brief"]
+];
+// Pipeline order (observer.yml); the published timestamps agree with it.
+var NET_STEPS = [
+  {node:"snapshot", key:"daily snapshot", file:"daily.json"},
+  {node:"filings",  key:"observations",  file:"observations/"},
+  {node:"macro",    key:"macro",         file:"macro/"},
+  {node:"librarian",key:"librarian",     file:"briefs/"},
+  {node:"prices",   key:null,            file:"prices (kept private)"},
+  {node:"actuary",  key:"analysis",      file:"analysis/"},
+  {node:"chief",    key:"__brief",       file:"chief/latest.json"}
+];
+var NET_SVG = "http://www.w3.org/2000/svg";
+var NET = {d:null, timer:null, raf:[], played:false};
+
+function netEl(tag, attrs, parent){
+  var e = document.createElementNS(NET_SVG, tag);
+  for (var k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function netBox(n){ return {x:n.x, y:n.y, w:n.w || 150, h:n.h || 56}; }
+// Routed by hand so no line runs behind a box it does not belong to; each
+// line into the CHIEF enters at its own height.
+var NET_ROUTE = {
+  "filings>chief":  "M160,48 C200,48 200,150 240,150 L415,150 C432,150 432,154 448,154",
+  "snapshot>chief": "M160,288 L506,288 Q526,288 526,268 L526,202"
+};
+var NET_IN = {"librarian>chief":140, "macro>chief":168, "actuary>chief":188};
+function netPath(a, b){
+  if (NET_ROUTE[a + ">" + b]) return NET_ROUTE[a + ">" + b];
+  var A = netBox(NET_NODES[a]), B = netBox(NET_NODES[b]);
+  if (B.x > A.x + A.w){                  // left to right
+    var x1 = A.x + A.w, y1 = A.y + A.h/2, x2 = B.x, m = (x1 + x2)/2;
+    var y2 = NET_IN[a + ">" + b] || B.y + B.h/2;
+    return "M"+x1+","+y1+" C"+m+","+y1+" "+m+","+y2+" "+x2+","+y2;
+  }
+  var X = A.x + A.w/2;                   // same column, top to bottom
+  return "M"+X+","+(A.y+A.h)+" L"+X+","+B.y;
+}
+function netStatus(d, key){
+  if (key === null) return {cls:"unk", word:"check not published", why:""};
+  if (key === "__brief"){
+    var age = (Date.now() - Date.parse(d.generated_at)) / 864e5;
+    if (isFinite(age) && age <= 1.5) return {cls:"fresh", word:"published", why:""};
+    return {cls:"stale", word:isFinite(age) ? "published " + age.toFixed(1) + " days ago" : "publish time unknown", why:""};
+  }
+  var i = (d.inputs || {})[key];
+  if (!i) return {cls:"bad", word:"missing from the brief", why:""};
+  if (!i.usable) return {cls:"bad", word:"refused: " + (i.status || "unusable"), why:i.why || ""};
+  return {cls:i.status === "fresh" ? "fresh" : "stale", word:i.status || "?",
+          why:(i.why && i.why !== "ok") ? i.why : ""};
+}
+function netStamp(d, key){
+  if (key === null) return null;
+  if (key === "__brief") return d.generated_at;
+  var i = (d.inputs || {})[key];
+  return i ? i.stamp : null;
+}
+function netTime(iso){
+  var t = iso ? new Date(iso) : null;
+  if (!t || isNaN(t)) return "—";
+  return t.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit", second:"2-digit"});
+}
+
+function netDraw(d){
+  var svg = document.getElementById("net-svg");
+  while (svg.childNodes.length > 1) svg.removeChild(svg.lastChild);   // keep <title>
+  [["COLLECT",85],["STRUCTURE & DESCRIBE",307],["COMPOSE",526],["DELIVER",698]].forEach(function(l){
+    netEl("text", {x:l[1], y:11, "text-anchor":"middle", "class":"lane"}, svg).textContent = l[0];
+  });
+  var eg = netEl("g", {}, svg);
+  NET_EDGES.forEach(function(e){
+    e.st = netStatus(d, e[2]);
+    e.el = netEl("path", {d:netPath(e[0], e[1]), "class":"ed " + e.st.cls}, eg);
+  });
+  NET.pk = netEl("g", {}, svg);
+  Object.keys(NET_NODES).forEach(function(id){
+    var n = NET_NODES[id], b = netBox(n);
+    var step = NET_STEPS.filter(function(s){ return s.node === id; })[0];
+    var g = netEl("g", {"class":"nd", tabindex:"0", role:"button", "aria-label":n.t + " " + n.s}, svg);
+    netEl("rect", {x:b.x, y:b.y, width:b.w, height:b.h, rx:4}, g);
+    var cx = b.x + b.w/2, top = b.y + (step ? 19 : 24) + (b.h - 56)/2;
+    netEl("text", {x:cx, y:top, "text-anchor":"middle", "class":"t"}, g).textContent = n.t;
+    netEl("text", {x:cx, y:top + 15, "text-anchor":"middle", "class":"s"}, g).textContent = n.s;
+    if (step){
+      var st = netStamp(d, step.key);
+      netEl("text", {x:cx, y:top + 29, "text-anchor":"middle", "class":"tm"}, g).textContent =
+        st ? netTime(st) : "time not published";
+    }
+    n.el = g;
+    var show = function(){ document.getElementById("net-cap").textContent = n.t + " — " + n.d; };
+    g.addEventListener("mouseenter", show); g.addEventListener("focus", show);
+    g.addEventListener("click", show);
+  });
+}
+
+function netLogLine(d, step){
+  var n = NET_NODES[step.node];
+  var readers = NET_EDGES.filter(function(e){ return e[0] === step.node; })
+                         .map(function(e){ return NET_NODES[e[1]].t; });
+  var st = netStatus(d, step.key), msg;
+  if (step.node === "chief"){
+    var keys = Object.keys(d.inputs || {});
+    var ok = keys.filter(function(k){ return d.inputs[k].usable; }).length;
+    msg = "<strong>CHIEF OF STAFF</strong> checked " + keys.length + " inputs (" + ok + " usable) and published <code>" +
+          esc(step.file) + "</code>, which this page reads. A Discord message is sent after publication.";
+  } else {
+    var pill = {fresh:"clear", stale:"open", bad:"miss", unk:"open"}[st.cls];
+    msg = "<strong>" + esc(n.t + " " + n.s) + "</strong> wrote <code>" + esc(step.file) + "</code>, read by " +
+          esc(readers.length > 1 ? readers.slice(0, -1).join(", ") + " and " + readers[readers.length - 1] : readers[0]) + ". <span class=\"pill p-" + pill + "\">" + esc(st.word) + "</span>" +
+          (st.why ? " " + esc(st.why) : "");
+  }
+  var li = document.createElement("li");
+  li.innerHTML = '<span class="tm">' + esc(netTime(netStamp(d, step.key))) + '</span><span>' + msg + '</span>';
+  return li;
+}
+
+function netReset(){
+  clearTimeout(NET.timer);
+  NET.raf.forEach(cancelAnimationFrame); NET.raf = [];
+  while (NET.pk && NET.pk.firstChild) NET.pk.removeChild(NET.pk.firstChild);
+  NET_EDGES.forEach(function(e){ e.el.classList.remove("on"); });
+  Object.keys(NET_NODES).forEach(function(id){ NET_NODES[id].el.classList.remove("lit", "pulse"); });
+  document.getElementById("net-log").innerHTML = "";
+}
+function netFire(d, i, instant){
+  var step = NET_STEPS[i], node = NET_NODES[step.node];
+  node.el.classList.add("lit");
+  if (!instant){
+    node.el.classList.add("pulse");
+    setTimeout(function(){ node.el.classList.remove("pulse"); }, 700);
+    var when = netStamp(d, step.key);
+    document.getElementById("net-clock").textContent = "Replaying · " + (when ? netTime(when) : "time not published") +
+      " · step " + (i + 1) + " of " + NET_STEPS.length;
+  }
+  var li = netLogLine(d, step);
+  document.getElementById("net-log").appendChild(li);
+  NET_EDGES.filter(function(e){ return e[0] === step.node; }).forEach(function(e){
+    var done = function(){
+      e.el.classList.add("on");
+      if (e[1] === "page" || e[1] === "discord") NET_NODES[e[1]].el.classList.add("lit");
+    };
+    if (instant || e.st.cls === "bad"){ done(); return; }   // a refused file is not delivered
+    var c = netEl("circle", {r:4.5, "class":"pk " + e.st.cls}, NET.pk);
+    var L = e.el.getTotalLength(), t0 = null;
+    var tick = function(ts){
+      if (t0 === null) t0 = ts;
+      var f = Math.min(1, (ts - t0) / 900), pt = e.el.getPointAtLength(L * f);
+      c.setAttribute("cx", pt.x); c.setAttribute("cy", pt.y);
+      if (f < 1) NET.raf.push(requestAnimationFrame(tick));
+      else { if (c.parentNode) c.parentNode.removeChild(c); done(); }
+    };
+    NET.raf.push(requestAnimationFrame(tick));
+  });
+  if (instant) li.classList.add("in");
+  else requestAnimationFrame(function(){ requestAnimationFrame(function(){ li.classList.add("in"); }); });
+}
+function netPlay(){
+  var d = NET.d, btn = document.getElementById("net-play");
+  netReset();
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    NET_STEPS.forEach(function(_, i){ netFire(d, i, true); });
+    netDone(d); return;
+  }
+  btn.disabled = true;
+  var i = 0;
+  var next = function(){
+    netFire(d, i, false);
+    i += 1;
+    if (i < NET_STEPS.length) NET.timer = setTimeout(next, 1350);
+    else NET.timer = setTimeout(function(){ netDone(d); btn.disabled = false; }, 1000);
+  };
+  next();
+}
+function netDone(d){
+  var keys = Object.keys(d.inputs || {});
+  var bad = keys.filter(function(k){ return !d.inputs[k].usable; });
+  var stale = keys.filter(function(k){ return d.inputs[k].usable && d.inputs[k].status !== "fresh"; });
+  document.getElementById("net-clock").textContent = "Last night's run · brief for " + (d.day || "?") + " · " +
+    (bad.length ? bad.length + " input(s) refused" : stale.length ? stale.length + " input(s) stale" : "every checked handoff fresh");
+}
+
+function renderNet(d){
+  NET.d = d;
+  netDraw(d);
+  NET_STEPS.forEach(function(_, i){ netFire(d, i, true); });   // finished state until played
+  netDone(d);
+  var btn = document.getElementById("net-play");
+  btn.disabled = false;
+  btn.onclick = netPlay;
+  if ("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){
+      if (es[0].isIntersecting && !NET.played){ NET.played = true; io.disconnect(); netPlay(); }
+    }, {threshold:0.45});
+    io.observe(document.getElementById("net-card"));
+  }
+}
+function netDark(err){
+  var c = document.getElementById("net-card");
+  if (c) c.outerHTML = darkBlock("Bot network dark — no brief to replay", [
+    "The diagram replays the handoffs recorded in <code>chief/latest.json</code>, which could not be read or drawn (" +
+    esc(err && err.message || String(err)) + ").",
+    "Nothing is drawn rather than a picture of handoffs that may not have happened."]);
+}
+
 (function(){
-  fetch(BRIEF + "?cb=" + Date.now(), {cache: "no-store"}).then(function(r){
+  var p = fetch(BRIEF + "?cb=" + Date.now(), {cache: "no-store"}).then(function(r){
     if (!r.ok) throw new Error("HTTP " + r.status);
     return r.json();
-  }).then(renderBrief).catch(function(err){
+  });
+  // The bot network reads the same brief on its own chain, so a fault in
+  // one cannot blank the other.
+  p.then(renderNet).catch(netDark);
+  p.then(renderBrief).catch(function(err){
     var el = document.getElementById("brief");
     if (el) el.innerHTML = darkBlock("Brief dark — none published", [
       "Could not load <code>chief/latest.json</code> from the " +
