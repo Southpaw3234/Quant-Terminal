@@ -309,7 +309,8 @@ table.tv th:first-child,table.tv td:first-child{text-align:left}
 .lk-d{grid-column:1/-1;margin:0}
 @media(max-width:640px){.lk-row{grid-template-columns:1fr auto}.lk-m,.lk-c{grid-column:1/-1}.lk-px{text-align:left}}
 /* -- the bots, talking (net) -- */
-.net-card{margin-top:22px}
+#net-sec{padding-top:30px}
+.net-card{margin-top:16px}
 .net-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .net-btn{font-family:"IBM Plex Mono",monospace;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;
   background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent);border-radius:3px;
@@ -357,12 +358,32 @@ table.tv th:first-child,table.tv td:first-child{text-align:left}
     <h1>What the market is doing, in plain English</h1>
     <p class="deck">Updated every weeknight by four research bots. Every number comes with what it means, why it matters to you, and what it can't tell you, so you can learn to read the market as you go. Any unfamiliar term is in the <a href="#glossary">glossary</a>.</p>
     <nav class="jump" aria-label="On this page">
-      <a href="#market-sec">The market today</a><a href="#btc-sec">Bitcoin's cycle</a><a href="#lookup-sec">Look up a company</a><a href="#plain-sec">Company news &amp; your risk</a><a href="#basics-sec">Investing basics</a><a href="#detail-sec">The full detail</a>
+      <a href="#net-sec">The bots at work</a><a href="#market-sec">The market today</a><a href="#btc-sec">Bitcoin's cycle</a><a href="#lookup-sec">Look up a company</a><a href="#plain-sec">Company news &amp; your risk</a><a href="#basics-sec">Investing basics</a><a href="#detail-sec">The full detail</a>
     </nav>
   </div>
 </header>
 
 <div id="err" hidden></div>
+
+<section id="net-sec">
+  <div class="col stack">
+    <h2>The bots, talking to each other</h2>
+    <p>Each bot leaves a file the next one reads. This replays last night's run at the real times.</p>
+  </div>
+  <div class="card net-card" id="net-card">
+    <div class="net-head"><span class="k" id="net-clock">Loading last night's run&hellip;</span>
+      <button type="button" class="net-btn" id="net-play" disabled>Replay</button></div>
+    <div class="net-scroll"><svg id="net-svg" viewBox="0 0 760 336" role="img"
+      aria-labelledby="net-svg-t"><title id="net-svg-t">How the bots hand files to each other</title></svg></div>
+    <div class="net-legend"><span><i style="border-color:var(--accent)"></i>input was fresh</span>
+      <span><i style="border-color:var(--open)"></i>input was stale</span>
+      <span><i style="border-color:var(--miss);border-top-style:dashed"></i>input refused</span>
+      <span><i style="border-color:var(--muted);border-top-style:dotted"></i>check not published</span></div>
+    <p class="note" id="net-cap">Hover over or tap a bot to see what it reads and writes.</p>
+    <ol class="net-log" id="net-log" aria-live="polite"></ol>
+    <p class="note">Nothing is passed by word of mouth: if a file is missing or too old, the bot reading it says so and goes dark for that part instead of falling back on yesterday's. Line colours are the CHIEF OF STAFF's age check on each file, taken from last night's brief. LIBRARIAN and ACTUARY run the same check on what they read and refuse a stale input themselves. The replay is spaced out so it can be followed; the times shown are the real ones.</p>
+  </div>
+</section>
 
 <section id="market-sec">
   <div class="col stack">
@@ -436,26 +457,6 @@ table.tv th:first-child,table.tv td:first-child{text-align:left}
     <div class="card pcard"><h3>Nobody reliably times the market</h3><p>This project tested several ideas for beating the market with strict rules, and every one failed. Be wary of anyone, or any chart, that claims to know what happens next.</p></div>
     <div class="card pcard"><h3>Size before story</h3><p>Before buying, decide how much you could lose without it changing your life, and size the position to that. The calculator above turns tonight's risk figures into dollars.</p></div>
     <div class="card pcard"><h3>Write down why, and what would change your mind</h3><p>Before you act, write one sentence on why, and one on what would prove you wrong. It is the simplest protection against panic selling and against holding a loser out of hope.</p></div>
-  </div>
-</section>
-
-<section id="net-sec">
-  <div class="col stack">
-    <h2>The bots, talking to each other</h2>
-    <p>Every night the bots run in order, and each one leaves a file that the next one reads. Nothing is passed by word of mouth: if a file is missing or too old, the bot reading it says so and goes dark for that part instead of falling back on yesterday's. The diagram replays last night's run, using the times those files were actually written.</p>
-  </div>
-  <div class="card net-card" id="net-card">
-    <div class="net-head"><span class="k" id="net-clock">Loading last night's run&hellip;</span>
-      <button type="button" class="net-btn" id="net-play" disabled>Replay</button></div>
-    <div class="net-scroll"><svg id="net-svg" viewBox="0 0 760 336" role="img"
-      aria-labelledby="net-svg-t"><title id="net-svg-t">How the bots hand files to each other</title></svg></div>
-    <div class="net-legend"><span><i style="border-color:var(--accent)"></i>input was fresh</span>
-      <span><i style="border-color:var(--open)"></i>input was stale</span>
-      <span><i style="border-color:var(--miss);border-top-style:dashed"></i>input refused</span>
-      <span><i style="border-color:var(--muted);border-top-style:dotted"></i>check not published</span></div>
-    <p class="note" id="net-cap">Hover over or tap a bot to see what it reads and writes.</p>
-    <ol class="net-log" id="net-log" aria-live="polite"></ol>
-    <p class="note">Line colours are the CHIEF OF STAFF's age check on each file, taken from last night's brief. LIBRARIAN and ACTUARY run the same check on what they read and refuse a stale input themselves. The replay is spaced out so it can be followed; the times shown are the real ones.</p>
   </div>
 </section>
 
@@ -2306,7 +2307,7 @@ function renderNet(d){
   if ("IntersectionObserver" in window){
     var io = new IntersectionObserver(function(es){
       if (es[0].isIntersecting && !NET.played){ NET.played = true; io.disconnect(); netPlay(); }
-    }, {threshold:0.45});
+    }, {threshold:0.2});
     io.observe(document.getElementById("net-card"));
   }
 }
