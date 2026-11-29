@@ -555,3 +555,161 @@ five specifications.
   pattern in a ranked subset. Any other December-specific effect that
   correlates with being down on the year would produce the same number. The
   mechanism is the *reason for looking*, not a thing the read establishes.
+
+---
+
+## ⑪ Amendments
+
+### A1 — tickers the price source no longer serves. Approved 2026-11-29.
+
+**Approved by the operator (Southpaw3234), 2026-11-29, before any return was
+computed for this specification.** Slot 4 of K=5 is unspent. The rule was
+chosen **without fetching or looking at any price** for the names it covers:
+the only checks were row counts (does yfinance return any history, yes or no)
+and per-cycle counts taken from the declared book alone.
+
+### What happened
+
+| | |
+|---|---|
+| 2026-11-15 | Availability rehearsal, run `43671860047`: all 1,360 tickers priced |
+| 2026-11-29 06:18Z | Read dispatched, run `46232895592`: **refused**, 12 of 1,360 tickers had no price after retries. No return computed, exit 7 |
+| 2026-11-29 | Re-dispatched, run `46233886267`: **refused** on the same 12 |
+
+The refusal is `missing_prices` doing what review B3 built it to do: a read
+that went ahead would quietly shrink the books.
+
+**The 12 split into two groups** (row counts only, on a local machine,
+2026-11-29):
+
+* **10 return no history at all, anywhere:** ACHV, CHAI, DDC, EVFM, EZRA, ITGR,
+  KPTI, RAASY, SSTI, TBIO. ITGR returns nothing even for the last 5 days while
+  AAPL returns normally, so this is not rate-limiting. yfinance has stopped
+  serving these tickers since the rehearsal. Waiting will not bring them back.
+* **2 price locally but fail on CI both times:** SNTI, SOS.
+
+**Where they sit** (declared book only):
+
+| cycle | book | affected | names |
+|---|---|---|---|
+| 2015 | 173 | 3 | ACHV, EVFM, KPTI |
+| 2016 | 194 | 4 | ACHV, EVFM, ITGR, KPTI |
+| 2017 | 208 | 1 | ACHV |
+| 2018 | 210 | 3 | ACHV, EVFM, SOS |
+| 2019 | 216 | 2 | ACHV, SSTI |
+| 2020 | 263 | 1 | SOS |
+| 2021 | 289 | 2 | CHAI, EVFM |
+| 2022 | 300 | 7 | CHAI, EVFM, EZRA, RAASY, SNTI, SOS, TBIO |
+| 2023 | 289 | 3 | CHAI, KPTI, SNTI |
+| 2024 | 311 | 4 | CHAI, DDC, EZRA, SOS |
+
+30 positions out of 2,453 (1.2%). The smallest book is 173 names, so no rule
+here can bring a cycle near criterion 2's floor of 5.
+
+### The rule
+
+> **A1. Each of the 12 tickers listed below that has no close at its cycle's
+> entry when the read runs is held as a position that stopped trading before
+> the first live session. Its sleeve is valued at 1.0 × (1 + delisting
+> return) from the first live session to the exit, under the declared
+> delisting return: −30% in the base case, and 0% and −100% under criterion
+> 8's sensitivities. It counts in the book's size (`n_book`, and so in
+> criterion 9's phantom count) and does not count as trading (criterion 2).
+> A listed ticker that does price is used at its actual prices, like any
+> other name.**
+>
+> **Any missing ticker NOT on the list still refuses the read (exit 7),
+> exactly as now.**
+>
+> Listed: ACHV, CHAI, DDC, EVFM, EZRA, ITGR, KPTI, RAASY, SNTI, SOS, SSTI, TBIO.
+
+In code, this is the existing death path with `stopped_after = -1`, which
+`sleeve_values` already handles (`frozen = 1.0 × (1 + delisting_return)`). No
+new arithmetic.
+
+#### Why this rule, and not the alternatives
+
+| option | why not |
+|---|---|
+| **Drop them** (the current `unpriced_at_entry` path) | They *were* priced at entry: the rehearsal showed it. Dropping names because the free source later deleted them is survivor bias, the defect this spec already charges −30% to correct. It would also shrink the phantom counts. |
+| **Charge −100%** | Already one of criterion 8's sensitivities, so it is measured anyway. As the base case it would call ITGR (a company still trading under a ticker yfinance no longer serves) a total loss. |
+| **Hold at 0% (flat)** | Also measured anyway, as criterion 8's 0% sensitivity. As the base case it would assume these names did as well as cash, while the spec's declared view is that disappearing small caps lost money. |
+| **Wait for paid data** | Possible, but it means paying for data before the 2027-03-31 terminal date. A1 does not rule it out: if those prices arrive before the read, listed names that price are used. |
+
+**A1 can only make a pass harder.** It applies the base-case −30% to names
+that may in fact have survived (ITGR almost certainly did). On a book of
+173–311 names that is roughly 0.3–0.7 percentage points off the affected
+cycles' returns. That direction is deliberate: if the read passes, it passes
+with these names charged as losers.
+
+#### The two that price locally
+
+SNTI and SOS are on the list so the read does not depend on whether GitHub's
+servers can reach them. If they price on the day, their real prices are used;
+if not, A1 applies. The read records which, in `amendment_1.applied_to`.
+Fixing the download for these two (for example, a per-ticker fallback when the
+batch call fails) would change the read's code. It is **not** part of this
+amendment, and would need its own reviewed commit.
+
+### What changes
+
+**Registry**, `data/registry/specifications.json`, under `tax_loss_reversal_v1`:
+
+```json
+"amendments": [{
+  "id": "A1",
+  "recorded_at": "2026-11-29",
+  "recorded_at_utc": "<UTC time of the commit>",
+  "no_history_tickers": ["ACHV","CHAI","DDC","EVFM","EZRA","ITGR",
+                         "KPTI","RAASY","SNTI","SOS","SSTI","TBIO"],
+  "treatment": "held as stopped before the first live session; declared delisting return applied (-0.30 base; 0.0 and -1.0 under criterion 8)",
+  "chosen_without_prices": true,
+  "refused_attempts": ["46232895592", "46233886267"]
+}]
+```
+
+The book and panel are **unchanged**, so their fingerprints stay the same. The
+prior (10%, signed 2026-11-28) is **unchanged**. The operator may re-sign it
+if they judge that A1 changes the question; it is the same question with a
+harder charge on 30 positions.
+
+**`run_tax_loss_read.py`**
+
+* Read `no_history_tickers` from the registry, never from a constant in the
+  script, so the list is fixed in the record and not in editable code.
+* `missing_prices` refuses only tickers that are missing **and not** listed.
+* `measure_cycles`: a listed ticker with no close at entry gets
+  `{"rel": ones, "stopped_after": -1, "exit_is_print": False}` instead of
+  going to `unpriced_at_entry`.
+* The result records `amendment_1: {applied_to: [...], priced: [...]}`.
+
+**`validate_tax_loss_read.py`**: checks to add, each inverted to prove it is
+wired:
+
+* A listed, unpriced ticker is valued at exactly 0.70 / 1.00 / 0.00 under the
+  three delisting returns, from the first live session.
+* It counts in `n_book` and not in `min_trading_names`.
+* A listed ticker that **does** price uses its prices.
+* An **unlisted** missing ticker still refuses (exit 7).
+* The list comes from the registry, structurally (AST): no ticker literal in
+  the script.
+* Ordering: `prior_signed_at <= inputs_recorded_at <= amendments[*].recorded_at <= read_at`.
+
+**Spec document**, `docs/V27_SPEC4_TAX_LOSS_REVERSAL.md`: this section, §⑪ recording A1, the two refused runs and this reasoning.
+
+### Order of commits (rebase-merge, one commit per step)
+
+1. This section, §⑪ (approved 2026-11-29)
+2. Registry: the `amendments` entry
+3. Code and validator, then `integrity-reviewer` on the diff
+4. `mode=check` dispatched from master; then the operator decides on the read
+
+### What this amendment does not do
+
+* It does not change the book, the panel, the benchmark, any threshold, the
+  cost, the terminal date or the prior.
+* It does not reopen anything. Under CLAUDE.md §3.3 a refused download is not
+  a read, and no outcome has been seen.
+* It does not make the data survivor-free. It stops the free source's
+  deletions from making the book *more* survivor-biased than it was on the
+  date it was declared.
