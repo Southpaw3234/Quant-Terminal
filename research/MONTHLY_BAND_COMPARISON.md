@@ -75,3 +75,42 @@ Change the scale (the one-month volatility figure), the 1-day 99% bound, or
 any threshold in `qt/volatility.py`. If a candidate qualifies, putting it in
 `qt/volatility.py` is a separate, reviewed change with its own validator
 checks.
+
+---
+
+## Result, 2026-11-29: N stays
+
+Logs: `research/volatility_band_shapes_2026-11-29_dev_seed7.log` and
+`research/volatility_band_shapes_2026-11-29_holdout_seed11.log`. Same code,
+same rule, run once each.
+
+**Holdout (seed 11, decisive): 187 stocks, 10,285 monthly windows, 55 calendar months**
+
+| | held (90%) | below (5%) | above (5%) | not-eligible: held | not-eligible: below |
+|---|---|---|---|---|---|
+| **N** | **90.5%** | 5.0% | 4.5% | 89.2% | 5.8% |
+| E | 91.2% | 4.3% | 4.5% | 89.3% | 5.2% |
+| M | 92.5% | 3.9% | 3.7% | 91.4% | 4.4% |
+
+* **E:** better on thin names' low side (b), 0.18% vs 0.79% error, but the
+  interval [−0.53%, +0.90%] includes zero, and it is **worse** overall (a),
+  1.16% vs 0.45%. Does not qualify.
+* **M:** too wide. It over-covers (92.5%), worse on (a) with an interval of
+  [−2.25%, −0.90%] that excludes zero *against* it, and 0.85 points worse on
+  (c). Does not qualify.
+* **Rule picks N.**
+
+**Development (seed 7, not decisive): 94 stocks, 5,170 windows.** N held
+89.2%, with 7.1% below on not-eligible names. On this sample the rule would
+have picked E. It did not hold up on the holdout, which is why the decision
+was fixed to the holdout before either ran.
+
+**What changed in the picture.** The 2026-11-28 figure (88.8%, 7.2% below
+for thin names) came from 35 stocks. With 94 and then 187, the bell curve
+holds **89.2% and 90.5%**. On the larger, untouched sample it is close to
+what it claims. The thin-name downside shortfall shrinks to **5.8% below
+against 5%**. M's extra width comes from its EWMA re-standardization: a
+noisy variance estimate inflates the standardized shocks, the same Jensen
+effect visible on synthetic normal data (−1.81 / +1.65 rather than ±1.645).
+
+**Against the prior** (E 35%, M 30%, neither 55%): neither qualified.

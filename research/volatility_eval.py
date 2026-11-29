@@ -69,7 +69,57 @@ def kupiec(n, x, p=vol.TAIL):
     return float(stats.chi2.sf(lr, 1))
 
 
-def evaluate(r: pd.Series) -> dict:
+# ── one-month band SHAPES, 2026-11-29 (research/MONTHLY_BAND_COMPARISON.md) ──
+# N: normal (ships). E: empirical 21-day quantiles. M: filtered historical
+# Monte Carlo with EWMA feedback. All three are scaled by the same P_h21, so
+# only the shape differs. Every input to E and M is dated before the forecast.
+MC_PATHS = 2000
+MIN_SHAPE_OBS = 100
+BOOT_SEED, BOOT_REPS = 20261129, 2000
+
+
+def shape_quantiles_empirical(r: pd.Series, ew: pd.Series, s: int) -> tuple:
+    """E: 5th/95th percentile of past standardized whole months.
+
+    Window j covers r[j..j+20] and is standardized by sqrt(21 x ew[j]),
+    ew[j] using data to j-1. Only windows that END before position s
+    (j + 20 <= s - 1) are used."""
+    ret = r.to_numpy()
+    e = ew.to_numpy()
+    c = np.concatenate([[0.0], np.cumsum(ret)])
+    j = np.arange(0, max(s - H + 1, 0))
+    if len(j) == 0:
+        return (np.nan, np.nan)
+    sums = c[j + H] - c[j]
+    z = sums / np.sqrt(H * e[j])
+    z = z[np.isfinite(z)]
+    if len(z) < MIN_SHAPE_OBS:
+        return (np.nan, np.nan)
+    return (float(np.quantile(z, vol.BAND)), float(np.quantile(z, 1 - vol.BAND)))
+
+
+def shape_quantiles_mc(r: pd.Series, ew: pd.Series, s: int, rng) -> tuple:
+    """M: 5th/95th percentile of MC_PATHS simulated months, standardized.
+
+    Daily shocks drawn with replacement from r/sqrt(ew) before position s;
+    variance updated by the EWMA recursion each simulated day, so a large
+    draw raises the next day's risk. Sum standardized by sqrt(21 x ew[s])."""
+    pool = (r / np.sqrt(ew)).iloc[:s].to_numpy()
+    pool = pool[np.isfinite(pool)]
+    h0 = float(ew.iloc[s])
+    if len(pool) < MIN_SHAPE_OBS or not (np.isfinite(h0) and h0 > 0):
+        return (np.nan, np.nan)
+    h = np.full(MC_PATHS, h0)
+    tot = np.zeros(MC_PATHS)
+    for _ in range(H):
+        rk = rng.choice(pool, MC_PATHS) * np.sqrt(h)
+        tot += rk
+        h = vol.LAMBDA * h + (1 - vol.LAMBDA) * rk ** 2
+    z = tot / math.sqrt(H * h0)
+    return (float(np.quantile(z, vol.BAND)), float(np.quantile(z, 1 - vol.BAND)))
+
+
+def evaluate(r: pd.Series, ticker: str = "") -> dict:
     idx = r.index
     e0 = int(idx.searchsorted(EVAL_START))
     r2 = r ** 2
@@ -163,7 +213,106 @@ def evaluate(r: pd.Series) -> dict:
                           "band_n": int(mb.sum()),
                           "band_inside": int(inside.sum()),
                           "band_low_breach": int((ret21.reindex(ev)[mb] < -half).sum())}
+
+    # Shapes N / E / M on the policy's scale, at the same non-overlapping
+    # months, kept only where all three exist so they are scored on one set.
+    import zlib
+    h21 = f["P_h21"].reindex(ev)
+    rows = []
+    pos = {d: i for i, d in enumerate(idx)}
+    for k, t in enumerate(ev):
+        if k % H or not (np.isfinite(h21[t]) and h21[t] > 0) or not np.isfinite(ret21[t]):
+            continue
+        s = pos[t]
+        rng = np.random.default_rng([BOOT_SEED, zlib.crc32(ticker.encode()), s])
+        eq = shape_quantiles_empirical(r, ew, s)
+        mq = shape_quantiles_mc(r, ew, s, rng)
+        if not all(np.isfinite(eq)) or not all(np.isfinite(mq)):
+            continue
+        sd = math.sqrt(h21[t])
+        y = float(ret21[t])
+        row = {"date": str(t.date())}
+        for nm, (lo, hi) in (("N", (-zb, zb)), ("E", eq), ("M", mq)):
+            row[nm] = (int(y < lo * sd), int(y > hi * sd))      # (below, above)
+        row["q"] = {"E": [round(eq[0], 4), round(eq[1], 4)], "M": [round(mq[0], 4), round(mq[1], 4)]}
+        rows.append(row)
+    out["shapes"] = rows
     return out
+
+
+def _shape_metrics(rows: list) -> dict:
+    """coverage, below, above for each shape over a list of window rows."""
+    n = len(rows)
+    out = {}
+    for nm in ("N", "E", "M"):
+        lo = sum(x[nm][0] for x in rows)
+        hi = sum(x[nm][1] for x in rows)
+        out[nm] = {"n": n, "cov": (n - lo - hi) / n if n else float("nan"),
+                   "below": lo / n if n else float("nan"),
+                   "above": hi / n if n else float("nan")}
+    return out
+
+
+def shape_decision(stocks: dict, label: str) -> dict:
+    """The pre-stated rule, scored on whatever sample this run is."""
+    allr = [dict(x, el=v["eligible"]) for v in stocks.values() for x in v.get("shapes", [])]
+    thin = [x for x in allr if not x["el"]]
+    if not allr or not thin:
+        print(f"\n── SHAPES {label}: not enough windows")
+        return {}
+    mA, mT = _shape_metrics(allr), _shape_metrics(thin)
+    print(f"\n── ONE-MONTH BAND SHAPE, {label}: {len(allr)} windows, "
+          f"{len({x['date'][:7] for x in allr})} calendar months, {len(stocks)} stocks "
+          f"({len(thin)} windows on not-eligible names)")
+    for nm in ("N", "E", "M"):
+        a, t = mA[nm], mT[nm]
+        print(f"  {nm}  held {a['cov']:.1%} (claims 90%)  below {a['below']:.1%}  "
+              f"above {a['above']:.1%}  | not-eligible: held {t['cov']:.1%}, "
+              f"below {t['below']:.1%} (claims 5%)")
+    months = sorted({x["date"][:7] for x in allr})
+    by_m = {m: [x for x in allr if x["date"][:7] == m] for m in months}
+    rng = np.random.default_rng(BOOT_SEED)
+
+    def errs(rows):
+        a, t = _shape_metrics(rows), _shape_metrics([x for x in rows if not x["el"]])
+        return {nm: (abs(a[nm]["cov"] - 0.90), abs(t[nm]["below"] - 0.05),
+                     abs(a[nm]["above"] - 0.05)) for nm in ("N", "E", "M")}
+    base = errs(allr)
+    boots = []
+    for _ in range(BOOT_REPS):
+        pick = rng.choice(len(months), len(months))
+        rows = [x for i in pick for x in by_m[months[i]]]
+        if any(not x["el"] for x in rows):
+            boots.append(errs(rows))
+    res = {"n_windows": len(allr), "metrics_all": mA, "metrics_not_eligible": mT, "candidates": {}}
+    for nm in ("E", "M"):
+        ia = [b["N"][0] - b[nm][0] for b in boots]
+        ib = [b["N"][1] - b[nm][1] for b in boots]
+        ci_a = (float(np.quantile(ia, 0.05)), float(np.quantile(ia, 0.95)))
+        ci_b = (float(np.quantile(ib, 0.05)), float(np.quantile(ib, 0.95)))
+        better_a = base[nm][0] < base["N"][0]
+        better_b = base[nm][1] < base["N"][1]
+        c_ok = base[nm][2] <= base["N"][2] + 0.010
+        sig = ci_a[0] > 0 or ci_b[0] > 0
+        q = better_a and better_b and c_ok and sig
+        res["candidates"][nm] = {"better_a": better_a, "better_b": better_b, "c_ok": c_ok,
+                                 "ci_improve_a": ci_a, "ci_improve_b": ci_b, "qualifies": q}
+        print(f"  {nm} vs N: (a) error {base[nm][0]:.2%} vs {base['N'][0]:.2%}, improvement "
+              f"90% CI [{ci_a[0]:+.2%}, {ci_a[1]:+.2%}]  (b) {base[nm][1]:.2%} vs "
+              f"{base['N'][1]:.2%}, CI [{ci_b[0]:+.2%}, {ci_b[1]:+.2%}]  (c) {base[nm][2]:.2%} "
+              f"vs {base['N'][2]:.2%}  -> {'QUALIFIES' if q else 'does not qualify'}")
+    qE, qM = res["candidates"]["E"]["qualifies"], res["candidates"]["M"]["qualifies"]
+    if qE and qM:
+        ia = [b["E"][0] - b["M"][0] for b in boots]
+        ib = [b["E"][1] - b["M"][1] for b in boots]
+        m_over_e = (base["M"][0] < base["E"][0] and base["M"][1] < base["E"][1]
+                    and np.quantile(ia, 0.05) > 0 and np.quantile(ib, 0.05) > 0)
+        pick = "M" if m_over_e else "E"
+    else:
+        pick = "E" if qE else "M" if qM else "N"
+    res["rule_picks"] = pick
+    print(f"  RULE PICKS: {pick}" + ("  (N stays)" if pick == "N" else ""))
+    return res
 
 
 def main() -> None:
@@ -173,6 +322,13 @@ def main() -> None:
     random.seed(EXCLUDE_SEED)
     run1 = set(random.sample(pool, 150))
     fresh = [t for t in pool if t not in run1]
+    # Holdout for the band-shape comparison: also exclude seed 7's draw of
+    # 150 (the development sample), so the two never share a stock.
+    if os.environ.get("QT_VOL_EXCLUDE_DEV") == "1":
+        random.seed(7)
+        dev = set(random.sample(fresh, 150))
+        fresh = [t for t in fresh if t not in dev]
+        print(f"[vol] development sample (seed 7, 150) excluded")
     random.seed(SEED)
     sample = random.sample(fresh, N) + ["SPY", "IWM"]
     print(f"[vol] pool {len(pool)}, run-1 excluded {len(run1)}, drawn {N} "
@@ -193,7 +349,7 @@ def main() -> None:
             skipped[tk] = "history too short to evaluate from 2021"
             continue
         try:
-            res[tk] = evaluate(r)
+            res[tk] = evaluate(r, tk)
         except Exception as e:                            # noqa: BLE001
             skipped[tk] = f"error {type(e).__name__}: {e}"
         if i % 25 == 0:
@@ -246,8 +402,9 @@ def main() -> None:
                 refused[k] = refused.get(k, 0) + n
         print(f"\n  eligible stocks: GJR used in {used} of {blocks} refit "
               f"blocks ({used / blocks:.0%}); refused: {refused}")
+    shapes = shape_decision(stocks, f"seed {SEED}")
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
-    json.dump({"seed": SEED, "results": res, "skipped": skipped},
+    json.dump({"seed": SEED, "results": res, "skipped": skipped, "shapes": shapes},
               open(OUT, "w", encoding="utf-8"), indent=1)
     print(f"\n[vol] wrote {OUT}. No return predicted, K unchanged.")
 
