@@ -129,7 +129,14 @@
    "hq": "Santa Clara, California",
    "industry": "Life Sciences Tools & Services",
    "name": "Agilent Technologies",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "AAPL": {
    "added": "1982-11-30",
@@ -266,7 +273,14 @@
    "hq": "Cupertino, California",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Apple Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ABBV": {
    "added": "2012-12-31",
@@ -391,7 +405,14 @@
    "hq": "North Chicago, Illinois",
    "industry": "Biotechnology",
    "name": "AbbVie",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "ABNB": {
    "added": "2023-09-18",
@@ -498,7 +519,14 @@
    "hq": "San Francisco, California",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Airbnb",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "ABT": {
    "added": "1957-03-04",
@@ -623,7 +651,14 @@
    "hq": "North Chicago, Illinois",
    "industry": "Health Care Equipment",
    "name": "Abbott Laboratories",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "ACGL": {
    "added": "2022-11-01",
@@ -736,7 +771,14 @@
    "hq": "Hamilton, Bermuda",
    "industry": "Property & Casualty Insurance",
    "name": "Arch Capital Group",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "ACN": {
    "added": "2011-07-06",
@@ -861,7 +903,14 @@
    "hq": "Dublin, Ireland",
    "industry": "IT Consulting & Other Services",
    "name": "Accenture",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ADBE": {
    "added": "1997-05-05",
@@ -992,7 +1041,14 @@
    "hq": "San Jose, California",
    "industry": "Application Software",
    "name": "Adobe Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ADI": {
    "added": "1999-10-12",
@@ -1123,7 +1179,14 @@
    "hq": "Wilmington, Massachusetts",
    "industry": "Semiconductors",
    "name": "Analog Devices",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ADM": {
    "added": "1957-03-04",
@@ -1248,7 +1311,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Agricultural Products & Services",
    "name": "Archer Daniels Midland",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "ADP": {
    "added": "1981-03-31",
@@ -1367,7 +1437,14 @@
    "hq": "Roseland, New Jersey",
    "industry": "Human Resource & Employment Services",
    "name": "Automatic Data Processing",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "ADSK": {
    "added": "1989-12-01",
@@ -1492,7 +1569,14 @@
    "hq": "San Francisco, California",
    "industry": "Application Software",
    "name": "Autodesk",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "AEE": {
    "added": "1991-09-19",
@@ -1617,7 +1701,14 @@
    "hq": "St. Louis, Missouri",
    "industry": "Multi-Utilities",
    "name": "Ameren",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "AEP": {
    "added": "1957-03-04",
@@ -1748,7 +1839,14 @@
    "hq": "Columbus, Ohio",
    "industry": "Electric Utilities",
    "name": "American Electric Power",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "AES": {
    "added": "1998-10-02",
@@ -1861,7 +1959,14 @@
    "hq": "Arlington, Virginia",
    "industry": "Independent Power Producers & Energy Traders",
    "name": "AES Corporation",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "AFL": {
    "added": "1999-05-28",
@@ -1968,7 +2073,14 @@
    "hq": "Columbus, Georgia",
    "industry": "Life & Health Insurance",
    "name": "Aflac",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "AIG": {
    "added": "1980-03-31",
@@ -2081,7 +2193,14 @@
    "hq": "New York City, New York",
    "industry": "Multi-line Insurance",
    "name": "American International Group",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "AIZ": {
    "added": "2007-04-10",
@@ -2194,7 +2313,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Multi-line Insurance",
    "name": "Assurant",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "AJG": {
    "added": "2016-05-31",
@@ -2313,7 +2439,14 @@
    "hq": "Rolling Meadows, Illinois",
    "industry": "Insurance Brokers",
    "name": "Arthur J. Gallagher & Co.",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "AKAM": {
    "added": "2007-07-12",
@@ -2426,7 +2559,14 @@
    "hq": "Cambridge, Massachusetts",
    "industry": "Internet Services & Infrastructure",
    "name": "Akamai Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ALB": {
    "added": "2016-07-01",
@@ -2557,7 +2697,14 @@
    "hq": "Charlotte, North Carolina",
    "industry": "Specialty Chemicals",
    "name": "Albemarle Corporation",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "ALGN": {
    "added": "2017-06-19",
@@ -2676,7 +2823,14 @@
    "hq": "Tempe, Arizona",
    "industry": "Health Care Supplies",
    "name": "Align Technology",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "ALL": {
    "added": "1995-07-13",
@@ -2795,7 +2949,14 @@
    "hq": "Northbrook, Illinois",
    "industry": "Property & Casualty Insurance",
    "name": "Allstate",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "ALLE": {
    "added": "2013-12-02",
@@ -2926,7 +3087,14 @@
    "hq": "Dublin, Ireland",
    "industry": "Building Products",
    "name": "Allegion",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "AMAT": {
    "added": "1995-03-16",
@@ -3063,7 +3231,14 @@
    "hq": "Santa Clara, California",
    "industry": "Semiconductor Materials & Equipment",
    "name": "Applied Materials",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "AMCR": {
    "added": "2019-06-07",
@@ -3200,7 +3375,14 @@
    "hq": "Warmley, Bristol, United Kingdom",
    "industry": "Paper & Plastic Packaging Products & Materials",
    "name": "Amcor",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "AMD": {
    "added": "2017-03-20",
@@ -3325,7 +3507,14 @@
    "hq": "Santa Clara, California",
    "industry": "Semiconductors",
    "name": "Advanced Micro Devices",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "AME": {
    "added": "2013-09-23",
@@ -3450,7 +3639,14 @@
    "hq": "Berwyn, Pennsylvania",
    "industry": "Electrical Components & Equipment",
    "name": "Ametek",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "AMGN": {
    "added": "1992-01-02",
@@ -3575,7 +3771,14 @@
    "hq": "Thousand Oaks, California",
    "industry": "Biotechnology",
    "name": "Amgen",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "AMP": {
    "added": "2005-10-03",
@@ -3682,7 +3885,14 @@
    "hq": "Minneapolis, Minnesota",
    "industry": "Asset Management & Custody Banks",
    "name": "Ameriprise Financial",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "AMT": {
    "added": "2007-11-19",
@@ -3813,7 +4023,14 @@
    "hq": "Boston, Massachusetts",
    "industry": "Telecom Tower REITs",
    "name": "American Tower",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "AMZN": {
    "added": "2005-11-18",
@@ -3932,7 +4149,14 @@
    "hq": "Seattle, Washington",
    "industry": "Broadline Retail",
    "name": "Amazon",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "ANET": {
    "added": "2018-08-28",
@@ -4051,7 +4275,14 @@
    "hq": "Santa Clara, California",
    "industry": "Communications Equipment",
    "name": "Arista Networks",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "AON": {
    "added": "1996-04-23",
@@ -4182,7 +4413,14 @@
    "hq": "London, United Kingdom",
    "industry": "Insurance Brokers",
    "name": "Aon plc",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "AOS": {
    "added": "2017-07-26",
@@ -4301,7 +4539,14 @@
    "hq": "Milwaukee, Wisconsin",
    "industry": "Building Products",
    "name": "A. O. Smith",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "APA": {
    "added": "1997-07-28",
@@ -4408,7 +4653,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Exploration & Production",
    "name": "APA Corporation",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "APD": {
    "added": "1985-04-30",
@@ -4533,7 +4785,14 @@
    "hq": "Upper Macungie Township, Pennsylvania",
    "industry": "Industrial Gases",
    "name": "Air Products",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "APH": {
    "added": "2008-09-30",
@@ -4664,7 +4923,14 @@
    "hq": "Wallingford, Connecticut",
    "industry": "Electronic Components",
    "name": "Amphenol",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "APO": {
    "added": "2024-12-23",
@@ -4777,7 +5043,14 @@
    "hq": "New York City, New York",
    "industry": "Asset Management & Custody Banks",
    "name": "Apollo Global Management",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "APP": {
    "added": "2025-09-22",
@@ -4890,7 +5163,14 @@
    "hq": "Palo Alto, California",
    "industry": "Advertising",
    "name": "AppLovin",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "APTV": {
    "added": "2012-12-24",
@@ -5015,7 +5295,14 @@
    "hq": "Schaffhausen, Switzerland",
    "industry": "Automotive Parts & Equipment",
    "name": "Aptiv",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "ARE": {
    "added": "2017-03-20",
@@ -5128,7 +5415,14 @@
    "hq": "Pasadena, California",
    "industry": "Office REITs",
    "name": "Alexandria Real Estate Equities",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "ARES": {
    "added": "2025-12-11",
@@ -5211,7 +5505,14 @@
    "hq": "Los Angeles, California",
    "industry": "Asset Management & Custody Banks",
    "name": "Ares Management",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "ATO": {
    "added": "2019-02-15",
@@ -5336,7 +5637,14 @@
    "hq": "Dallas, Texas",
    "industry": "Gas Utilities",
    "name": "Atmos Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "AVGO": {
    "added": "2014-05-08",
@@ -5473,7 +5781,14 @@
    "hq": "Palo Alto, California",
    "industry": "Semiconductors",
    "name": "Broadcom",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "AVY": {
    "added": "1987-12-31",
@@ -5598,7 +5913,14 @@
    "hq": "Mentor, Ohio",
    "industry": "Paper & Plastic Packaging Products & Materials",
    "name": "Avery Dennison",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "AWK": {
    "added": "2016-03-04",
@@ -5723,7 +6045,14 @@
    "hq": "Camden, New Jersey",
    "industry": "Water Utilities",
    "name": "American Water Works",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "AXON": {
    "added": "2023-05-04",
@@ -5854,7 +6183,14 @@
    "hq": "Scottsdale, Arizona",
    "industry": "Aerospace & Defense",
    "name": "Axon Enterprise",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "AXP": {
    "added": "1976-06-30",
@@ -5979,7 +6315,14 @@
    "hq": "New York City, New York",
    "industry": "Consumer Finance",
    "name": "American Express",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "AZO": {
    "added": "1997-01-02",
@@ -6098,7 +6441,14 @@
    "hq": "Memphis, Tennessee",
    "industry": "Automotive Retail",
    "name": "AutoZone",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "BA": {
    "added": "1957-03-04",
@@ -6229,7 +6579,14 @@
    "hq": "Arlington, Virginia",
    "industry": "Aerospace & Defense",
    "name": "Boeing",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "BAC": {
    "added": "1976-06-30",
@@ -6342,7 +6699,14 @@
    "hq": "Charlotte, North Carolina",
    "industry": "Diversified Banks",
    "name": "Bank of America",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "BALL": {
    "added": "1984-10-31",
@@ -6467,7 +6831,14 @@
    "hq": "Broomfield, Colorado",
    "industry": "Metal, Glass & Plastic Containers",
    "name": "Ball Corporation",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "BAX": {
    "added": "1972-09-30",
@@ -6604,7 +6975,14 @@
    "hq": "Deerfield, Illinois",
    "industry": "Health Care Equipment",
    "name": "Baxter International",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "BBY": {
    "added": "1999-06-29",
@@ -6735,7 +7113,14 @@
    "hq": "Richfield, Minnesota",
    "industry": "Computer & Electronics Retail",
    "name": "Best Buy",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "BDX": {
    "added": "1972-09-30",
@@ -6860,7 +7245,14 @@
    "hq": "Franklin Lakes, New Jersey",
    "industry": "Health Care Equipment",
    "name": "Becton Dickinson",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "BE": {
    "added": "2026-09-21",
@@ -6991,7 +7383,14 @@
    "hq": "San Jose, California",
    "industry": "Electrical Components & Equipment",
    "name": "Bloom Energy",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "BEN": {
    "added": "1998-04-30",
@@ -7116,7 +7515,14 @@
    "hq": "San Mateo, California",
    "industry": "Asset Management & Custody Banks",
    "name": "Franklin Resources",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "BF.B": {
    "added": "1982-10-31",
@@ -7253,7 +7659,14 @@
    "hq": "Louisville, Kentucky",
    "industry": "Distillers & Vintners",
    "name": "Brown–Forman",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "BG": {
    "added": "2023-03-15",
@@ -7378,7 +7791,14 @@
    "hq": "Chesterfield, Missouri",
    "industry": "Agricultural Products & Services",
    "name": "Bunge Global",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "BIIB": {
    "added": "2003-11-13",
@@ -7497,7 +7917,14 @@
    "hq": "Cambridge, Massachusetts",
    "industry": "Biotechnology",
    "name": "Biogen",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "BKNG": {
    "added": "2009-11-06",
@@ -7628,7 +8055,14 @@
    "hq": "Norwalk, Connecticut",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Booking Holdings",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "BKR": {
    "added": "2017-07-07",
@@ -7729,7 +8163,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Equipment & Services",
    "name": "Baker Hughes",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "BLK": {
    "added": "2011-04-04",
@@ -7854,7 +8295,14 @@
    "hq": "New York City, New York",
    "industry": "Asset Management & Custody Banks",
    "name": "BlackRock",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "BMY": {
    "added": "1957-03-04",
@@ -7979,7 +8427,14 @@
    "hq": "New York City, New York",
    "industry": "Pharmaceuticals",
    "name": "Bristol Myers Squibb",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "BNY": {
    "added": "1995-03-31",
@@ -8098,7 +8553,14 @@
    "hq": "New York City, New York",
    "industry": "Asset Management & Custody Banks",
    "name": "BNY Mellon",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "BR": {
    "added": "2018-06-18",
@@ -8229,7 +8691,14 @@
    "hq": "Lake Success, New York",
    "industry": "Data Processing & Outsourced Services",
    "name": "Broadridge Financial Solutions",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "BRK.B": {
    "added": "2010-02-16",
@@ -8318,7 +8787,14 @@
    "hq": "Omaha, Nebraska",
    "industry": "Multi-Sector Holdings",
    "name": "Berkshire Hathaway",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "BRO": {
    "added": "2021-09-20",
@@ -8437,7 +8913,14 @@
    "hq": "Daytona Beach, Florida",
    "industry": "Insurance Brokers",
    "name": "Brown & Brown",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "BSX": {
    "added": "1995-02-24",
@@ -8562,7 +9045,14 @@
    "hq": "Marlborough, Massachusetts",
    "industry": "Health Care Equipment",
    "name": "Boston Scientific",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "BX": {
    "added": "2023-09-18",
@@ -8681,7 +9171,14 @@
    "hq": "New York City, New York",
    "industry": "Asset Management & Custody Banks",
    "name": "Blackstone Inc.",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "BXP": {
    "added": "2006-04-03",
@@ -8788,7 +9285,14 @@
    "hq": "Boston, Massachusetts",
    "industry": "Office REITs",
    "name": "BXP, Inc.",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "C": {
    "added": "1988-05-31",
@@ -8907,7 +9411,14 @@
    "hq": "New York City, New York",
    "industry": "Diversified Banks",
    "name": "Citigroup",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "CAH": {
    "added": "1997-05-27",
@@ -9032,7 +9543,14 @@
    "hq": "Dublin, Ohio",
    "industry": "Health Care Distributors",
    "name": "Cardinal Health",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "CARR": {
    "added": "2020-04-03",
@@ -9163,7 +9681,14 @@
    "hq": "Palm Beach Gardens, Florida",
    "industry": "Building Products",
    "name": "Carrier Global",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "CASY": {
    "added": "2026-04-09",
@@ -9282,7 +9807,14 @@
    "hq": "Ankeny, Iowa",
    "industry": "Food Retail",
    "name": "Casey's",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "CAT": {
    "added": "1957-03-04",
@@ -9413,7 +9945,14 @@
    "hq": "Irving, Texas",
    "industry": "Construction Machinery & Heavy Transportation Equipment",
    "name": "Caterpillar Inc.",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "CB": {
    "added": "2010-07-15",
@@ -9532,7 +10071,14 @@
    "hq": "Zurich, Switzerland",
    "industry": "Property & Casualty Insurance",
    "name": "Chubb Limited",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "CBOE": {
    "added": "2017-03-01",
@@ -9669,7 +10215,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Financial Exchanges & Data",
    "name": "Cboe Global Markets",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "CBRE": {
    "added": "2006-11-10",
@@ -9794,7 +10347,14 @@
    "hq": "Dallas, Texas",
    "industry": "Real Estate Services",
    "name": "CBRE Group",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "CCI": {
    "added": "2012-03-14",
@@ -9925,7 +10485,14 @@
    "hq": "Houston, Texas",
    "industry": "Telecom Tower REITs",
    "name": "Crown Castle",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "CCL": {
    "added": "1998-12-22",
@@ -10044,7 +10611,14 @@
    "hq": "Miami, Florida",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Carnival Corporation",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "CDNS": {
    "added": "2017-09-18",
@@ -10163,7 +10737,14 @@
    "hq": "San Jose, California",
    "industry": "Application Software",
    "name": "Cadence Design Systems",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "CDW": {
    "added": "2019-09-23",
@@ -10294,7 +10875,14 @@
    "hq": "Vernon Hills, Illinois",
    "industry": "Technology Distributors",
    "name": "CDW Corporation",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "CEG": {
    "added": "2022-02-02",
@@ -10425,7 +11013,14 @@
    "hq": "Baltimore, Maryland",
    "industry": "Electric Utilities",
    "name": "Constellation Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "CF": {
    "added": "2008-08-27",
@@ -10550,7 +11145,14 @@
    "hq": "Deerfield, Illinois",
    "industry": "Fertilizers & Agricultural Chemicals",
    "name": "CF Industries",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "CFG": {
    "added": "2016-01-29",
@@ -10669,7 +11271,14 @@
    "hq": "Providence, Rhode Island",
    "industry": "Regional Banks",
    "name": "Citizens Financial Group",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "CHD": {
    "added": "2015-12-29",
@@ -10806,7 +11415,14 @@
    "hq": "Ewing, New Jersey",
    "industry": "Household Products",
    "name": "Church & Dwight",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "CHRW": {
    "added": "2007-03-02",
@@ -10937,7 +11553,14 @@
    "hq": "Eden Prairie, Minnesota",
    "industry": "Air Freight & Logistics",
    "name": "C.H. Robinson",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "CHTR": {
    "added": "2016-09-08",
@@ -11056,7 +11679,14 @@
    "hq": "Stamford, Connecticut",
    "industry": "Cable & Satellite",
    "name": "Charter Communications",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "CI": {
    "added": "1976-06-30",
@@ -11181,7 +11811,14 @@
    "hq": "Bloomfield, Connecticut",
    "industry": "Health Care Services",
    "name": "Cigna",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "CIEN": {
    "added": "2026-02-09",
@@ -11312,7 +11949,14 @@
    "hq": "Hanover, Maryland",
    "industry": "Communications Equipment",
    "name": "Ciena",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "CINF": {
    "added": "1997-12-18",
@@ -11431,7 +12075,14 @@
    "hq": "Fairfield, Ohio",
    "industry": "Property & Casualty Insurance",
    "name": "Cincinnati Financial",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "CL": {
    "added": "1957-03-04",
@@ -11568,7 +12219,14 @@
    "hq": "New York City, New York",
    "industry": "Household Products",
    "name": "Colgate-Palmolive",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "CLX": {
    "added": "1969-03-31",
@@ -11651,7 +12309,14 @@
    "hq": "Oakland, California",
    "industry": "Household Products",
    "name": "Clorox",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "CMCSA": {
    "added": "2002-11-19",
@@ -11776,7 +12441,14 @@
    "hq": "Philadelphia, Pennsylvania",
    "industry": "Cable & Satellite",
    "name": "Comcast",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "CME": {
    "added": "2006-08-11",
@@ -11901,7 +12573,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Financial Exchanges & Data",
    "name": "CME Group",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "CMG": {
    "added": "2011-04-28",
@@ -12020,7 +12699,14 @@
    "hq": "Newport Beach, California",
    "industry": "Restaurants",
    "name": "Chipotle Mexican Grill",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "CMI": {
    "added": "1965-03-31",
@@ -12157,7 +12843,14 @@
    "hq": "Columbus, Indiana",
    "industry": "Construction Machinery & Heavy Transportation Equipment",
    "name": "Cummins",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "CMS": {
    "added": "1957-03-04",
@@ -12276,7 +12969,14 @@
    "hq": "Jackson, Michigan",
    "industry": "Multi-Utilities",
    "name": "CMS Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "CNC": {
    "added": "2016-03-30",
@@ -12407,7 +13107,14 @@
    "hq": "St. Louis, Missouri",
    "industry": "Managed Health Care",
    "name": "Centene Corporation",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "CNP": {
    "added": "1985-07-31",
@@ -12532,7 +13239,14 @@
    "hq": "Houston, Texas",
    "industry": "Multi-Utilities",
    "name": "CenterPoint Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "COF": {
    "added": "1998-07-01",
@@ -12651,7 +13365,14 @@
    "hq": "Tysons Corner, Virginia",
    "industry": "Consumer Finance",
    "name": "Capital One",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "COHR": {
    "added": "2026-03-23",
@@ -12770,7 +13491,14 @@
    "hq": "Saxonburg, Pennsylvania",
    "industry": "Electronic Components",
    "name": "Coherent Corp.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "COIN": {
    "added": "2025-05-19",
@@ -12889,7 +13617,14 @@
    "hq": "New York City, New York",
    "industry": "Financial Exchanges & Data",
    "name": "Coinbase",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "COO": {
    "added": "2016-09-23",
@@ -13020,7 +13755,14 @@
    "hq": "San Ramon, California",
    "industry": "Health Care Supplies",
    "name": "Cooper Companies (The)",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "COP": {
    "added": "1957-03-04",
@@ -13139,7 +13881,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Exploration & Production",
    "name": "ConocoPhillips",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "COR": {
    "added": "2001-08-30",
@@ -13270,7 +14019,14 @@
    "hq": "Conshohocken, Pennsylvania",
    "industry": "Health Care Distributors",
    "name": "Cencora",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "COST": {
    "added": "1993-10-01",
@@ -13401,7 +14157,14 @@
    "hq": "Issaquah, Washington",
    "industry": "Consumer Staples Merchandise Retail",
    "name": "Costco",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "CPAY": {
    "added": "2018-06-20",
@@ -13520,7 +14283,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Transaction & Payment Processing Services",
    "name": "Corpay",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "CPRT": {
    "added": "2018-07-02",
@@ -13633,7 +14403,14 @@
    "hq": "Dallas, Texas",
    "industry": "Diversified Support Services",
    "name": "Copart",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "CPT": {
    "added": "2022-04-04",
@@ -13746,7 +14523,14 @@
    "hq": "Houston, Texas",
    "industry": "Multi-Family Residential REITs",
    "name": "Camden Property Trust",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "CRH": {
    "added": "2025-12-22",
@@ -13883,7 +14667,14 @@
    "hq": "Dublin, Ireland",
    "industry": "Construction Materials",
    "name": "CRH plc",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "CRL": {
    "added": "2021-05-14",
@@ -14008,7 +14799,14 @@
    "hq": "Wilmington, Massachusetts",
    "industry": "Life Sciences Tools & Services",
    "name": "Charles River Laboratories",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "CRM": {
    "added": "2008-09-15",
@@ -14139,7 +14937,14 @@
    "hq": "San Francisco, California",
    "industry": "Application Software",
    "name": "Salesforce",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "CRWD": {
    "added": "2024-06-24",
@@ -14264,7 +15069,14 @@
    "hq": "Austin, Texas",
    "industry": "Systems Software",
    "name": "CrowdStrike",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "CSCO": {
    "added": "1993-12-01",
@@ -14401,7 +15213,14 @@
    "hq": "San Jose, California",
    "industry": "Communications Equipment",
    "name": "Cisco",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "CSGP": {
    "added": "2022-09-19",
@@ -14526,7 +15345,14 @@
    "hq": "Washington, D.C.",
    "industry": "Real Estate Services",
    "name": "CoStar Group",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "CSX": {
    "added": "1957-03-04",
@@ -14651,7 +15477,14 @@
    "hq": "Jacksonville, Florida",
    "industry": "Rail Transportation",
    "name": "CSX Corporation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "CTAS": {
    "added": "2001-03-01",
@@ -14782,7 +15615,14 @@
    "hq": "Mason, Ohio",
    "industry": "Diversified Support Services",
    "name": "Cintas",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "CTSH": {
    "added": "2006-11-17",
@@ -14913,7 +15753,14 @@
    "hq": "Teaneck, New Jersey",
    "industry": "IT Consulting & Other Services",
    "name": "Cognizant",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "CVNA": {
    "added": "2025-12-22",
@@ -15044,7 +15891,14 @@
    "hq": "Tempe, Arizona",
    "industry": "Automotive Retail",
    "name": "Carvana",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "CVS": {
    "added": "1957-03-04",
@@ -15175,7 +16029,14 @@
    "hq": "Woonsocket, Rhode Island",
    "industry": "Health Care Services",
    "name": "CVS Health",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "CVX": {
    "added": "1957-03-04",
@@ -15300,7 +16161,14 @@
    "hq": "Houston, Texas",
    "industry": "Integrated Oil & Gas",
    "name": "Chevron Corporation",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "D": {
    "added": "2016-11-30",
@@ -15425,7 +16293,14 @@
    "hq": "Richmond, Virginia",
    "industry": "Multi-Utilities",
    "name": "Dominion Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "DAL": {
    "added": "2013-09-11",
@@ -15550,7 +16425,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Passenger Airlines",
    "name": "Delta Air Lines",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "DASH": {
    "added": "2025-03-24",
@@ -15663,7 +16545,14 @@
    "hq": "San Francisco, California",
    "industry": "Specialized Consumer Services",
    "name": "DoorDash",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "DD": {
    "added": "2019-06-03",
@@ -15788,7 +16677,14 @@
    "hq": "Wilmington, Delaware",
    "industry": "Industrial Conglomerates",
    "name": "DuPont",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "DDOG": {
    "added": "2025-07-09",
@@ -15907,7 +16803,14 @@
    "hq": "New York City, New York",
    "industry": "Application Software",
    "name": "Datadog",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "DE": {
    "added": "1957-03-04",
@@ -16026,7 +16929,14 @@
    "hq": "Moline, Illinois",
    "industry": "Agricultural & Farm Machinery",
    "name": "Deere & Company",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "DECK": {
    "added": "2024-03-18",
@@ -16139,7 +17049,14 @@
    "hq": "Goleta, California",
    "industry": "Footwear",
    "name": "Deckers Brands",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "DELL": {
    "added": "2024-09-23",
@@ -16276,7 +17193,14 @@
    "hq": "Round Rock, Texas",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Dell Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "DG": {
    "added": "2012-12-03",
@@ -16407,7 +17331,14 @@
    "hq": "Goodlettsville, Tennessee",
    "industry": "Consumer Staples Merchandise Retail",
    "name": "Dollar General",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "DGX": {
    "added": "2002-12-12",
@@ -16526,7 +17457,14 @@
    "hq": "Secaucus, New Jersey",
    "industry": "Health Care Services",
    "name": "Quest Diagnostics",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "DHI": {
    "added": "2005-06-22",
@@ -16639,7 +17577,14 @@
    "hq": "Arlington, Texas",
    "industry": "Homebuilding",
    "name": "D. R. Horton",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "DHR": {
    "added": "1998-11-18",
@@ -16764,7 +17709,14 @@
    "hq": "Washington, D.C.",
    "industry": "Life Sciences Tools & Services",
    "name": "Danaher Corporation",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "DIS": {
    "added": "1976-06-30",
@@ -16883,7 +17835,14 @@
    "hq": "Burbank, California",
    "industry": "Movies & Entertainment",
    "name": "Walt Disney Company (The)",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "DLR": {
    "added": "2016-05-18",
@@ -16990,7 +17949,14 @@
    "hq": "Austin, Texas",
    "industry": "Data Center REITs",
    "name": "Digital Realty",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "DLTR": {
    "added": "2011-12-19",
@@ -17121,7 +18087,14 @@
    "hq": "Chesapeake, Virginia",
    "industry": "Consumer Staples Merchandise Retail",
    "name": "Dollar Tree",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "DOC": {
    "added": "2008-03-31",
@@ -17240,7 +18213,14 @@
    "hq": "Denver, Colorado",
    "industry": "Health Care REITs",
    "name": "Healthpeak Properties",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "DOV": {
    "added": "1985-10-31",
@@ -17371,7 +18351,14 @@
    "hq": "Downers Grove, Illinois",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Dover Corporation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "DOW": {
    "added": "2019-04-01",
@@ -17484,7 +18471,14 @@
    "hq": "Midland, Michigan",
    "industry": "Commodity Chemicals",
    "name": "Dow Inc.",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "DPZ": {
    "added": "2020-05-12",
@@ -17621,7 +18615,14 @@
    "hq": "Ann Arbor, Michigan",
    "industry": "Restaurants",
    "name": "Domino's",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "DRI": {
    "added": "1995-05-31",
@@ -17758,7 +18759,14 @@
    "hq": "Orlando, Florida",
    "industry": "Restaurants",
    "name": "Darden Restaurants",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "DTE": {
    "added": "1957-03-04",
@@ -17865,7 +18873,14 @@
    "hq": "Detroit, Michigan",
    "industry": "Multi-Utilities",
    "name": "DTE Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "DUK": {
    "added": "1976-06-30",
@@ -17990,7 +19005,14 @@
    "hq": "Charlotte, North Carolina",
    "industry": "Electric Utilities",
    "name": "Duke Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "DVA": {
    "added": "2008-07-31",
@@ -18109,7 +19131,14 @@
    "hq": "Denver, Colorado",
    "industry": "Health Care Services",
    "name": "DaVita",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "DVN": {
    "added": "2000-08-30",
@@ -18222,7 +19251,14 @@
    "hq": "Oklahoma City, Oklahoma",
    "industry": "Oil & Gas Exploration & Production",
    "name": "Devon Energy",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "DXCM": {
    "added": "2020-05-12",
@@ -18341,7 +19377,14 @@
    "hq": "San Diego, California",
    "industry": "Health Care Equipment",
    "name": "Dexcom",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "EBAY": {
    "added": "2002-07-22",
@@ -18472,7 +19515,14 @@
    "hq": "San Jose, California",
    "industry": "Broadline Retail",
    "name": "eBay Inc.",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "ECHO": {
    "added": "2026-03-23",
@@ -18591,7 +19641,14 @@
    "hq": "Englewood, Colorado",
    "industry": "Wireless Telecommunication Services",
    "name": "EchoStar",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "ECL": {
    "added": "1989-01-31",
@@ -18722,7 +19779,14 @@
    "hq": "Saint Paul, Minnesota",
    "industry": "Specialty Chemicals",
    "name": "Ecolab",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "ED": {
    "added": "1957-03-04",
@@ -18835,7 +19899,14 @@
    "hq": "New York City, New York",
    "industry": "Multi-Utilities",
    "name": "Consolidated Edison",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "EFX": {
    "added": "1997-06-19",
@@ -18966,7 +20037,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Research & Consulting Services",
    "name": "Equifax",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "EG": {
    "added": "2017-06-19",
@@ -19073,7 +20151,14 @@
    "hq": "Hamilton, Bermuda",
    "industry": "Reinsurance",
    "name": "Everest Group",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "EIX": {
    "added": "1957-03-04",
@@ -19204,7 +20289,14 @@
    "hq": "Rosemead, California",
    "industry": "Electric Utilities",
    "name": "Edison International",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "EL": {
    "added": "2006-01-05",
@@ -19335,7 +20427,14 @@
    "hq": "New York City, New York",
    "industry": "Personal Care Products",
    "name": "Estée Lauder Companies (The)",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "ELV": {
    "added": "2002-07-25",
@@ -19460,7 +20559,14 @@
    "hq": "Indianapolis, Indiana",
    "industry": "Managed Health Care",
    "name": "Elevance Health",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "EME": {
    "added": "2025-09-22",
@@ -19585,7 +20691,14 @@
    "hq": "Norwalk, Connecticut",
    "industry": "Construction & Engineering",
    "name": "Emcor",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "EMR": {
    "added": "1965-03-31",
@@ -19710,7 +20823,14 @@
    "hq": "Ferguson, Missouri",
    "industry": "Electrical Components & Equipment",
    "name": "Emerson Electric",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "EOG": {
    "added": "2000-11-02",
@@ -19829,7 +20949,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Exploration & Production",
    "name": "EOG Resources",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "EQIX": {
    "added": "2015-03-20",
@@ -19960,7 +21087,14 @@
    "hq": "Redwood City, California",
    "industry": "Data Center REITs",
    "name": "Equinix",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "EQT": {
    "added": "2022-10-03",
@@ -20091,7 +21225,14 @@
    "hq": "Pittsburgh, Pennsylvania",
    "industry": "Oil & Gas Exploration & Production",
    "name": "EQT Corporation",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "ERIE": {
    "added": "2024-09-23",
@@ -20186,7 +21327,14 @@
    "hq": "Erie, Pennsylvania",
    "industry": "Insurance Brokers",
    "name": "Erie Indemnity",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "ES": {
    "added": "2009-07-24",
@@ -20311,7 +21459,14 @@
    "hq": "Hartford, Connecticut",
    "industry": "Electric Utilities",
    "name": "Eversource Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "ESS": {
    "added": "2014-04-02",
@@ -20436,7 +21591,14 @@
    "hq": "San Mateo, California",
    "industry": "Multi-Family Residential REITs",
    "name": "Essex Property Trust",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "ETN": {
    "added": "1957-03-04",
@@ -20555,7 +21717,14 @@
    "hq": "Dublin, Ireland",
    "industry": "Electrical Components & Equipment",
    "name": "Eaton Corporation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "ETR": {
    "added": "1957-03-04",
@@ -20680,7 +21849,14 @@
    "hq": "New Orleans, Louisiana",
    "industry": "Electric Utilities",
    "name": "Entergy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "EVRG": {
    "added": "2018-06-05",
@@ -20805,7 +21981,14 @@
    "hq": "Kansas City, Missouri",
    "industry": "Electric Utilities",
    "name": "Evergy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "EW": {
    "added": "2011-04-01",
@@ -20930,7 +22113,14 @@
    "hq": "Irvine, California",
    "industry": "Health Care Equipment",
    "name": "Edwards Lifesciences",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "EXC": {
    "added": "1957-03-04",
@@ -21049,7 +22239,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Electric Utilities",
    "name": "Exelon",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "EXE": {
    "added": "2025-03-24",
@@ -21174,7 +22371,14 @@
    "hq": "Oklahoma City, Oklahoma",
    "industry": "Oil & Gas Exploration & Production",
    "name": "Expand Energy",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "EXPD": {
    "added": "2007-10-10",
@@ -21287,7 +22491,14 @@
    "hq": "Seattle, Washington",
    "industry": "Air Freight & Logistics",
    "name": "Expeditors International",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "EXPE": {
    "added": "2007-10-02",
@@ -21412,7 +22623,14 @@
    "hq": "Seattle, Washington",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Expedia Group",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "EXR": {
    "added": "2016-01-19",
@@ -21531,7 +22749,14 @@
    "hq": "Salt Lake City, Utah",
    "industry": "Self-Storage REITs",
    "name": "Extra Space Storage",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "F": {
    "added": "1957-03-04",
@@ -21650,7 +22875,14 @@
    "hq": "Dearborn, Michigan",
    "industry": "Automobile Manufacturers",
    "name": "Ford Motor Company",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "FANG": {
    "added": "2018-12-03",
@@ -21775,7 +23007,14 @@
    "hq": "Midland, Texas",
    "industry": "Oil & Gas Exploration & Production",
    "name": "Diamondback Energy",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "FAST": {
    "added": "2008-09-15",
@@ -21906,7 +23145,14 @@
    "hq": "Winona, Minnesota",
    "industry": "Trading Companies & Distributors",
    "name": "Fastenal",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "FCX": {
    "added": "2011-07-01",
@@ -22025,7 +23271,14 @@
    "hq": "Phoenix, Arizona",
    "industry": "Copper",
    "name": "Freeport-McMoRan",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "FDS": {
    "added": "2021-12-20",
@@ -22150,7 +23403,14 @@
    "hq": "Norwalk, Connecticut",
    "industry": "Financial Exchanges & Data",
    "name": "FactSet",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "FDX": {
    "added": "1980-12-31",
@@ -22275,7 +23535,14 @@
    "hq": "Memphis, Tennessee",
    "industry": "Air Freight & Logistics",
    "name": "FedEx",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "FDXF": {
    "added": "2026-06-01",
@@ -22370,7 +23637,14 @@
    "hq": "Memphis, Tennessee",
    "industry": "Cargo Ground Transportation",
    "name": "FedEx Freight",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "FE": {
    "added": "1997-11-28",
@@ -22501,7 +23775,14 @@
    "hq": "Akron, Ohio",
    "industry": "Electric Utilities",
    "name": "FirstEnergy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "FERG": {
    "added": "2026-08-05",
@@ -22632,7 +23913,14 @@
    "hq": "Newport News, Virginia",
    "industry": "Trading Companies & Distributors",
    "name": "Ferguson Enterprises",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "FFIV": {
    "added": "2010-12-20",
@@ -22745,7 +24033,14 @@
    "hq": "Seattle, Washington",
    "industry": "Communications Equipment",
    "name": "F5, Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "FICO": {
    "added": "2023-03-20",
@@ -22870,7 +24165,14 @@
    "hq": "Bozeman, Montana",
    "industry": "Application Software",
    "name": "Fair Isaac",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "FIS": {
    "added": "2006-11-10",
@@ -23007,7 +24309,14 @@
    "hq": "Jacksonville, Florida",
    "industry": "Transaction & Payment Processing Services",
    "name": "Fidelity National Information Services",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "FISV": {
    "added": "2001-04-02",
@@ -23132,7 +24441,14 @@
    "hq": "Brookfield, Wisconsin",
    "industry": "Transaction & Payment Processing Services",
    "name": "Fiserv",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "FITB": {
    "added": "1996-03-29",
@@ -23245,7 +24561,14 @@
    "hq": "Cincinnati, Ohio",
    "industry": "Regional Banks",
    "name": "Fifth Third Bancorp",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "FIX": {
    "added": "2025-12-22",
@@ -23382,7 +24705,14 @@
    "hq": "Houston, Texas",
    "industry": "Construction & Engineering",
    "name": "Comfort Systems USA",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "FLEX": {
    "added": "2026-06-22",
@@ -23513,7 +24843,14 @@
    "hq": "Austin, Texas",
    "industry": "Electronic Manufacturing Services",
    "name": "Flex Ltd.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "FOX": {
    "added": "2019-03-19",
@@ -23620,7 +24957,14 @@
    "hq": "New York City, New York",
    "industry": "Broadcasting",
    "name": "Fox Corporation (Class B)",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "FOXA": {
    "added": "2019-03-19",
@@ -23727,7 +25071,14 @@
    "hq": "New York City, New York",
    "industry": "Broadcasting",
    "name": "Fox Corporation (Class A)",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "FRT": {
    "added": "2016-02-01",
@@ -23846,7 +25197,14 @@
    "hq": "Rockville, Maryland",
    "industry": "Retail REITs",
    "name": "Federal Realty Investment Trust",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "FSLR": {
    "added": "2022-12-19",
@@ -23977,7 +25335,14 @@
    "hq": "Tempe, Arizona",
    "industry": "Semiconductors",
    "name": "First Solar",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "FTNT": {
    "added": "2018-10-11",
@@ -24108,7 +25473,14 @@
    "hq": "Sunnyvale, California",
    "industry": "Systems Software",
    "name": "Fortinet",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "FTV": {
    "added": "2016-07-01",
@@ -24233,7 +25605,14 @@
    "hq": "Everett, Washington",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Fortive",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "GD": {
    "added": "1957-03-04",
@@ -24352,7 +25731,14 @@
    "hq": "Reston, Virginia",
    "industry": "Aerospace & Defense",
    "name": "General Dynamics",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "GDDY": {
    "added": "2024-06-24",
@@ -24465,7 +25851,14 @@
    "hq": "Tempe, Arizona",
    "industry": "Internet Services & Infrastructure",
    "name": "GoDaddy",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "GE": {
    "added": "1957-03-04",
@@ -24590,7 +25983,14 @@
    "hq": "Evendale, Ohio",
    "industry": "Aerospace & Defense",
    "name": "GE Aerospace",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "GEHC": {
    "added": "2023-01-04",
@@ -24727,7 +26127,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Health Care Equipment",
    "name": "GE HealthCare",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "GEN": {
    "added": "2003-03-25",
@@ -24864,7 +26271,14 @@
    "hq": "Tempe, Arizona",
    "industry": "Systems Software",
    "name": "Gen Digital",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "GEV": {
    "added": "2024-04-02",
@@ -25001,7 +26415,14 @@
    "hq": "Cambridge, Massachusetts",
    "industry": "Heavy Electrical Equipment",
    "name": "GE Vernova",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "GILD": {
    "added": "2004-07-01",
@@ -25126,7 +26547,14 @@
    "hq": "Foster City, California",
    "industry": "Biotechnology",
    "name": "Gilead Sciences",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "GIS": {
    "added": "1957-03-04",
@@ -25257,7 +26685,14 @@
    "hq": "Golden Valley, Minnesota",
    "industry": "Packaged Foods & Meats",
    "name": "General Mills",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "GL": {
    "added": "1989-04-30",
@@ -25382,7 +26817,14 @@
    "hq": "McKinney, Texas",
    "industry": "Life & Health Insurance",
    "name": "Globe Life",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "GLW": {
    "added": "1995-02-27",
@@ -25513,7 +26955,14 @@
    "hq": "Corning, New York",
    "industry": "Electronic Components",
    "name": "Corning Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "GM": {
    "added": "2013-06-06",
@@ -25632,7 +27081,14 @@
    "hq": "Detroit, Michigan",
    "industry": "Automobile Manufacturers",
    "name": "General Motors",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "GNRC": {
    "added": "2021-03-22",
@@ -25763,7 +27219,14 @@
    "hq": "Waukesha, Wisconsin",
    "industry": "Heavy Electrical Equipment",
    "name": "Generac",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "GOOG": {
    "added": "2014-04-03",
@@ -25888,7 +27351,14 @@
    "hq": "Mountain View, California",
    "industry": "Interactive Media & Services",
    "name": "Alphabet Inc. (Class C)",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "GOOGL": {
    "added": "2006-04-03",
@@ -26013,7 +27483,14 @@
    "hq": "Mountain View, California",
    "industry": "Interactive Media & Services",
    "name": "Alphabet Inc. (Class A)",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "GPC": {
    "added": "1973-12-31",
@@ -26138,7 +27615,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Distributors",
    "name": "Genuine Parts Company",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "GPN": {
    "added": "2016-04-25",
@@ -26263,7 +27747,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Transaction & Payment Processing Services",
    "name": "Global Payments",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "GRMN": {
    "added": "2012-12-12",
@@ -26376,7 +27867,14 @@
    "hq": "Schaffhausen, Switzerland",
    "industry": "Consumer Electronics",
    "name": "Garmin",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "GS": {
    "added": "2002-07-22",
@@ -26495,7 +27993,14 @@
    "hq": "New York City, New York",
    "industry": "Investment Banking & Brokerage",
    "name": "Goldman Sachs",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "GWW": {
    "added": "1981-06-30",
@@ -26626,7 +28131,14 @@
    "hq": "Lake Forest, Illinois",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "W. W. Grainger",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "HAL": {
    "added": "1957-03-04",
@@ -26739,7 +28251,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Equipment & Services",
    "name": "Halliburton",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "HAS": {
    "added": "1984-09-30",
@@ -26870,7 +28389,14 @@
    "hq": "Pawtucket, Rhode Island",
    "industry": "Leisure Products",
    "name": "Hasbro",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "HBAN": {
    "added": "1997-08-28",
@@ -26995,7 +28521,14 @@
    "hq": "Columbus, Ohio; Detroit, Michigan",
    "industry": "Regional Banks",
    "name": "Huntington Bancshares",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "HCA": {
    "added": "2015-01-27",
@@ -27114,7 +28647,14 @@
    "hq": "Nashville, Tennessee",
    "industry": "Health Care Facilities",
    "name": "HCA Healthcare",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "HD": {
    "added": "1988-03-31",
@@ -27245,7 +28785,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Home Improvement Retail",
    "name": "Home Depot (The)",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "HIG": {
    "added": "1957-03-04",
@@ -27364,7 +28911,14 @@
    "hq": "Hartford, Connecticut",
    "industry": "Property & Casualty Insurance",
    "name": "Hartford (The)",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "HII": {
    "added": "2018-01-03",
@@ -27489,7 +29043,14 @@
    "hq": "Newport News, Virginia",
    "industry": "Aerospace & Defense",
    "name": "Huntington Ingalls Industries",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "HLT": {
    "added": "2017-06-19",
@@ -27614,7 +29175,14 @@
    "hq": "Tysons Corner, Virginia",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Hilton Worldwide",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "HON": {
    "added": "1957-03-04",
@@ -27739,7 +29307,14 @@
    "hq": "Charlotte, North Carolina",
    "industry": "Industrial Conglomerates",
    "name": "Honeywell Technologies",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "HONA": {
    "added": "2026-06-29",
@@ -27810,7 +29385,14 @@
    "hq": "Phoenix, Arizona",
    "industry": "Aerospace & Defense",
    "name": "Honeywell Aerospace",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "HOOD": {
    "added": "2025-09-22",
@@ -27917,7 +29499,14 @@
    "hq": "Menlo Park, California",
    "industry": "Investment Banking & Brokerage",
    "name": "Robinhood Markets",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "HPE": {
    "added": "2015-11-02",
@@ -28042,7 +29631,14 @@
    "hq": "Houston, Texas",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Hewlett Packard Enterprise",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "HPQ": {
    "added": "1974-12-31",
@@ -28173,7 +29769,14 @@
    "hq": "Palo Alto, California",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "HP Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "HRL": {
    "added": "2009-03-04",
@@ -28304,7 +29907,14 @@
    "hq": "Austin, Minnesota",
    "industry": "Packaged Foods & Meats",
    "name": "Hormel Foods",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "HSIC": {
    "added": "2015-03-17",
@@ -28435,7 +30045,14 @@
    "hq": "Melville, New York",
    "industry": "Health Care Distributors",
    "name": "Henry Schein",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "HST": {
    "added": "2007-03-20",
@@ -28554,7 +30171,14 @@
    "hq": "Bethesda, Maryland",
    "industry": "Hotel & Resort REITs",
    "name": "Host Hotels & Resorts",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "HSY": {
    "added": "1957-03-04",
@@ -28673,7 +30297,14 @@
    "hq": "Hershey, Pennsylvania",
    "industry": "Packaged Foods & Meats",
    "name": "Hershey Company (The)",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "HUBB": {
    "added": "2023-10-18",
@@ -28810,7 +30441,14 @@
    "hq": "Shelton, Connecticut",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Hubbell Incorporated",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "HUM": {
    "added": "2012-12-10",
@@ -28941,7 +30579,14 @@
    "hq": "Louisville, Kentucky",
    "industry": "Managed Health Care",
    "name": "Humana",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "HWM": {
    "added": "2016-10-21",
@@ -29072,7 +30717,14 @@
    "hq": "Pittsburgh, Pennsylvania",
    "industry": "Aerospace & Defense",
    "name": "Howmet Aerospace",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "IBKR": {
    "added": "2025-08-28",
@@ -29173,7 +30825,14 @@
    "hq": "Greenwich, Connecticut",
    "industry": "Investment Banking & Brokerage",
    "name": "Interactive Brokers",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "IBM": {
    "added": "1957-03-04",
@@ -29304,7 +30963,14 @@
    "hq": "Armonk, New York",
    "industry": "IT Consulting & Other Services",
    "name": "IBM",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ICE": {
    "added": "2007-09-26",
@@ -29435,7 +31101,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Financial Exchanges & Data",
    "name": "Intercontinental Exchange",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "IDXX": {
    "added": "2017-01-05",
@@ -29566,7 +31239,14 @@
    "hq": "Westbrook, Maine",
    "industry": "Health Care Equipment",
    "name": "Idexx Laboratories",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "IEX": {
    "added": "2019-08-09",
@@ -29703,7 +31383,14 @@
    "hq": "Northbrook, Illinois",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "IDEX Corporation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "IFF": {
    "added": "1976-03-31",
@@ -29834,7 +31521,14 @@
    "hq": "New York City, New York",
    "industry": "Specialty Chemicals",
    "name": "International Flavors & Fragrances",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "ILMN": {
    "added": "2026-09-21",
@@ -29947,7 +31641,14 @@
    "hq": "San Diego, California",
    "industry": "Life Sciences Tools & Services",
    "name": "Illumina, Inc.",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "INCY": {
    "added": "2017-02-28",
@@ -30054,7 +31755,14 @@
    "hq": "Wilmington, Delaware",
    "industry": "Biotechnology",
    "name": "Incyte",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "INTC": {
    "added": "1976-12-31",
@@ -30179,7 +31887,14 @@
    "hq": "Santa Clara, California",
    "industry": "Semiconductors",
    "name": "Intel",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "INTU": {
    "added": "2000-12-05",
@@ -30310,7 +32025,14 @@
    "hq": "Mountain View, California",
    "industry": "Application Software",
    "name": "Intuit",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "INVH": {
    "added": "2022-09-19",
@@ -30423,7 +32145,14 @@
    "hq": "Dallas, Texas",
    "industry": "Single-Family Residential REITs",
    "name": "Invitation Homes",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "IP": {
    "added": "1957-03-04",
@@ -30536,7 +32265,14 @@
    "hq": "Memphis, Tennessee",
    "industry": "Paper & Plastic Packaging Products & Materials",
    "name": "International Paper",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "IQV": {
    "added": "2017-08-29",
@@ -30661,7 +32397,14 @@
    "hq": "Durham, North Carolina",
    "industry": "Life Sciences Tools & Services",
    "name": "IQVIA",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "IR": {
    "added": "2020-03-03",
@@ -30792,7 +32535,14 @@
    "hq": "Davidson, North Carolina",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Ingersoll Rand",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "IRM": {
    "added": "2009-01-06",
@@ -30917,7 +32667,14 @@
    "hq": "Portsmouth, New Hampshire",
    "industry": "Other Specialized REITs",
    "name": "Iron Mountain",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "ISRG": {
    "added": "2008-06-02",
@@ -31036,7 +32793,14 @@
    "hq": "Sunnyvale, California",
    "industry": "Health Care Equipment",
    "name": "Intuitive Surgical",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "IT": {
    "added": "2017-04-05",
@@ -31161,7 +32925,14 @@
    "hq": "Stamford, Connecticut",
    "industry": "IT Consulting & Other Services",
    "name": "Gartner",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ITW": {
    "added": "1986-02-28",
@@ -31286,7 +33057,14 @@
    "hq": "Glenview, Illinois",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Illinois Tool Works",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "IVZ": {
    "added": "2008-08-21",
@@ -31411,7 +33189,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Asset Management & Custody Banks",
    "name": "Invesco",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "J": {
    "added": "2007-10-26",
@@ -31536,7 +33321,14 @@
    "hq": "Dallas, Texas",
    "industry": "Construction & Engineering",
    "name": "Jacobs Solutions",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "JBHT": {
    "added": "2015-07-01",
@@ -31667,7 +33459,14 @@
    "hq": "Lowell, Arkansas",
    "industry": "Cargo Ground Transportation",
    "name": "J.B. Hunt",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "JBL": {
    "added": "2023-12-18",
@@ -31798,7 +33597,14 @@
    "hq": "St. Petersburg, Florida",
    "industry": "Electronic Manufacturing Services",
    "name": "Jabil",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "JCI": {
    "added": "2010-08-27",
@@ -31923,7 +33729,14 @@
    "hq": "Cork, Ireland",
    "industry": "Building Products",
    "name": "Johnson Controls",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "JKHY": {
    "added": "2018-11-13",
@@ -32048,7 +33861,14 @@
    "hq": "Monett, Missouri",
    "industry": "Transaction & Payment Processing Services",
    "name": "Jack Henry & Associates",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "JNJ": {
    "added": "1973-06-30",
@@ -32179,7 +33999,14 @@
    "hq": "New Brunswick, New Jersey",
    "industry": "Pharmaceuticals",
    "name": "Johnson & Johnson",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "JPM": {
    "added": "1975-06-30",
@@ -32292,7 +34119,14 @@
    "hq": "New York City, New York",
    "industry": "Diversified Banks",
    "name": "JPMorgan Chase",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "KDP": {
    "added": "2022-06-21",
@@ -32429,7 +34263,14 @@
    "hq": "Burlington, Massachusetts",
    "industry": "Soft Drinks & Non-alcoholic Beverages",
    "name": "Keurig Dr Pepper",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "KEY": {
    "added": "1994-03-01",
@@ -32548,7 +34389,14 @@
    "hq": "Cleveland, Ohio",
    "industry": "Regional Banks",
    "name": "KeyCorp",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "KEYS": {
    "added": "2018-11-06",
@@ -32673,7 +34521,14 @@
    "hq": "Santa Rosa, California",
    "industry": "Electronic Equipment & Instruments",
    "name": "Keysight Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "KHC": {
    "added": "2015-07-06",
@@ -32804,7 +34659,14 @@
    "hq": "Chicago, Illinois; Pittsburgh, Pennsylvania",
    "industry": "Packaged Foods & Meats",
    "name": "Kraft Heinz",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "KIM": {
    "added": "2006-04-04",
@@ -32917,7 +34779,14 @@
    "hq": "Jericho, New York",
    "industry": "Retail REITs",
    "name": "Kimco Realty",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "KKR": {
    "added": "2024-06-24",
@@ -33012,7 +34881,14 @@
    "hq": "New York City, New York",
    "industry": "Asset Management & Custody Banks",
    "name": "KKR & Co.",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "KLAC": {
    "added": "1997-09-30",
@@ -33131,7 +35007,14 @@
    "hq": "Milpitas, California",
    "industry": "Semiconductor Materials & Equipment",
    "name": "KLA Corporation",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "KMB": {
    "added": "1957-03-04",
@@ -33262,7 +35145,14 @@
    "hq": "Irving, Texas",
    "industry": "Household Products",
    "name": "Kimberly-Clark",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "KMI": {
    "added": "2012-05-25",
@@ -33393,7 +35283,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Storage & Transportation",
    "name": "Kinder Morgan",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "KO": {
    "added": "1957-03-04",
@@ -33518,7 +35415,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Soft Drinks & Non-alcoholic Beverages",
    "name": "Coca-Cola Company (The)",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "KR": {
    "added": "1957-03-04",
@@ -33649,7 +35553,14 @@
    "hq": "Cincinnati, Ohio",
    "industry": "Food Retail",
    "name": "Kroger",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "L": {
    "added": "1995-05-31",
@@ -33768,7 +35679,14 @@
    "hq": "New York City, New York",
    "industry": "Multi-line Insurance",
    "name": "Loews Corporation",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "LDOS": {
    "added": "2019-08-09",
@@ -33899,7 +35817,14 @@
    "hq": "Reston, Virginia",
    "industry": "Diversified Support Services",
    "name": "Leidos",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "LEN": {
    "added": "2005-10-04",
@@ -34012,7 +35937,14 @@
    "hq": "Miami, Florida",
    "industry": "Homebuilding",
    "name": "Lennar",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "LH": {
    "added": "2004-11-01",
@@ -34149,7 +36081,14 @@
    "hq": "Burlington, North Carolina",
    "industry": "Health Care Services",
    "name": "Labcorp",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "LHX": {
    "added": "2008-09-22",
@@ -34268,7 +36207,14 @@
    "hq": "Melbourne, Florida",
    "industry": "Aerospace & Defense",
    "name": "L3Harris",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "LII": {
    "added": "2024-12-23",
@@ -34405,7 +36351,14 @@
    "hq": "Richardson, Texas",
    "industry": "Building Products",
    "name": "Lennox International",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "LIN": {
    "added": "1992-07-01",
@@ -34536,7 +36489,14 @@
    "hq": "Guildford, United Kingdom",
    "industry": "Industrial Gases",
    "name": "Linde plc",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "LITE": {
    "added": "2026-03-23",
@@ -34667,7 +36627,14 @@
    "hq": "San Jose, California",
    "industry": "Communications Equipment",
    "name": "Lumentum",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "LLY": {
    "added": "1970-12-31",
@@ -34780,7 +36747,14 @@
    "hq": "Indianapolis, Indiana",
    "industry": "Pharmaceuticals",
    "name": "Lilly (Eli)",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "LMT": {
    "added": "1957-03-04",
@@ -34917,7 +36891,14 @@
    "hq": "Bethesda, Maryland",
    "industry": "Aerospace & Defense",
    "name": "Lockheed Martin",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "LNT": {
    "added": "2016-07-01",
@@ -35036,7 +37017,14 @@
    "hq": "Madison, Wisconsin",
    "industry": "Electric Utilities",
    "name": "Alliant Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "LOW": {
    "added": "1984-02-29",
@@ -35173,7 +37161,14 @@
    "hq": "Mooresville, North Carolina",
    "industry": "Home Improvement Retail",
    "name": "Lowe's",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "LRCX": {
    "added": "2012-06-29",
@@ -35310,7 +37305,14 @@
    "hq": "Fremont, California",
    "industry": "Semiconductor Materials & Equipment",
    "name": "Lam Research",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "LULU": {
    "added": "2023-10-18",
@@ -35435,7 +37437,14 @@
    "hq": "Vancouver, Canada",
    "industry": "Apparel, Accessories & Luxury Goods",
    "name": "Lululemon Athletica",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "LUV": {
    "added": "1994-07-01",
@@ -35554,7 +37563,14 @@
    "hq": "Dallas, Texas",
    "industry": "Passenger Airlines",
    "name": "Southwest Airlines",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "LVS": {
    "added": "2019-10-03",
@@ -35679,7 +37695,14 @@
    "hq": "Las Vegas, Nevada",
    "industry": "Casinos & Gaming",
    "name": "Las Vegas Sands",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "LYB": {
    "added": "2012-09-05",
@@ -35804,7 +37827,14 @@
    "hq": "Rotterdam, Netherlands",
    "industry": "Specialty Chemicals",
    "name": "LyondellBasell",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "LYV": {
    "added": "2019-12-23",
@@ -35917,7 +37947,14 @@
    "hq": "Beverly Hills, California",
    "industry": "Movies & Entertainment",
    "name": "Live Nation Entertainment",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "MA": {
    "added": "2008-07-18",
@@ -36048,7 +38085,14 @@
    "hq": "Harrison, New York",
    "industry": "Transaction & Payment Processing Services",
    "name": "Mastercard",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "MAA": {
    "added": "2016-12-02",
@@ -36155,7 +38199,14 @@
    "hq": "Memphis, Tennessee",
    "industry": "Multi-Family Residential REITs",
    "name": "Mid-America Apartment Communities",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "MAR": {
    "added": "1998-05-29",
@@ -36274,7 +38325,14 @@
    "hq": "Bethesda, Maryland",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Marriott International",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "MAS": {
    "added": "1981-06-30",
@@ -36405,7 +38463,14 @@
    "hq": "Livonia, Michigan",
    "industry": "Building Products",
    "name": "Masco",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "MCD": {
    "added": "1970-06-30",
@@ -36530,7 +38595,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Restaurants",
    "name": "McDonald's",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "MCHP": {
    "added": "2007-09-07",
@@ -36661,7 +38733,14 @@
    "hq": "Chandler, Arizona",
    "industry": "Semiconductors",
    "name": "Microchip Technology",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "MCK": {
    "added": "1999-01-13",
@@ -36786,7 +38865,14 @@
    "hq": "Irving, Texas",
    "industry": "Health Care Distributors",
    "name": "McKesson",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "MCO": {
    "added": "1998-07-01",
@@ -36917,7 +39003,14 @@
    "hq": "New York City, New York",
    "industry": "Financial Exchanges & Data",
    "name": "Moody's Corporation",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "MDLZ": {
    "added": "2012-10-02",
@@ -37054,7 +39147,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Packaged Foods & Meats",
    "name": "Mondelez International",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "MDT": {
    "added": "1986-10-31",
@@ -37185,7 +39285,14 @@
    "hq": "Galway, Ireland",
    "industry": "Health Care Equipment",
    "name": "Medtronic",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "MET": {
    "added": "2000-12-11",
@@ -37304,7 +39411,14 @@
    "hq": "New York City, New York",
    "industry": "Life & Health Insurance",
    "name": "MetLife",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "META": {
    "added": "2013-12-23",
@@ -37435,7 +39549,14 @@
    "hq": "Menlo Park, California",
    "industry": "Interactive Media & Services",
    "name": "Meta Platforms",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "MGM": {
    "added": "2017-07-26",
@@ -37554,7 +39675,14 @@
    "hq": "Paradise, Nevada",
    "industry": "Casinos & Gaming",
    "name": "MGM Resorts",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "MKC": {
    "added": "2003-03-20",
@@ -37691,7 +39819,14 @@
    "hq": "Hunt Valley, Maryland",
    "industry": "Packaged Foods & Meats",
    "name": "McCormick & Company",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "MLM": {
    "added": "2014-07-02",
@@ -37828,7 +39963,14 @@
    "hq": "Raleigh, North Carolina",
    "industry": "Construction Materials",
    "name": "Martin Marietta Materials",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "MMM": {
    "added": "1957-03-04",
@@ -37959,7 +40101,14 @@
    "hq": "Saint Paul, Minnesota",
    "industry": "Industrial Conglomerates",
    "name": "3M",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "MNST": {
    "added": "2012-06-28",
@@ -38060,7 +40209,14 @@
    "hq": "Corona, California",
    "industry": "Soft Drinks & Non-alcoholic Beverages",
    "name": "Monster Beverage",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "MO": {
    "added": "1957-03-04",
@@ -38197,7 +40353,14 @@
    "hq": "Richmond, Virginia",
    "industry": "Tobacco",
    "name": "Altria",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "MOS": {
    "added": "2011-09-26",
@@ -38328,7 +40491,14 @@
    "hq": "Tampa, Florida",
    "industry": "Fertilizers & Agricultural Chemicals",
    "name": "Mosaic Company (The)",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "MPC": {
    "added": "2011-07-01",
@@ -38459,7 +40629,14 @@
    "hq": "Findlay, Ohio",
    "industry": "Oil & Gas Refining & Marketing",
    "name": "Marathon Petroleum",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "MPWR": {
    "added": "2021-02-12",
@@ -38584,7 +40761,14 @@
    "hq": "Kirkland, Washington",
    "industry": "Semiconductors",
    "name": "Monolithic Power Systems",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "MRK": {
    "added": "1957-03-04",
@@ -38703,7 +40887,14 @@
    "hq": "Kenilworth, New Jersey",
    "industry": "Pharmaceuticals",
    "name": "Merck & Co.",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "MRNA": {
    "added": "2021-07-21",
@@ -38822,7 +41013,14 @@
    "hq": "Cambridge, Massachusetts",
    "industry": "Biotechnology",
    "name": "Moderna",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "MRSH": {
    "added": "1987-08-31",
@@ -38947,7 +41145,14 @@
    "hq": "New York City, New York",
    "industry": "Insurance Brokers",
    "name": "Marsh McLennan",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "MRVL": {
    "added": "2026-06-22",
@@ -39084,7 +41289,14 @@
    "hq": "Santa Clara, California",
    "industry": "Semiconductors",
    "name": "Marvell Technology",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "MS": {
    "added": "1993-07-29",
@@ -39197,7 +41409,14 @@
    "hq": "New York City, New York",
    "industry": "Investment Banking & Brokerage",
    "name": "Morgan Stanley",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "MSCI": {
    "added": "2018-04-04",
@@ -39322,7 +41541,14 @@
    "hq": "New York City, New York",
    "industry": "Financial Exchanges & Data",
    "name": "MSCI",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "MSFT": {
    "added": "1994-06-01",
@@ -39459,7 +41685,14 @@
    "hq": "Redmond, Washington",
    "industry": "Systems Software",
    "name": "Microsoft",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "MSI": {
    "added": "1957-03-04",
@@ -39590,7 +41823,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Communications Equipment",
    "name": "Motorola Solutions",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "MTB": {
    "added": "2004-02-23",
@@ -39709,7 +41949,14 @@
    "hq": "Buffalo, New York",
    "industry": "Regional Banks",
    "name": "M&T Bank",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "MTD": {
    "added": "2016-09-06",
@@ -39834,7 +42081,14 @@
    "hq": "Columbus, Ohio",
    "industry": "Life Sciences Tools & Services",
    "name": "Mettler Toledo",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "MU": {
    "added": "1994-09-27",
@@ -39971,7 +42225,14 @@
    "hq": "Boise, Idaho",
    "industry": "Semiconductors",
    "name": "Micron Technology",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "NCLH": {
    "added": "2017-10-13",
@@ -40090,7 +42351,14 @@
    "hq": "Miami-Dade County, Florida[3]",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Norwegian Cruise Line Holdings",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "NDAQ": {
    "added": "2008-10-22",
@@ -40227,7 +42495,14 @@
    "hq": "New York City, New York",
    "industry": "Financial Exchanges & Data",
    "name": "Nasdaq, Inc.",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "NDSN": {
    "added": "2022-02-15",
@@ -40352,7 +42627,14 @@
    "hq": "Westlake, Ohio",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Nordson Corporation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "NEE": {
    "added": "1976-06-30",
@@ -40477,7 +42759,14 @@
    "hq": "Juno Beach, Florida",
    "industry": "Multi-Utilities",
    "name": "NextEra Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "NEM": {
    "added": "1969-06-30",
@@ -40602,7 +42891,14 @@
    "hq": "Denver, Colorado",
    "industry": "Gold",
    "name": "Newmont",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "NFLX": {
    "added": "2010-12-20",
@@ -40727,7 +43023,14 @@
    "hq": "Los Gatos, California",
    "industry": "Movies & Entertainment",
    "name": "Netflix",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "NI": {
    "added": "2000-11-02",
@@ -40852,7 +43155,14 @@
    "hq": "Merrillville, Indiana",
    "industry": "Multi-Utilities",
    "name": "NiSource",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "NKE": {
    "added": "1988-11-30",
@@ -40977,7 +43287,14 @@
    "hq": "Washington County, Oregon",
    "industry": "Apparel, Accessories & Luxury Goods",
    "name": "Nike, Inc.",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "NOC": {
    "added": "1957-03-04",
@@ -41108,7 +43425,14 @@
    "hq": "West Falls Church, Virginia[2]",
    "industry": "Aerospace & Defense",
    "name": "Northrop Grumman",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "NOW": {
    "added": "2019-11-21",
@@ -41239,7 +43563,14 @@
    "hq": "Santa Clara, California",
    "industry": "Systems Software",
    "name": "ServiceNow",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "NRG": {
    "added": "2010-01-29",
@@ -41370,7 +43701,14 @@
    "hq": "Houston, Texas",
    "industry": "Independent Power Producers & Energy Traders",
    "name": "NRG Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "NSC": {
    "added": "1957-03-04",
@@ -41501,7 +43839,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Rail Transportation",
    "name": "Norfolk Southern",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "NTAP": {
    "added": "1999-06-25",
@@ -41638,7 +43983,14 @@
    "hq": "San Jose, California",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "NetApp",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "NTRS": {
    "added": "1998-01-30",
@@ -41751,7 +44103,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Asset Management & Custody Banks",
    "name": "Northern Trust",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "NUE": {
    "added": "1985-04-30",
@@ -41876,7 +44235,14 @@
    "hq": "Charlotte, North Carolina",
    "industry": "Steel",
    "name": "Nucor",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "NVDA": {
    "added": "2001-11-30",
@@ -42013,7 +44379,14 @@
    "hq": "Santa Clara, California",
    "industry": "Semiconductors",
    "name": "Nvidia",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "NVR": {
    "added": "2019-09-26",
@@ -42120,7 +44493,14 @@
    "hq": "Reston, Virginia",
    "industry": "Homebuilding",
    "name": "NVR, Inc.",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "NWS": {
    "added": "2015-09-18",
@@ -42233,7 +44613,14 @@
    "hq": "New York City, New York",
    "industry": "Publishing",
    "name": "News Corp (Class B)",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "NWSA": {
    "added": "2013-08-01",
@@ -42346,7 +44733,14 @@
    "hq": "New York City, New York",
    "industry": "Publishing",
    "name": "News Corp (Class A)",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "NXPI": {
    "added": "2021-03-22",
@@ -42483,7 +44877,14 @@
    "hq": "Eindhoven, Netherlands",
    "industry": "Semiconductors",
    "name": "NXP Semiconductors",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "O": {
    "added": "2015-04-07",
@@ -42590,7 +44991,14 @@
    "hq": "San Diego, California",
    "industry": "Retail REITs",
    "name": "Realty Income",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "ODFL": {
    "added": "2019-12-09",
@@ -42721,7 +45129,14 @@
    "hq": "Thomasville, North Carolina",
    "industry": "Cargo Ground Transportation",
    "name": "Old Dominion",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "OKE": {
    "added": "2010-03-15",
@@ -42846,7 +45261,14 @@
    "hq": "Tulsa, Oklahoma",
    "industry": "Oil & Gas Storage & Transportation",
    "name": "Oneok",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "OKTA": {
    "added": "2026-11-04",
@@ -42965,7 +45387,14 @@
    "hq": "San Francisco, California",
    "industry": "Application Software",
    "name": "Okta, Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "OMC": {
    "added": "1997-12-31",
@@ -43090,7 +45519,14 @@
    "hq": "New York City, New York",
    "industry": "Advertising",
    "name": "Omnicom Group",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "ON": {
    "added": "2022-06-21",
@@ -43221,7 +45657,14 @@
    "hq": "Phoenix, Arizona",
    "industry": "Semiconductors",
    "name": "ON Semiconductor",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ORCL": {
    "added": "1989-08-31",
@@ -43340,7 +45783,14 @@
    "hq": "Austin, Texas",
    "industry": "Application Software",
    "name": "Oracle Corporation",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ORLY": {
    "added": "2009-03-27",
@@ -43459,7 +45909,14 @@
    "hq": "Springfield, Missouri",
    "industry": "Automotive Retail",
    "name": "O'Reilly Automotive",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "OTIS": {
    "added": "2020-04-03",
@@ -43590,7 +46047,14 @@
    "hq": "Farmington, Connecticut",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Otis Worldwide",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "OXY": {
    "added": "1957-03-04",
@@ -43703,7 +46167,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Exploration & Production",
    "name": "Occidental Petroleum",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "P": {
    "added": "2026-09-21",
@@ -43828,7 +46299,14 @@
    "hq": "Santa Clara, California",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Everpure",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "PANW": {
    "added": "2023-06-20",
@@ -43947,7 +46425,14 @@
    "hq": "Santa Clara, California",
    "industry": "Systems Software",
    "name": "Palo Alto Networks",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "PAYX": {
    "added": "1998-10-01",
@@ -44078,7 +46563,14 @@
    "hq": "Penfield, New York",
    "industry": "Human Resource & Employment Services",
    "name": "Paychex",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "PCAR": {
    "added": "1980-12-31",
@@ -44179,7 +46671,14 @@
    "hq": "Bellevue, Washington",
    "industry": "Construction Machinery & Heavy Transportation Equipment",
    "name": "Paccar",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "PCG": {
    "added": "2022-10-03",
@@ -44298,7 +46797,14 @@
    "hq": "Oakland, California",
    "industry": "Multi-Utilities",
    "name": "PG&E Corporation",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "PEG": {
    "added": "1957-03-04",
@@ -44423,7 +46929,14 @@
    "hq": "Newark, New Jersey",
    "industry": "Electric Utilities",
    "name": "Public Service Enterprise Group",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "PEP": {
    "added": "1957-03-04",
@@ -44560,7 +47073,14 @@
    "hq": "Purchase, New York",
    "industry": "Soft Drinks & Non-alcoholic Beverages",
    "name": "PepsiCo",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "PFE": {
    "added": "1957-03-04",
@@ -44685,7 +47205,14 @@
    "hq": "New York City, New York",
    "industry": "Pharmaceuticals",
    "name": "Pfizer",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "PFG": {
    "added": "2002-07-22",
@@ -44804,7 +47331,14 @@
    "hq": "Des Moines, Iowa",
    "industry": "Life & Health Insurance",
    "name": "Principal Financial Group",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "PG": {
    "added": "1957-03-04",
@@ -44935,7 +47469,14 @@
    "hq": "Cincinnati, Ohio",
    "industry": "Personal Care Products",
    "name": "Procter & Gamble",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "PGR": {
    "added": "1997-08-04",
@@ -45054,7 +47595,14 @@
    "hq": "Mayfield Village, Ohio",
    "industry": "Property & Casualty Insurance",
    "name": "Progressive Corporation",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "PH": {
    "added": "1985-11-30",
@@ -45185,7 +47733,14 @@
    "hq": "Cleveland, Ohio",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Parker Hannifin",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "PHM": {
    "added": "1984-04-30",
@@ -45304,7 +47859,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Homebuilding",
    "name": "PulteGroup",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "PKG": {
    "added": "2017-07-26",
@@ -45429,7 +47991,14 @@
    "hq": "Lake Forest, Illinois",
    "industry": "Paper & Plastic Packaging Products & Materials",
    "name": "Packaging Corporation of America",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "PLD": {
    "added": "2003-07-17",
@@ -45548,7 +48117,14 @@
    "hq": "San Francisco, California",
    "industry": "Industrial REITs",
    "name": "Prologis",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "PLTR": {
    "added": "2024-09-23",
@@ -45667,7 +48243,14 @@
    "hq": "Aventura, Florida",
    "industry": "Application Software",
    "name": "Palantir Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "PM": {
    "added": "2008-03-31",
@@ -45804,7 +48387,14 @@
    "hq": "New York City, New York",
    "industry": "Tobacco",
    "name": "Philip Morris International",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "PNC": {
    "added": "1988-04-30",
@@ -45917,7 +48507,14 @@
    "hq": "Pittsburgh, Pennsylvania",
    "industry": "Diversified Banks",
    "name": "PNC Financial Services",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "PNR": {
    "added": "2012-10-01",
@@ -46048,7 +48645,14 @@
    "hq": "Worsley, United Kingdom",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Pentair",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "PNW": {
    "added": "1999-10-04",
@@ -46173,7 +48777,14 @@
    "hq": "Phoenix, Arizona",
    "industry": "Multi-Utilities",
    "name": "Pinnacle West Capital",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "PODD": {
    "added": "2023-03-15",
@@ -46304,7 +48915,14 @@
    "hq": "Acton, Massachusetts",
    "industry": "Health Care Equipment",
    "name": "Insulet Corporation",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "PPG": {
    "added": "1957-03-04",
@@ -46429,7 +49047,14 @@
    "hq": "Pittsburgh, Pennsylvania",
    "industry": "Specialty Chemicals",
    "name": "PPG Industries",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "PPL": {
    "added": "2001-10-01",
@@ -46554,7 +49179,14 @@
    "hq": "Allentown, Pennsylvania",
    "industry": "Electric Utilities",
    "name": "PPL Corporation",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "PRU": {
    "added": "2002-07-22",
@@ -46673,7 +49305,14 @@
    "hq": "Newark, New Jersey",
    "industry": "Life & Health Insurance",
    "name": "Prudential Financial",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "PSA": {
    "added": "2005-08-19",
@@ -46786,7 +49425,14 @@
    "hq": "Glendale, California",
    "industry": "Self-Storage REITs",
    "name": "Public Storage",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "PSX": {
    "added": "2012-05-01",
@@ -46905,7 +49551,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Refining & Marketing",
    "name": "Phillips 66",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "PTC": {
    "added": "2021-04-20",
@@ -47036,7 +49689,14 @@
    "hq": "Boston, Massachusetts",
    "industry": "Application Software",
    "name": "PTC Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "PWR": {
    "added": "2009-07-01",
@@ -47173,7 +49833,14 @@
    "hq": "Houston, Texas",
    "industry": "Construction & Engineering",
    "name": "Quanta Services",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "PYPL": {
    "added": "2015-07-20",
@@ -47304,7 +49971,14 @@
    "hq": "San Jose, California",
    "industry": "Transaction & Payment Processing Services",
    "name": "PayPal",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "Q": {
    "added": "2025-11-03",
@@ -47411,7 +50085,14 @@
    "hq": "Wilmington, Delaware",
    "industry": "Semiconductor Materials & Equipment",
    "name": "Qnity Electronics",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "QCOM": {
    "added": "1999-07-22",
@@ -47542,7 +50223,14 @@
    "hq": "San Diego, California",
    "industry": "Semiconductors",
    "name": "Qualcomm",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "RCL": {
    "added": "2014-12-05",
@@ -47673,7 +50361,14 @@
    "hq": "Miami, Florida",
    "industry": "Hotels, Resorts & Cruise Lines",
    "name": "Royal Caribbean Group",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "RDDT": {
    "added": "2026-08-18",
@@ -47786,7 +50481,14 @@
    "hq": "San Francisco, California",
    "industry": "Interactive Media & Services",
    "name": "Reddit",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "REG": {
    "added": "2017-03-02",
@@ -47893,7 +50595,14 @@
    "hq": "Jacksonville, Florida",
    "industry": "Retail REITs",
    "name": "Regency Centers",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "REGN": {
    "added": "2013-05-01",
@@ -48012,7 +50721,14 @@
    "hq": "Tarrytown, New York",
    "industry": "Biotechnology",
    "name": "Regeneron Pharmaceuticals",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "RF": {
    "added": "1998-08-28",
@@ -48125,7 +50841,14 @@
    "hq": "Birmingham, Alabama",
    "industry": "Regional Banks",
    "name": "Regions Financial Corporation",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "RJF": {
    "added": "2017-03-20",
@@ -48238,7 +50961,14 @@
    "hq": "St. Petersburg, Florida",
    "industry": "Investment Banking & Brokerage",
    "name": "Raymond James Financial",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "RL": {
    "added": "2007-02-02",
@@ -48369,7 +51099,14 @@
    "hq": "New York City, New York",
    "industry": "Apparel, Accessories & Luxury Goods",
    "name": "Ralph Lauren Corporation",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "RMD": {
    "added": "2017-07-26",
@@ -48506,7 +51243,14 @@
    "hq": "San Diego, California",
    "industry": "Health Care Equipment",
    "name": "ResMed",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "ROK": {
    "added": "2000-03-12",
@@ -48637,7 +51381,14 @@
    "hq": "Milwaukee, Wisconsin",
    "industry": "Electrical Components & Equipment",
    "name": "Rockwell Automation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "ROL": {
    "added": "2018-10-01",
@@ -48768,7 +51519,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Environmental & Facilities Services",
    "name": "Rollins, Inc.",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "ROP": {
    "added": "2009-12-23",
@@ -48899,7 +51657,14 @@
    "hq": "Sarasota, Florida",
    "industry": "Electronic Equipment & Instruments",
    "name": "Roper Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ROST": {
    "added": "2009-12-21",
@@ -49024,7 +51789,14 @@
    "hq": "Dublin, California",
    "industry": "Apparel Retail",
    "name": "Ross Stores",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "RSG": {
    "added": "2008-12-05",
@@ -49143,7 +51915,14 @@
    "hq": "Phoenix, Arizona",
    "industry": "Environmental & Facilities Services",
    "name": "Republic Services",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "RTX": {
    "added": "1957-03-04",
@@ -49274,7 +52053,14 @@
    "hq": "Waltham, Massachusetts",
    "industry": "Aerospace & Defense",
    "name": "RTX Corporation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "RVTY": {
    "added": "1985-05-31",
@@ -49405,7 +52191,14 @@
    "hq": "Waltham, Massachusetts",
    "industry": "Health Care Equipment",
    "name": "Revvity",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "SBAC": {
    "added": "2017-09-01",
@@ -49530,7 +52323,14 @@
    "hq": "Boca Raton, Florida",
    "industry": "Telecom Tower REITs",
    "name": "SBA Communications",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "SBUX": {
    "added": "2000-06-07",
@@ -49661,7 +52461,14 @@
    "hq": "Seattle, Washington",
    "industry": "Restaurants",
    "name": "Starbucks",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "SCHW": {
    "added": "1997-06-02",
@@ -49780,7 +52587,14 @@
    "hq": "Westlake, Texas",
    "industry": "Investment Banking & Brokerage",
    "name": "Charles Schwab Corporation",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "SHW": {
    "added": "1964-06-30",
@@ -49905,7 +52719,14 @@
    "hq": "Cleveland, Ohio",
    "industry": "Specialty Chemicals",
    "name": "Sherwin-Williams",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "SJM": {
    "added": "2008-11-06",
@@ -50042,7 +52863,14 @@
    "hq": "Orrville, Ohio",
    "industry": "Packaged Foods & Meats",
    "name": "J.M. Smucker Company (The)",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "SKYD": {
    "added": "1994-09-30",
@@ -50101,7 +52929,14 @@
    "hq": "New York City, New York",
    "industry": "Movies & Entertainment",
    "name": "Skydance",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "SLB": {
    "added": "1957-03-04",
@@ -50214,7 +53049,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Equipment & Services",
    "name": "Schlumberger",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "SMCI": {
    "added": "2024-03-18",
@@ -50333,7 +53175,14 @@
    "hq": "San Jose, California",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Supermicro",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "SNA": {
    "added": "1982-09-30",
@@ -50458,7 +53307,14 @@
    "hq": "Kenosha, Wisconsin",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Snap-on",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "SNDK": {
    "added": "2025-11-28",
@@ -50589,7 +53445,14 @@
    "hq": "Milpitas, California",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Sandisk",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "SNPS": {
    "added": "2017-03-16",
@@ -50720,7 +53583,14 @@
    "hq": "Sunnyvale, California",
    "industry": "Application Software",
    "name": "Synopsys",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "SO": {
    "added": "1957-03-04",
@@ -50851,7 +53721,14 @@
    "hq": "Atlanta, Georgia",
    "industry": "Electric Utilities",
    "name": "Southern Company",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "SOLV": {
    "added": "2024-04-01",
@@ -50982,7 +53859,14 @@
    "hq": "Saint Paul, Minnesota",
    "industry": "Health Care Technology",
    "name": "Solventum",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "SPG": {
    "added": "2002-06-26",
@@ -51107,7 +53991,14 @@
    "hq": "Indianapolis, Indiana",
    "industry": "Retail REITs",
    "name": "Simon Property Group",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "SPGI": {
    "added": "1957-03-04",
@@ -51220,7 +54111,14 @@
    "hq": "New York City, New York",
    "industry": "Financial Exchanges & Data",
    "name": "S&P Global",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "SRE": {
    "added": "2017-03-17",
@@ -51339,7 +54237,14 @@
    "hq": "San Diego, California",
    "industry": "Multi-Utilities",
    "name": "Sempra",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "STE": {
    "added": "2019-12-23",
@@ -51476,7 +54381,14 @@
    "hq": "Dublin, Ireland",
    "industry": "Health Care Equipment",
    "name": "Steris",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "STLD": {
    "added": "2022-12-22",
@@ -51613,7 +54525,14 @@
    "hq": "Fort Wayne, Indiana",
    "industry": "Steel",
    "name": "Steel Dynamics",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "STT": {
    "added": "2003-03-14",
@@ -51726,7 +54645,14 @@
    "hq": "Boston, Massachusetts",
    "industry": "Asset Management & Custody Banks",
    "name": "State Street Corporation",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "STX": {
    "added": "2012-07-02",
@@ -51857,7 +54783,14 @@
    "hq": "Dublin, Ireland",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Seagate Technology",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "STZ": {
    "added": "2005-07-01",
@@ -51970,7 +54903,14 @@
    "hq": "Rochester, New York",
    "industry": "Distillers & Vintners",
    "name": "Constellation Brands",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "SW": {
    "added": "2024-07-08",
@@ -52107,7 +55047,14 @@
    "hq": "Dublin, Ireland",
    "industry": "Paper & Plastic Packaging Products & Materials",
    "name": "Smurfit Westrock",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "SWK": {
    "added": "1982-09-30",
@@ -52226,7 +55173,14 @@
    "hq": "New Britain, Connecticut",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Stanley Black & Decker",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "SWKS": {
    "added": "2015-03-12",
@@ -52363,7 +55317,14 @@
    "hq": "Irvine, California",
    "industry": "Semiconductors",
    "name": "Skyworks Solutions",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "SYF": {
    "added": "2015-11-18",
@@ -52464,7 +55425,14 @@
    "hq": "Stamford, Connecticut",
    "industry": "Consumer Finance",
    "name": "Synchrony Financial",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "SYK": {
    "added": "2000-12-12",
@@ -52595,7 +55563,14 @@
    "hq": "Kalamazoo, Michigan",
    "industry": "Health Care Equipment",
    "name": "Stryker Corporation",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "SYY": {
    "added": "1986-12-31",
@@ -52720,7 +55695,14 @@
    "hq": "Houston, Texas",
    "industry": "Food Distributors",
    "name": "Sysco",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "T": {
    "added": "1983-11-30",
@@ -52845,7 +55827,14 @@
    "hq": "Dallas, Texas",
    "industry": "Integrated Telecommunication Services",
    "name": "AT&T",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "TDG": {
    "added": "2016-06-03",
@@ -52976,7 +55965,14 @@
    "hq": "Cleveland, Ohio",
    "industry": "Aerospace & Defense",
    "name": "TransDigm Group",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "TDY": {
    "added": "2020-06-22",
@@ -53101,7 +56097,14 @@
    "hq": "Thousand Oaks, California",
    "industry": "Electronic Equipment & Instruments",
    "name": "Teledyne Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "TECH": {
    "added": "2021-08-30",
@@ -53232,7 +56235,14 @@
    "hq": "Minneapolis, Minnesota",
    "industry": "Life Sciences Tools & Services",
    "name": "Bio-Techne",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "TEL": {
    "added": "2011-10-17",
@@ -53369,7 +56379,14 @@
    "hq": "Galway, Ireland",
    "industry": "Electronic Manufacturing Services",
    "name": "TE Connectivity",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "TER": {
    "added": "2020-09-21",
@@ -53500,7 +56517,14 @@
    "hq": "North Reading, Massachusetts",
    "industry": "Semiconductor Materials & Equipment",
    "name": "Teradyne",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "TFC": {
    "added": "1997-12-04",
@@ -53607,7 +56631,14 @@
    "hq": "Charlotte, North Carolina",
    "industry": "Diversified Banks",
    "name": "Truist Financial",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "TGT": {
    "added": "1976-12-31",
@@ -53726,7 +56757,14 @@
    "hq": "Minneapolis, Minnesota",
    "industry": "Consumer Staples Merchandise Retail",
    "name": "Target Corporation",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "TJX": {
    "added": "1985-09-30",
@@ -53845,7 +56883,14 @@
    "hq": "Framingham, Massachusetts",
    "industry": "Apparel Retail",
    "name": "TJX Companies",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "TKO": {
    "added": "2025-03-24",
@@ -53964,7 +57009,14 @@
    "hq": "New York City, New York",
    "industry": "Movies & Entertainment",
    "name": "TKO Group Holdings",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "TMO": {
    "added": "2004-08-03",
@@ -54089,7 +57141,14 @@
    "hq": "Waltham, Massachusetts",
    "industry": "Life Sciences Tools & Services",
    "name": "Thermo Fisher Scientific",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "TMUS": {
    "added": "2019-07-15",
@@ -54214,7 +57273,14 @@
    "hq": "Bellevue, Washington",
    "industry": "Wireless Telecommunication Services",
    "name": "T-Mobile US",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "TPL": {
    "added": "2024-11-26",
@@ -54327,7 +57393,14 @@
    "hq": "Dallas, Texas",
    "industry": "Oil & Gas Exploration & Production",
    "name": "Texas Pacific Land Corporation",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "TPR": {
    "added": "2004-09-01",
@@ -54464,7 +57537,14 @@
    "hq": "New York City, New York",
    "industry": "Apparel, Accessories & Luxury Goods",
    "name": "Tapestry, Inc.",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "TRGP": {
    "added": "2022-10-12",
@@ -54583,7 +57663,14 @@
    "hq": "Houston, Texas",
    "industry": "Oil & Gas Storage & Transportation",
    "name": "Targa Resources",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "TRMB": {
    "added": "2021-01-21",
@@ -54714,7 +57801,14 @@
    "hq": "Westminster, Colorado",
    "industry": "Application Software",
    "name": "Trimble Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "TROW": {
    "added": "2019-07-29",
@@ -54833,7 +57927,14 @@
    "hq": "Baltimore, Maryland",
    "industry": "Asset Management & Custody Banks",
    "name": "T. Rowe Price",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "TRV": {
    "added": "2002-08-21",
@@ -54940,7 +58041,14 @@
    "hq": "New York City, New York",
    "industry": "Property & Casualty Insurance",
    "name": "Travelers Companies (The)",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "TSCO": {
    "added": "2014-01-24",
@@ -55071,7 +58179,14 @@
    "hq": "Brentwood, Tennessee",
    "industry": "Other Specialty Retail",
    "name": "Tractor Supply",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "TSLA": {
    "added": "2020-12-21",
@@ -55202,7 +58317,14 @@
    "hq": "Austin, Texas",
    "industry": "Automobile Manufacturers",
    "name": "Tesla, Inc.",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "TSN": {
    "added": "2005-08-10",
@@ -55327,7 +58449,14 @@
    "hq": "Springdale, Arkansas",
    "industry": "Packaged Foods & Meats",
    "name": "Tyson Foods",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "TT": {
    "added": "2010-11-17",
@@ -55458,7 +58587,14 @@
    "hq": "Dublin, Ireland",
    "industry": "Building Products",
    "name": "Trane Technologies",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "TTWO": {
    "added": "2018-03-19",
@@ -55589,7 +58725,14 @@
    "hq": "New York City, New York",
    "industry": "Interactive Home Entertainment",
    "name": "Take-Two Interactive",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "TWLO": {
    "added": "2026-10-06",
@@ -55708,7 +58851,14 @@
    "hq": "San Francisco, California",
    "industry": "Systems Software",
    "name": "Twilio",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "TXN": {
    "added": "2001-03-12",
@@ -55845,7 +58995,14 @@
    "hq": "Dallas, Texas",
    "industry": "Semiconductors",
    "name": "Texas Instruments",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "TXT": {
    "added": "1978-12-31",
@@ -55952,7 +59109,14 @@
    "hq": "Providence, Rhode Island",
    "industry": "Aerospace & Defense",
    "name": "Textron",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "TYL": {
    "added": "2020-06-22",
@@ -56077,7 +59241,14 @@
    "hq": "Plano, Texas",
    "industry": "Application Software",
    "name": "Tyler Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "UAL": {
    "added": "2015-09-03",
@@ -56196,7 +59367,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Passenger Airlines",
    "name": "United Airlines Holdings",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "UBER": {
    "added": "2023-12-18",
@@ -56327,7 +59505,14 @@
    "hq": "San Francisco, California",
    "industry": "Passenger Ground Transportation",
    "name": "Uber",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "UDR": {
    "added": "2016-03-07",
@@ -56446,7 +59631,14 @@
    "hq": "Highlands Ranch, Colorado",
    "industry": "Multi-Family Residential REITs",
    "name": "UDR, Inc.",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "UHS": {
    "added": "2014-09-20",
@@ -56571,7 +59763,14 @@
    "hq": "King of Prussia, Pennsylvania",
    "industry": "Health Care Facilities",
    "name": "Universal Health Services",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "ULTA": {
    "added": "2016-04-18",
@@ -56696,7 +59895,14 @@
    "hq": "Bolingbrook, Illinois",
    "industry": "Other Specialty Retail",
    "name": "Ulta Beauty",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "UNH": {
    "added": "1994-07-01",
@@ -56827,7 +60033,14 @@
    "hq": "Eden Prairie, Minnesota",
    "industry": "Managed Health Care",
    "name": "UnitedHealth Group",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "UNP": {
    "added": "1957-03-04",
@@ -56952,7 +60165,14 @@
    "hq": "Omaha, Nebraska",
    "industry": "Rail Transportation",
    "name": "Union Pacific Corporation",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "UPS": {
    "added": "2002-07-22",
@@ -57077,7 +60297,14 @@
    "hq": "Sandy Springs, Georgia",
    "industry": "Air Freight & Logistics",
    "name": "United Parcel Service",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "URI": {
    "added": "2014-09-20",
@@ -57208,7 +60435,14 @@
    "hq": "Stamford, Connecticut",
    "industry": "Trading Companies & Distributors",
    "name": "United Rentals",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "USB": {
    "added": "1999-11-01",
@@ -57321,7 +60555,14 @@
    "hq": "Minneapolis, Minnesota",
    "industry": "Diversified Banks",
    "name": "U.S. Bancorp",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "V": {
    "added": "2009-12-21",
@@ -57434,7 +60675,14 @@
    "hq": "San Francisco, California",
    "industry": "Transaction & Payment Processing Services",
    "name": "Visa Inc.",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "VEEV": {
    "added": "2026-05-07",
@@ -57547,7 +60795,14 @@
    "hq": "Pleasanton, California",
    "industry": "Health Care Technology",
    "name": "Veeva Systems",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "VICI": {
    "added": "2022-06-08",
@@ -57660,7 +60915,14 @@
    "hq": "New York City, New York",
    "industry": "Hotel & Resort REITs",
    "name": "Vici Properties",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "VLO": {
    "added": "2002-12-20",
@@ -57785,7 +61047,14 @@
    "hq": "San Antonio, Texas",
    "industry": "Oil & Gas Refining & Marketing",
    "name": "Valero Energy",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "VLTO": {
    "added": "2023-10-02",
@@ -57910,7 +61179,14 @@
    "hq": "Waltham, Massachusetts",
    "industry": "Environmental & Facilities Services",
    "name": "Veralto",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "VMC": {
    "added": "1999-06-30",
@@ -58047,7 +61323,14 @@
    "hq": "Birmingham, Alabama",
    "industry": "Construction Materials",
    "name": "Vulcan Materials Company",
-   "sector": "Materials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Materials",
+   "sector_source": "GICS (S&P)"
   },
   "VMRK": {
    "added": "2001-12-03",
@@ -58148,7 +61431,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Multi-Family Residential REITs",
    "name": "Vivmark Residential",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "VRSK": {
    "added": "2015-10-08",
@@ -58273,7 +61563,14 @@
    "hq": "Jersey City, New Jersey",
    "industry": "Research & Consulting Services",
    "name": "Verisk Analytics",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "VRSN": {
    "added": "2006-02-01",
@@ -58380,7 +61677,14 @@
    "hq": "Reston, Virginia",
    "industry": "Internet Services & Infrastructure",
    "name": "Verisign",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "VRT": {
    "added": "2026-03-23",
@@ -58505,7 +61809,14 @@
    "hq": "Westerville, Ohio",
    "industry": "Electrical Components & Equipment",
    "name": "Vertiv",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "VRTX": {
    "added": "2013-09-23",
@@ -58630,7 +61941,14 @@
    "hq": "Boston, Massachusetts",
    "industry": "Biotechnology",
    "name": "Vertex Pharmaceuticals",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "VST": {
    "added": "2024-05-08",
@@ -58761,7 +62079,14 @@
    "hq": "Irving, Texas",
    "industry": "Electric Utilities",
    "name": "Vistra Corp.",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "VTR": {
    "added": "2009-03-04",
@@ -58880,7 +62205,14 @@
    "hq": "Chicago, Illinois",
    "industry": "Health Care REITs",
    "name": "Ventas",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "VTRS": {
    "added": "2004-04-23",
@@ -59017,7 +62349,14 @@
    "hq": "Pittsburgh, Pennsylvania",
    "industry": "Pharmaceuticals",
    "name": "Viatris",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "VYLR": {
    "added": "2026-10-01",
@@ -59082,7 +62421,14 @@
    "hq": "Johnston, Iowa",
    "industry": "Agricultural Products & Services",
    "name": "Vylor",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "VZ": {
    "added": "1983-11-30",
@@ -59201,7 +62547,14 @@
    "hq": "New York City, New York",
    "industry": "Integrated Telecommunication Services",
    "name": "Verizon",
-   "sector": "Communication Services"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Communication Services",
+   "sector_source": "GICS (S&P)"
   },
   "WAB": {
    "added": "2019-02-27",
@@ -59338,7 +62691,14 @@
    "hq": "Pittsburgh, Pennsylvania",
    "industry": "Construction Machinery & Heavy Transportation Equipment",
    "name": "Wabtec",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "WAT": {
    "added": "2002-01-02",
@@ -59457,7 +62817,14 @@
    "hq": "Milford, Massachusetts",
    "industry": "Life Sciences Tools & Services",
    "name": "Waters Corporation",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "WDAY": {
    "added": "2024-12-23",
@@ -59582,7 +62949,14 @@
    "hq": "Pleasanton, California",
    "industry": "Application Software",
    "name": "Workday, Inc.",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "WDC": {
    "added": "2009-07-01",
@@ -59719,7 +63093,14 @@
    "hq": "San Jose, California",
    "industry": "Technology Hardware, Storage & Peripherals",
    "name": "Western Digital",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "WEC": {
    "added": "2008-10-31",
@@ -59838,7 +63219,14 @@
    "hq": "Milwaukee, Wisconsin",
    "industry": "Electric Utilities",
    "name": "WEC Energy Group",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "WELL": {
    "added": "2009-01-30",
@@ -59951,7 +63339,14 @@
    "hq": "Toledo, Ohio",
    "industry": "Health Care REITs",
    "name": "Welltower",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "WFC": {
    "added": "1976-06-30",
@@ -60070,7 +63465,14 @@
    "hq": "San Francisco, California",
    "industry": "Diversified Banks",
    "name": "Wells Fargo",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "WM": {
    "added": "1998-08-31",
@@ -60201,7 +63603,14 @@
    "hq": "Houston, Texas",
    "industry": "Environmental & Facilities Services",
    "name": "Waste Management",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "WMB": {
    "added": "1975-03-31",
@@ -60320,7 +63729,14 @@
    "hq": "Tulsa, Oklahoma",
    "industry": "Oil & Gas Storage & Transportation",
    "name": "Williams Companies",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "WMT": {
    "added": "1982-08-31",
@@ -60445,7 +63861,14 @@
    "hq": "Bentonville, Arkansas",
    "industry": "Consumer Staples Merchandise Retail",
    "name": "Walmart",
-   "sector": "Consumer Staples"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Staples",
+   "sector_source": "GICS (S&P)"
   },
   "WRB": {
    "added": "2019-12-05",
@@ -60552,7 +63975,14 @@
    "hq": "Greenwich, Connecticut",
    "industry": "Property & Casualty Insurance",
    "name": "W. R. Berkley Corporation",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "WSM": {
    "added": "2025-03-24",
@@ -60677,7 +64107,14 @@
    "hq": "San Francisco, California",
    "industry": "Homefurnishing Retail",
    "name": "Williams-Sonoma, Inc.",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "WST": {
    "added": "2020-05-22",
@@ -60814,7 +64251,14 @@
    "hq": "Exton, Pennsylvania",
    "industry": "Health Care Supplies",
    "name": "West Pharmaceutical Services",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "WTW": {
    "added": "2016-01-05",
@@ -60945,7 +64389,14 @@
    "hq": "London, United Kingdom",
    "industry": "Insurance Brokers",
    "name": "Willis Towers Watson",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "WY": {
    "added": "1979-10-01",
@@ -61076,7 +64527,14 @@
    "hq": "Seattle, Washington",
    "industry": "Timber REITs",
    "name": "Weyerhaeuser",
-   "sector": "Real Estate"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Real Estate",
+   "sector_source": "GICS (S&P)"
   },
   "WYNN": {
    "added": "2008-11-14",
@@ -61201,7 +64659,14 @@
    "hq": "Paradise, Nevada",
    "industry": "Casinos & Gaming",
    "name": "Wynn Resorts",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "XEL": {
    "added": "1957-03-04",
@@ -61314,7 +64779,14 @@
    "hq": "Minneapolis, Minnesota",
    "industry": "Multi-Utilities",
    "name": "Xcel Energy",
-   "sector": "Utilities"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Utilities",
+   "sector_source": "GICS (S&P)"
   },
   "XOM": {
    "added": "1957-03-04",
@@ -61385,7 +64857,14 @@
    "hq": "Irving, Texas",
    "industry": "Integrated Oil & Gas",
    "name": "ExxonMobil",
-   "sector": "Energy"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)"
   },
   "XYL": {
    "added": "2011-11-01",
@@ -61522,7 +65001,14 @@
    "hq": "White Plains, New York",
    "industry": "Industrial Machinery & Supplies & Components",
    "name": "Xylem Inc.",
-   "sector": "Industrials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Industrials",
+   "sector_source": "GICS (S&P)"
   },
   "XYZ": {
    "added": "2025-07-23",
@@ -61647,7 +65133,14 @@
    "hq": "none",
    "industry": "Transaction & Payment Processing Services",
    "name": "Block, Inc.",
-   "sector": "Financials"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
   },
   "YUM": {
    "added": "1997-10-06",
@@ -61778,7 +65271,14 @@
    "hq": "Louisville, Kentucky",
    "industry": "Restaurants",
    "name": "Yum! Brands",
-   "sector": "Consumer Discretionary"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
+   "sector_source": "GICS (S&P)"
   },
   "ZBH": {
    "added": "2001-08-07",
@@ -61909,7 +65409,14 @@
    "hq": "Warsaw, Indiana",
    "industry": "Health Care Equipment",
    "name": "Zimmer Biomet",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   },
   "ZBRA": {
    "added": "2019-12-23",
@@ -62040,7 +65547,14 @@
    "hq": "Lincolnshire, Illinois",
    "industry": "Electronic Equipment & Instruments",
    "name": "Zebra Technologies",
-   "sector": "Information Technology"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
   },
   "ZTS": {
    "added": "2013-06-21",
@@ -62165,12 +65679,22 @@
    "hq": "Parsippany, New Jersey",
    "industry": "Pharmaceuticals",
    "name": "Zoetis",
-   "sector": "Health Care"
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)"
   }
  },
- "constituents_source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
  "failed": {},
- "generated_at": "2026-11-27T07:45:05+00:00",
+ "generated_at": "2026-11-29T19:54:47+00:00",
+ "list_source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
  "n": 503,
- "source": "SEC XBRL companyfacts (data.sec.gov), read by qt/company_facts.py"
+ "source": "SEC XBRL companyfacts (data.sec.gov), read by qt/company_facts.py",
+ "universe": "sp500",
+ "universe_asof": null,
+ "unresolved": []
 }
