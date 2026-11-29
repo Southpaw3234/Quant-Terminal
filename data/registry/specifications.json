@@ -292,7 +292,7 @@
     "tax_loss_reversal_v1": {
       "spec_id": "tax_loss_reversal_v1",
       "declared_at": "2026-11-28",
-      "read_at": "",
+      "read_at": "2026-11-29",
       "params": {
         "source_document": "docs/V27_SPEC4_TAX_LOSS_REVERSAL.md -- authoritative prose; this entry copies its \u00a7\u2464 parameters and \u00a7\u2467 criteria verbatim in substance",
         "hypothesis": "TAX-LOSS SELLING REVERSAL. Within a universe too small for arbitrage capital, the names most exposed to year-end loss realisation (bottom quintile of calendar-year-to-date return) are priced below IWM in late December and recover relative to it through January. LONG-ONLY, hedged with IWM.",
@@ -393,6 +393,102 @@
         }
       ],
       "result": {
+        "verdict": "NOT MET",
+        "read": {
+          "verdict": "NOT MET",
+          "run_id": "46241047258",
+          "dispatched": "2026-11-29T08:06:45Z",
+          "completed": "2026-11-29T08:09:12Z",
+          "commit": "063b81a60f33a3d04cf584c1c80befa40b03de2d",
+          "k_spent": "4 of 5",
+          "under_amendment": "A1 (2026-11-29): 12 listed tickers, all 12 unpriced; 30 positions charged as stopped before the first live session",
+          "input_verified": "input guard OK -- book 2,453 rows and panel 152,006 rows matched inputs_fingerprint before any price downloaded; registry sha256 b47088b2d2f8ed7a3928e06e0835a311a73412bce86d90ee5efc213845e0a701 (master at 063b81a)",
+          "artifact": {
+            "name": "v27-spec4-tax-loss-read",
+            "id": "15301243780",
+            "zip_sha256": "4722e221c01a320ae16c5d5c2dbaa91f658371e2fa1e2f79917a5d262364e8a4",
+            "expires": "90 days after 2026-11-29; both files are committed below"
+          },
+          "files": {
+            "result": {
+              "path": "data/events/tax_loss_read_v1.json",
+              "sha256": "8781b1d5c91c94dc526f2490b43b5a4a9741d9b28ee1d8f153adaa1938df7c9b"
+            },
+            "price_snapshot": {
+              "path": "data/events/tax_loss_read_v1_prices.csv",
+              "sha256": "34a52cb9ddf7ea14be4fb0b81dc7092ad91767983a9a08c6dcec80d69ee86b0e"
+            }
+          },
+          "n_sessions": 304,
+          "n_positions": 2453,
+          "ann_excess": 0.8342,
+          "t_nw_within": 1.8,
+          "positive_cycles": "8 of 10",
+          "median_per_cycle": 0.0688,
+          "mean_per_cycle": 0.0842,
+          "median_per_name": -0.0112,
+          "mean_per_name": 0.0863,
+          "min_trading_names": 170,
+          "cycle_excess": {
+            "2015": 0.0063,
+            "2016": 0.0735,
+            "2017": 0.0592,
+            "2018": 0.064,
+            "2019": 0.1262,
+            "2020": 0.3482,
+            "2021": -0.0962,
+            "2022": 0.1672,
+            "2023": -0.0174,
+            "2024": 0.1108
+          },
+          "criterion_8": {
+            "-0.3": {
+              "wrc_p": 0.031,
+              "spa_p": 0.031
+            },
+            "0.0": {
+              "wrc_p": 0.0225,
+              "spa_p": 0.0225
+            },
+            "-1.0": {
+              "wrc_p": 0.047,
+              "spa_p": 0.047
+            }
+          },
+          "criterion_9": {
+            "phantoms": 54,
+            "ann_excess": 0.5242,
+            "positive_cycles": 7,
+            "median_per_cycle": 0.0446
+          },
+          "cleared": [
+            "1 measured sessions 304 vs >= 250",
+            "2 fewest names trading on any live session 170 vs >= 5 (0 flat cycle(s) reported, not dropped)",
+            "3 annualised excess net +0.8342 vs > 0",
+            "5 positive cycles 8 of 10 vs >= 7",
+            "7 median per-cycle excess +0.0688 vs > 0",
+            "9 with 54 phantoms: ann excess +0.5242, 7 of 10 positive, median +0.0446"
+          ],
+          "missed": [
+            "4 NW t (lag 10, within cycle) 1.80 vs >= 2.0",
+            "6 median per-name excess -0.0112 vs > 0",
+            "8 WRC and SPA p < 0.0167 under delisting -0.3: 0.0310/0.0310, 0.0: 0.0225/0.0225, -1.0: 0.0470/0.0470",
+            "mean/median rule: per name mean +0.0863, median -0.0112 -- opposite signs"
+          ],
+          "reading": [
+            "THE TYPICAL NAME DID NOT BEAT IWM. Median per-name excess -1.12% against a mean of +8.63%: a minority of large winners carries the book. This is the shape the mean/median rule (review B2) and criterion 6 were declared to catch, and they did.",
+            "NOT DISTINGUISHABLE FROM THE SEARCH. WRC/SPA p 0.031 / 0.0225 / 0.047 under -30% / 0% / -100% against a bar of 0.0167; NW t 1.80 against 2.0.",
+            "THE VERDICT DOES NOT TURN ON A1. Under the 0% assumption, where A1's 30 positions are flat rather than -30%, criterion 8 still misses (0.0225 > 0.0167), and criterion 4 misses independently.",
+            "ONE CYCLE IS LARGE. 2020 (Dec 2020 -> Jan 2021) shows +34.8% excess, about four times any other cycle. Recorded as measured; nothing is excluded or re-weighted after the fact.",
+            "+83% ANNUALISED IS NOT A RETURN ANYONE EARNS. It annualises ~6-week holds over 304 live sessions in ten years.",
+            "THE DATA FLATTERED IT AND IT STILL MISSED. The universe is survivors (criterion 9 is a declared penalty for that, not a correction)."
+          ],
+          "anti_deferral": "This read is spent. No bug found afterwards reopens it and no threshold moves (CLAUDE.md §3.3, §3.5). Programme closed under §0; this does not reopen it.",
+          "refused_dispatches_before_it": [
+            "46232895592",
+            "46233886267"
+          ]
+        },
         "prior": "P(tax_loss_reversal_v1 clears every pre-registered bar, criteria 1-9) = 10%, signed Southpaw3234, 2026-11-28 -- recorded BEFORE declaration and before any return was computed for this book (commit fc8c220). Below the 15% project prior. The number is the operator's; no argument beyond it was recorded.",
         "prior_signed_at": "2026-11-28",
         "declaration_note": "Declared 2026-11-28. A DECLARATION SPENDS NOTHING; only a read does. K stays 3/5 until this specification is read. Changing any parameter above is a NEW specification and a different slot.",
