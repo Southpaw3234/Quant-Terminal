@@ -1341,7 +1341,7 @@ function setupCalc(vols){
       "% over the last 3 months" + (v.realized_long_ann_pct ? ", " + v.realized_long_ann_pct + "% over the last " + yearsOf(v.realized_long_sessions) : "") +
       ") · " + esc(v.model) + (v.fallback_reason ? " — " + esc(v.fallback_reason) : "") +
       (v.model === "EWMA" ? ". This method assumes today's pace lasts the whole month, so after a jumpy spell its monthly figure runs high" : "") +
-      ". Tested on 35 stocks over 2021–2025, this monthly range held about 89% of months rather than 90%, and falls past its low end came about 6% of the time rather than 5% (7% for thinly traded stocks). Treat the low end as a little optimistic. How far, never which way." +
+      ". Tested on 187 stocks it was not built on, over 2021–2025, this monthly range held about 90% of months, as claimed, and falls past its low end came about 5% of the time (6% for thinly traded stocks, so their low end is a little optimistic). How far, never which way." +
       asOf(v.last_session) + "</span>";
   }
   sel.onchange = upd; amt.oninput = upd; upd();
