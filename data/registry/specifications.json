@@ -351,6 +351,47 @@
         "kind": "count only -- no return computed, Referee not consulted, K unchanged",
         "found": "10 of 10 cycles carry a book; 2,453 positions across 1,359 tickers; 1,359 of 1,359 with usable price history; 0 of 2,453 stopped trading inside their window -- i.e. the universe is survivors, which is why criterion 9 exists"
       },
+      "amendments": [
+        {
+          "id": "A1",
+          "recorded_at": "2026-11-29",
+          "recorded_at_utc": "2026-11-29T07:33:14Z",
+          "approved_by": "Southpaw3234 (operator), 2026-11-29",
+          "no_history_tickers": [
+            "ACHV",
+            "CHAI",
+            "DDC",
+            "EVFM",
+            "EZRA",
+            "ITGR",
+            "KPTI",
+            "RAASY",
+            "SNTI",
+            "SOS",
+            "SSTI",
+            "TBIO"
+          ],
+          "treatment": "A listed ticker with no close at its cycle's entry when the read runs is held as stopped before the first live session: sleeve = 1.0 x (1 + delisting return) from the first live session to the exit, under the declared delisting return (-0.30 base; 0.0 and -1.0 under criterion 8). It counts in n_book (and so in criterion 9's phantom count) and not as trading (criterion 2). A listed ticker that prices is used at its prices. A missing ticker NOT on this list still refuses the read (exit 7).",
+          "chosen_without_prices": true,
+          "evidence": "Row counts only, 2026-11-29: ACHV, CHAI, DDC, EVFM, EZRA, ITGR, KPTI, RAASY, SSTI, TBIO return no history from yfinance at all (ITGR not even for the last 5 days, while AAPL does); SNTI and SOS price locally but failed on CI in both dispatches. All 1,359 book tickers priced at the 2026-11-15 rehearsal. 30 of 2,453 positions; at most 7 in a cycle; smallest book 173.",
+          "refused_attempts": [
+            {
+              "run": "46232895592",
+              "at": "2026-11-29",
+              "exit": 7,
+              "return_computed": false
+            },
+            {
+              "run": "46233886267",
+              "at": "2026-11-29",
+              "exit": 7,
+              "return_computed": false
+            }
+          ],
+          "unchanged": "book, panel and their fingerprints; benchmark; every threshold; cost; terminal date; the prior (10%, signed 2026-11-28)",
+          "source_document": "docs/V27_SPEC4_TAX_LOSS_REVERSAL.md section 11"
+        }
+      ],
       "result": {
         "prior": "P(tax_loss_reversal_v1 clears every pre-registered bar, criteria 1-9) = 10%, signed Southpaw3234, 2026-11-28 -- recorded BEFORE declaration and before any return was computed for this book (commit fc8c220). Below the 15% project prior. The number is the operator's; no argument beyond it was recorded.",
         "prior_signed_at": "2026-11-28",
