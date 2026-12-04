@@ -1,7 +1,7 @@
 {
  "attention": [],
- "day": "2026-12-03",
- "describes": "filings published 2026-12-03",
+ "day": "2026-12-04",
+ "describes": "filings published 2026-12-04",
  "facts": {
   "attention": [],
   "sections": {
@@ -10,7 +10,7 @@
     "id": "base_rates",
     "lines": [
      {
-      "text": "14 event type(s) observed; 9 have no base rate (8k_item_1.02, 8k_item_2.01, 8k_item_3.02, 8k_item_3.03, 8k_item_5.07, 8k_item_9.01, filing_10-Q, form4_direction_not_observed, form4_purchase)",
+      "text": "10 event type(s) observed; 6 have no base rate (8k_item_1.02, 8k_item_2.03, 8k_item_9.01, form4_direction_not_observed, form4_other, form4_purchase)",
       "url": null
      },
      {
@@ -18,23 +18,23 @@
       "url": null
      },
      {
-      "text": "8k_item_1.01 (7 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_1.01 (2 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_2.02 (5 tonight) vs SPY: 63 bars n=1025 median -6.3%, middle half -20.6% to +8.0%, 37% positive — registry verdict NOT MET; covers only earnings 8-Ks (Item 2.02) whose two-session announcement abnormal return was +5% or more; whether tonight's filing clears that is not yet known when it is filed",
+      "text": "8k_item_5.02 (1 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_5.02 (6 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_8.01 (2 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_7.01 (7 tonight) vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
+      "text": "form4_sale (2 tonight) vs SPY: 21 bars n=2877 median -2.2%, middle half -9.6% to +5.6%, 41% positive; 63 bars n=1940 median -6.4%, middle half -19.6% to +7.6%, 37% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_8.01 (8 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_2.02 vs SPY: 63 bars n=1025 median -6.3%, middle half -20.6% to +8.0%, 37% positive — registry verdict NOT MET; covers only earnings 8-Ks (Item 2.02) whose two-session announcement abnormal return was +5% or more; whether tonight's filing clears that is not yet known when it is filed",
       "url": null
      },
      {
@@ -42,11 +42,11 @@
       "url": null
      },
      {
-      "text": "form4_cluster_buy vs SPY: 21 bars n=160 median -0.2%, middle half -7.1% to +6.8%, 49% positive; 63 bars n=406 median -4.5%, middle half -20.5% to +9.8%, 40% positive — registry verdict NOT MET",
+      "text": "8k_item_7.01 vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "form4_sale vs SPY: 21 bars n=2877 median -2.2%, middle half -9.6% to +5.6%, 41% positive; 63 bars n=1940 median -6.4%, middle half -19.6% to +7.6%, 37% positive — described, never tested — no read, no verdict",
+      "text": "form4_cluster_buy vs SPY: 21 bars n=160 median -0.2%, middle half -7.1% to +6.8%, 49% positive; 63 bars n=406 median -4.5%, middle half -20.5% to +9.8%, 40% positive — registry verdict NOT MET",
       "url": null
      }
     ],
@@ -54,7 +54,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-03T22:14:31+00:00",
+     "stamp": "2026-12-04T11:35:59+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -74,7 +74,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-03T22:14:31+00:00",
+     "stamp": "2026-12-04T11:35:59+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -86,159 +86,59 @@
     "id": "filings",
     "lines": [
      {
-      "text": "10-K: 0 in the watched universe of 2 market-wide",
+      "text": "10-K: 0 in the watched universe of 1 market-wide",
       "url": null
      },
      {
-      "text": "10-Q: 5 in the watched universe of 24 market-wide",
+      "text": "10-Q: 0 in the watched universe of 6 market-wide",
       "url": null
      },
      {
-      "text": "4: 99 in the watched universe of 693 market-wide",
+      "text": "4: 2 in the watched universe of 18 market-wide",
       "url": null
      },
      {
-      "text": "424B5: 1 in the watched universe of 4 market-wide",
+      "text": "424B5: 1 in the watched universe of 2 market-wide",
       "url": null
      },
      {
-      "text": "8-K: 30 in the watched universe of 200 market-wide",
+      "text": "8-K: 5 in the watched universe of 13 market-wide",
       "url": null
      },
      {
-      "text": "8-K items: 1.01 × 7, 1.02 × 1, 2.01 × 2, 2.02 × 5, 3.02 × 4, 3.03 × 1, 5.02 × 6, 5.07 × 2, 7.01 × 7, 8.01 × 8, 9.01 × 24",
+      "text": "8-K items: 1.01 × 2, 1.02 × 1, 2.03 × 1, 5.02 × 1, 8.01 × 2, 9.01 × 3",
       "url": null
      },
      {
-      "text": "ANTX — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1880438/000119312526486959/"
+      "text": "AIOT — 8-K item 1.01, 1.02, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226055302/"
      },
      {
-      "text": "BBCP — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1703956/000143774926038822/"
+      "text": "AMPY — 8-K item 1.01, 2.03, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926134526/"
      },
      {
-      "text": "BCTX — 424B5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226055254/"
+      "text": "CBIO — 424B5",
+      "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026077305/"
      },
      {
-      "text": "BFRG — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/"
+      "text": "CBIO — 8-K item 8.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026077307/"
      },
      {
-      "text": "CERS — 8-K item 5.02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1020214/000119312526487160/"
+      "text": "DMAC — 8-K item 5.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1401040/000143774926038859/"
      },
      {
-      "text": "CURV — 8-K item 2.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1792781/000179278126000045/"
-     },
-     {
-      "text": "ENTA — 8-K/A item 5.02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526486975/"
-     },
-     {
-      "text": "FIP — 8-K/A item 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1899883/000189988326000048/"
-     },
-     {
-      "text": "FTFT — 8-K item 2.01, 3.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/"
-     },
-     {
-      "text": "FULC — 8-K item 5.07",
-      "url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526486988/"
-     },
-     {
-      "text": "FUNC — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/763907/000110465926134192/"
-     },
-     {
-      "text": "GCO — 8-K item 2.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/18498/000119312526485933/"
-     },
-     {
-      "text": "GNE — 8-K item 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1528356/000143774926038743/"
-     },
-     {
-      "text": "HHS — 8-K item 1.01, 1.02, 5.02, 7.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/45919/000162828026077017/"
-     },
-     {
-      "text": "INNV — 8-K item 5.07",
-      "url": "https://www.sec.gov/Archives/edgar/data/1834376/000183437626000059/"
-     },
-     {
-      "text": "JAGX — 8-K item 1.01, 3.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526486999/"
-     },
-     {
-      "text": "JCAP — 8-K item 1.01, 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926134372/"
-     },
-     {
-      "text": "JSPR — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026126216/"
-     },
-     {
-      "text": "LE — 8-K item 2.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/799288/000119312526485898/"
-     },
-     {
-      "text": "LINK — 8-K item 1.01, 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/828146/000110465926134303/"
-     },
-     {
-      "text": "MBRX — 8-K item 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1659617/000143774926038745/"
-     },
-     {
-      "text": "METCB — 8-K item 5.02, 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1687187/000121390026126197/"
-     },
-     {
-      "text": "RGCO — 8-K item 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038746/"
-     },
-     {
-      "text": "SHBI — 8-K item 5.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1035092/000103509226000066/"
-     },
-     {
-      "text": "SXTP — 8-K item 1.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026126203/"
-     },
-     {
-      "text": "TCI — 8-K item 1.01, 2.01, 3.02",
-      "url": "https://www.sec.gov/Archives/edgar/data/733590/000162828026077125/"
-     },
-     {
-      "text": "TMS — 8-K item 1.01, 3.02, 3.03, 7.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/2048951/000204895126000058/"
-     },
-     {
-      "text": "TPCS — 8-K item 2.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/"
-     },
-     {
-      "text": "WNEB — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1157647/000199937126026920/"
-     },
-     {
-      "text": "WW — 8-K item 5.02",
-      "url": "https://www.sec.gov/Archives/edgar/data/105319/000119312526485963/"
-     },
-     {
-      "text": "ZUMZ — 8-K item 2.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/"
+      "text": "OMEX — 8-K/A item 8.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/"
      }
     ],
-    "note": "Filing day 2026-12-03. Listed alphabetically — nothing here is ordered by importance.",
+    "note": "Filing day 2026-12-04. Listed alphabetically — nothing here is ordered by importance.",
     "source": {
-     "age_days": 0.01,
+     "age_days": 0.0,
      "name": "OBSERVER filings",
-     "stamp": "2026-12-03T22:07:11+00:00",
+     "stamp": "2026-12-04T11:32:29+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -250,27 +150,31 @@
     "id": "insiders",
     "lines": [
      {
-      "text": "99 Form 4 filing(s) on 2026-12-03 in the watched universe: 99 not observed",
+      "text": "2 Form 4 filing(s) on 2026-12-04 in the watched universe: 2 not observed",
       "url": null
      },
      {
-      "text": "⚠️ 99 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
+      "text": "⚠️ 2 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
       "url": null
      },
      {
-      "text": "Resolved since the last brief: 1 Form 4 direction(s) for filings from 12-01: 1 purchase",
+      "text": "Resolved since the last brief: 11 Form 4 direction(s) for filings from 12-02: 7 other, 2 purchase, 2 sale",
       "url": null
      },
      {
-      "text": "OWLS — open-market purchase $5,783 by WANG CHUN KAI (filed 12-01)",
-      "url": "https://www.sec.gov/Archives/edgar/data/2025416/000210933726000022/"
+      "text": "IDAI — open-market purchase $4,865 by Wilson Lance Robert — first open-market purchase by Wilson Lance Robert in the history available (since 2023-12-13) (filed 12-02)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1718939/000205311226000010/"
+     },
+     {
+      "text": "XBIT — open-market purchase $116,495 by Kuendig Thomas Martin (filed 12-02)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1626878/000119312526484492/"
      }
     ],
     "note": "A purchase is a code-P open-market transaction read from Finnhub by accession. Past cluster buys over 21 bars (n=160): median -0.2% vs SPY, middle half -7.1% to +6.8%; registry verdict NOT MET. Past cluster buys over 63 bars (n=406): median -4.5% vs SPY, middle half -20.5% to +9.8%; registry verdict NOT MET.",
     "source": {
-     "age_days": 0.01,
+     "age_days": 0.0,
      "name": "OBSERVER filings",
-     "stamp": "2026-12-03T22:07:11+00:00",
+     "stamp": "2026-12-04T11:32:29+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -282,11 +186,7 @@
     "id": "language",
     "lines": [
      {
-      "text": "5 filing pair(s) compared across 5 issuer(s): 0 removed, 1 added, 12 retained, 0 indeterminate",
-      "url": null
-     },
-     {
-      "text": "🔹 added TPCS 10-Q — \"restatement\" (2026-08-13 → 2026-12-03)",
+      "text": "0 filing pair(s) compared across 0 issuer(s): 0 removed, 0 added, 0 retained, 0 indeterminate",
       "url": null
      }
     ],
@@ -294,7 +194,7 @@
     "source": {
      "age_days": 0.0,
      "name": "LIBRARIAN brief",
-     "stamp": "2026-12-03T22:11:47+00:00",
+     "stamp": "2026-12-04T11:33:49+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -346,6 +246,70 @@
       "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
      },
      {
+      "text": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+      "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html"
+     },
+     {
+      "text": "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
+     },
+     {
+      "text": "Treasury yields move lower as investors await jobs data",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+     },
+     {
+      "text": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5"
+     },
+     {
+      "text": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5"
+     },
+     {
+      "text": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5"
+     },
+     {
+      "text": "Russia summons UK and French ambassadors over alleged Burnham-Macron call - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5"
+     },
+     {
+      "text": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5"
+     },
+     {
+      "text": "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5"
+     },
+     {
+      "text": "Slower pace of US job growth anticipated in November after October's surge - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORGdsdkdKQWI2bWdMQ0xOVHE2blBMdXdmR1N4Ry10RExINTFNMnFELXJRbklzc1dwX1JNazdUd2NhVjhWYjlVa21jX0JROUxJMC1ZMVNnN0VCeUhodW5XOWN5YUJacTU4QXVCbzdDS002bXJTT1lPWlBiejE0aTJmNUVDOVVoU1B1RHFVTUxmMXZaczFqTjNsOC1iRzFRU3BzZnE4NVBhVTNiUk1ia2JSa2tn?oc=5"
+     },
+     {
+      "text": "At least 15 dead in India's Odisha from suspected fake liquor - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU2x1bEktWHVucHdLWld2dGd3cDNQZ2UyOTZTUzBKUjFTVDhzZTg3TDZ3WlNCUDYtZ0VSSWZSa0I0S1Z0LVljcGN5eWFZRmpSLVpWd1FJUk1DOFlmbS14eWhtMlVQemdROE1sbTNiQVZpbW1wQnUyWnBIVUowQ0VSZEZqS0hoOUdpUmY3NjRSS2hfR3RlTVBFdWtLQng2dw?oc=5"
+     },
+     {
+      "text": "Japan court recognises overseas same-sex marriage in first-of-its-kind ruling, lawyers say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT3loLWE3eFRHX19EakRiZWJZWEZYeXBxTWJSbnRuS0pTbHQxVFR2aW85a0UwbnVDTC1PUnEzc09SYWdlNUhrOGdJR1Q5MThrY2FubVhGLUZWNHNLOWxIVXNUSVZlOVBqM1RPUWtrRWswZjBDNlp0M29JZ1VLRFMyQjVjSEZKamRlOWhDZjg2eTFoTzAxNUZGQnBmMEJMTDVGU0NxTG9INnZ5VHlVWmpucWpOeHA4MjA?oc=5"
+     },
+     {
+      "text": "Indonesia central bank remains in the market to stabilise rupiah after new record low - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaHhFWkxKbHZQeHRtZVozZ01RLVB6dy00M0lqN2VIbDRleXltLWJEM0FNN1pyVXdMSnYzbE5vT2FJX2xlaW51VTNEQ3NBSzF4a2Ryd3FEVlQ2UzhKZDVCeUpzWXdRcXdxZnliOUc4SnhBV1RjQ0VBYUU4ekpkQUsySFdmVnd5aF9wZEVqYXZCRVZoa0pCWlZnSVlRMVkyREx5SV9hV185RGFTRG52ckpha2s2d2VnRHg4T205Y1ExVTNIdXRPVGZ5blBJV19mdw?oc=5"
+     },
+     {
+      "text": "Settlers return to West Bank outposts after Israeli raid - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzJwVUo4cXdWVkNXSnJlQzlGcnh1dHhzbGFfYTFaTXYyaHhUVEZHR19DSWNiODdvTGc4amZDaHA4QngtekxFLWlBY0U4bGNoVHhZOFRUaElyRjRNazJPTzJWZVRjeEpCbVMxRDBKeUlHT3ZMY2JmVHZwSUZaMnQxa1BIZE40NFpMelI2N0hzeDRBSTdxNENBOTQzcjdiY3VTa3hNUXg1bENwaFU?oc=5"
+     },
+     {
+      "text": "Why BHP is investing in copper smelting as the West retreats - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFB6VUxwTFJIMkRjQXl4Y2Z5SDJteF9wUGRZM1NNOGU2bW9GMkxkcGFuWFVNX2w4ckVyMGpoUjBEVGhzcWRQZE1xd0J4WUlFa1NXWUVEbDBGTi1GSjA2cGpzaFFyV0lvWUhKWmZqM0JZOE1BQlRMSGw5eFZ1UWRUSENvVkRXcWtUNy1YOFVzNVo2REJsT2d6U1lrZUdvVU5vMHIzcFlVSDY?oc=5"
+     },
+     {
+      "text": "Mercedes-Benz, UAW back revised legislation to ban Chinese vehicles in US - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1I1NHBabzZ0QWJEc0tNX0c5SUhDTjRwTW1ndEZNeGRVTnpIMTBzTGs5dnVwcWNwVzB0TDFCUkU5Qmp0NU54elF5S2FRZjkteVlUZHZOd1dwTFV3NVZGb1FsS3pGWDVBUldwVHhxdTR5a1V1amc1TWRiel9uX1VXSmJzdllVRm9TMUNPdXRaaEFHZDh5cFVoOWRGNlNOOFg3SGhVcHVSWFdLQjJC?oc=5"
+     },
+     {
       "text": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
       "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
      },
@@ -354,8 +318,16 @@
       "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
      },
      {
+      "text": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWRkd3JGczR0UzN3cVhEcXNTRVR0WWJNTlY3d2VhUFMzR3pST1EwSXZBRmlVREhnQmVoVWtFWF96QTJKMUd5ekdCMUVwVlg1SmVmTHVhUkt1ZVpFZ0VHRmlZczVHckdKU2theklYMjdCV2x0dmFXZ0M1UlFoS01RQmotVHM2T0wwQ2xpb0NobGpid2xPeWNuOUtTU2dxanJ2MEZnNHdsUEEtWm5maTVXblJkSGdPWGhmbVh4NHp3?oc=5"
+     },
+     {
       "text": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+     },
+     {
+      "text": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5"
      },
      {
       "text": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
@@ -366,91 +338,19 @@
       "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html"
      },
      {
-      "text": "From Hormuz to Huang, the most mispronounced words of a difficult year - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjBPTThKTk1xemJ4dWVxOUVadk11SmNEREdPLVItYkZTTUFRSzBwTGlXZ2pULUVwWTdqczh3ZDlKZm8yMHRYRnR4UEJPcFpZcWhCM1F4dHJIT0JtZlY5YmxMUEhTdndVVUFqR0pUNkNVM21fWnBJYXJ1V1Rocmp5RDlvclJfNjJ5SlQ2dUNuUU8ta2VsdjFBbGpZWWRRaTg?oc=5"
+      "text": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5"
      },
      {
-      "text": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
-     },
-     {
-      "text": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
-      "url": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html"
-     },
-     {
-      "text": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-     },
-     {
-      "text": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWRkd3JGczR0UzN3cVhEcXNTRVR0WWJNTlY3d2VhUFMzR3pST1EwSXZBRmlVREhnQmVoVWtFWF96QTJKMUd5ekdCMUVwVlg1SmVmTHVhUkt1ZVpFZ0VHRmlZczVHckdKU2theklYMjdCV2x0dmFXZ0M1UlFoS01RQmotVHM2T0wwQ2xpb0NobGpid2xPeWNuOUtTU2dxanJ2MEZnNHdsUEEtWm5maTVXblJkSGdPWGhmbVh4NHp3?oc=5"
-     },
-     {
-      "text": "Nigeria's Dangote refinery shares briefly fall back to near IPO price - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnBQX0ZVRmRxVjZYeWRjZlYtV1pnd1dGdnVHOFF5d2tSbUZibnJLYnZYNXJNT3F3VERSblAtaXZ6QnE5SDZRM1ZXeGxHV21obUZGWGt2dXFESjF0N1ZDXzFHMk9rYjUzTFpjM3R4UWNkc0pHazFZVHQxdXN1VWlMZi1LcHZBOGsyTWk0dkE0MnVxWkVxOHFTZ2E5VWxxMV9ZZE5wa0NCZnAxNEpFYktRSTU0VEtzbjU2SVk2ODk2eUFDY2M?oc=5"
-     },
-     {
-      "text": "Victoria’s Secret to wind down operations of Adore Me brand",
-      "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html"
-     },
-     {
-      "text": "Oil falls as investors weigh mounting supply against Gulf shipping attacks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5"
-     },
-     {
-      "text": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI4WGhSeEI4VjdHTE9uWmFRZ2RwVmxoMlZlTlU1RnNjd2k5bzNLVXhNV0NQV3R1MnNuSlZhTEhCaEVWZUhUSUxFNVNjVEVLZjNjUFJ0YmVzZGdfMUJ0M2dBclBLaDI3cEo1QjJQcWtEcHJMZWFYOWZzdDJRWlRCclFRay0tQW5LN2ZLcXFXck9VSFFyZGE3YkZ3QUFIMXU0WllUYXlGREFQb0hnRGZRWU14ZW9YY29NTTROQW5hQW9pN19yRUZieHJFZw?oc=5"
-     },
-     {
-      "text": "Libya's eastern-based government bans entry of Bangladeshi nationals - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOVVKdDdvQU9UbDF3UU1tZHJrcnhiOW44Zm1mbEZMa1U3WTI4M2cxcGRIcHYwV3B5NDNEdER0R1BZODJsR0tlXzNUWEVHdXFUeTV0UHl2RlZJcGZCcE43em5oZjdkcnFLWUZaMnAxLUNqR2hIeVlFcG1pODJ4OGFwOEg4NlF1R2V1X3BTREpCUmoyQ3k1aWgzekwtbzJoelF4NHo2TVRWaG8zd2JFM0YtQVdpbzlESmZWSGxV?oc=5"
-     },
-     {
-      "text": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNnBkVmFuTTZsdHBnZU1iRG1PVWdRWGpMaTJnWDVEd25tVmFQN1hrVkNlendtSUZhODNBZU9KdXVTU3pNM2VKeFJxSEhKS0htVW5mdDAzVEtYMUtkOU1maFBkQUo1RXl1UWotODh2ZWhEM04wekhmZFl5UFR3ZV81QlFKX0p6ekxNSjVUX1ZnWUZfSGwtanoxLUNPcnBrVGVrLUlpcS1FVE54WVJKcEtIU3V2azhaVTlmVGdIWXFLOGdnZUhBcFE?oc=5"
-     },
-     {
-      "text": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-      "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
-     },
-     {
-      "text": "My favorite end-of-year money move saved me $621—and it only takes 20 minutes",
-      "url": "https://www.cnbc.com/make-it/2026/12/03/subscription-audit-cut-recurring-costs.html"
-     },
-     {
-      "text": "Our top 10 things to watch in the stock market Thursday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html"
-     },
-     {
-      "text": "Apple was one of Warren Buffett's best investments. Here's what made it special",
-      "url": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html"
-     },
-     {
-      "text": "Sterling trades around 20-month low versus dollar - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFJTZjZ6SEREajFocGFucmxWYjJxMXZKNUlmTlIzb1JnUkhIVkNPTG1LWHQ2WnFOZFR0OTl1YU8wRGhSNExjS21pVVMtaWt2RWpfd0JiWWVhQ2IyV1p0Q3lNY3hZV0lEdzBLbjd3clgwZDJwZHVtZVZZNGdkQkR4U3VDVU9NMjFrTGxpN3pfc2RTb1Fib0VVMEZR?oc=5"
-     },
-     {
-      "text": "Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhTZFRJU1FqSkZqblFvZmlKeTliRFMzTVNld0loWFJPM3dFbVFGM21nMlRGam9GV0g4RHNHZ3F4QVY2VkxrSHV1S1htWFlzUExLREVSbnlkbTFfc3BFTGUwRWY5bzYyRlRlbTl1LXFvQmhqakhhOXBHNV9FSzZQcTl5S0taVGNRRXJ4R3lXS2w2VFVHdmxvZXNPTFZNN1JfUGlUSGFUVXhGWGtSNU8wTHNBSV92THV1WmZMQ0oyZFNTLTNfM2FBT3dnNGE?oc=5"
-     },
-     {
-      "text": "COMMENTARY: Asia's LNG imports set for 2026 drop as Iran conflict bites - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGJHY1ZESWZHOWFsVzVsQlVkM2k1UzAxUVJoeUxoNVFxVmpQSnBaOXQ2OHJobGJVTm9OTm9ablI0eTcyU0JrVUE4SUhkV09pQnowbFpvQWpDYkw0U0xLUFZ3QTZIVzYzUks4aG5MSlpNTjVTSS05UUV2dGZoVGFURVF0cF96cmZNcGw1ZUd5ZVJXUzFETXY3YzVKU01GeUlXM1c2cXhrZnI4NUVHTXhKbng4SmhSckVySnU3MA?oc=5"
-     },
-     {
-      "text": "What will happen to Warren Buffett’s $158 billion fortune?",
-      "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
-     },
-     {
-      "text": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
+      "text": "Hormel Foods offers dim view of retail recovery in 2027, shares crater - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObjhBeG4yVGR5NllPUVNsN0d4TUszbkFaX0lsR2JaeDlxekFtZ1BWbDBPNUJSV3R1YlQ0N05xemtRLXhoaGdOMlM3cFZjdG1SUHVkejFHVmMydm5CQVZZTHNRRWtFblUtWmRFV1Y0YTRmQm9LUm9oWFZNT0M1UlJKTmRpcVk5NnhNUGNkNWpxel94V0IxdUJVeXhuYWotMUFXWWYwbjY5ZDlzY01TZy1wbXNuTUdtaFdodFBqQWJEQWw1WnZWVEJYTHFzYm82NHFfZUE?oc=5"
      }
     ],
     "note": "Collected, not curated: series state their own age and headlines are newest-first, not most-important-first.",
     "source": {
      "age_days": 0.0,
      "name": "OBSERVER macro",
-     "stamp": "2026-12-03T22:11:44+00:00",
+     "stamp": "2026-12-04T11:33:46+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -474,7 +374,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-03T22:14:31+00:00",
+     "stamp": "2026-12-04T11:35:59+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -494,7 +394,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-03T22:14:31+00:00",
+     "stamp": "2026-12-04T11:35:59+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -506,11 +406,15 @@
     "id": "universe",
     "lines": [
      {
-      "text": "1072 names pass the declared screen for session 2026-12-03 (+27 entered, −13 left)",
+      "text": "1074 names pass the declared screen for session 2026-12-03 (+2 entered, −0 left)",
       "url": null
      },
      {
       "text": "IWM 276.71 · 1d -0.09% · ytd +12.0%",
+      "url": null
+     },
+     {
+      "text": "SPY 739.18 · 1d +0.04% · ytd +9.0%",
       "url": null
      },
      {
@@ -520,9 +424,9 @@
     ],
     "note": "",
     "source": {
-     "age_days": 0.03,
+     "age_days": 0.02,
      "name": "daily snapshot",
-     "stamp": "2026-12-03T21:28:33Z",
+     "stamp": "2026-12-04T11:00:03Z",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -531,21 +435,21 @@
    }
   }
  },
- "facts_sha256": "de6a7ffb937d946f2a0b7d2c6ef439931ce202af67196bfa610e2d239dbfb27f",
- "generated_at": "2026-12-03T22:14:33+00:00",
+ "facts_sha256": "73602c964fbcaed43c667d5920a5f4fb7eec94e29362f45ecffaa2e93f55e2ac",
+ "generated_at": "2026-12-04T11:36:02+00:00",
  "inputs": {
   "analysis": {
    "age_days": 0.0,
    "name": "ACTUARY analysis",
-   "stamp": "2026-12-03T22:14:31+00:00",
+   "stamp": "2026-12-04T11:35:59+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
   },
   "daily snapshot": {
-   "age_days": 0.03,
+   "age_days": 0.02,
    "name": "daily snapshot",
-   "stamp": "2026-12-03T21:28:33Z",
+   "stamp": "2026-12-04T11:00:03Z",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -553,7 +457,7 @@
   "librarian": {
    "age_days": 0.0,
    "name": "LIBRARIAN brief",
-   "stamp": "2026-12-03T22:11:47+00:00",
+   "stamp": "2026-12-04T11:33:49+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -561,15 +465,15 @@
   "macro": {
    "age_days": 0.0,
    "name": "OBSERVER macro",
-   "stamp": "2026-12-03T22:11:44+00:00",
+   "stamp": "2026-12-04T11:33:46+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
   },
   "observations": {
-   "age_days": 0.01,
+   "age_days": 0.0,
    "name": "OBSERVER filings",
-   "stamp": "2026-12-03T22:07:11+00:00",
+   "stamp": "2026-12-04T11:32:29+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -681,7 +585,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-03T22:14:31+00:00",
+    "stamp": "2026-12-04T11:35:59+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -694,165 +598,133 @@
    "id": "filings",
    "lines": [
     {
-     "text": "10-K: 0 in the watched universe of 2 market-wide",
+     "text": "10-K: 0 in the watched universe of 1 market-wide",
      "url": null
     },
     {
-     "text": "10-Q: 5 in the watched universe of 24 market-wide",
+     "text": "10-Q: 0 in the watched universe of 6 market-wide",
      "url": null
     },
     {
-     "text": "4: 99 in the watched universe of 693 market-wide",
+     "text": "4: 2 in the watched universe of 18 market-wide",
      "url": null
     },
     {
-     "text": "424B5: 1 in the watched universe of 4 market-wide",
+     "text": "424B5: 1 in the watched universe of 2 market-wide",
      "url": null
     },
     {
-     "text": "8-K: 30 in the watched universe of 200 market-wide",
+     "text": "8-K: 5 in the watched universe of 13 market-wide",
      "url": null
     },
     {
-     "text": "8-K items: 1.01 × 7, 1.02 × 1, 2.01 × 2, 2.02 × 5, 3.02 × 4, 3.03 × 1, 5.02 × 6, 5.07 × 2, 7.01 × 7, 8.01 × 8, 9.01 × 24",
+     "text": "8-K items: 1.01 × 2, 1.02 × 1, 2.03 × 1, 5.02 × 1, 8.01 × 2, 9.01 × 3",
      "url": null
     },
     {
-     "text": "ANTX — 8-K item 8.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1880438/000119312526486959/"
+     "text": "AIOT — 8-K item 1.01, 1.02, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226055302/"
     },
     {
-     "text": "BBCP — 8-K item 8.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1703956/000143774926038822/"
+     "text": "AMPY — 8-K item 1.01, 2.03, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1533924/000110465926134526/"
     },
     {
-     "text": "BCTX — 424B5",
-     "url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226055254/"
+     "text": "CBIO — 424B5",
+     "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026077305/"
     },
     {
-     "text": "BFRG — 8-K item 8.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1829247/000162828026076909/"
+     "text": "CBIO — 8-K item 8.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1253689/000162828026077307/"
     },
     {
-     "text": "CERS — 8-K item 5.02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1020214/000119312526487160/"
+     "text": "DMAC — 8-K item 5.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1401040/000143774926038859/"
     },
     {
-     "text": "CURV — 8-K item 2.02, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1792781/000179278126000045/"
-    },
-    {
-     "text": "ENTA — 8-K/A item 5.02",
-     "url": "https://www.sec.gov/Archives/edgar/data/1177648/000119312526486975/"
-    },
-    {
-     "text": "FIP — 8-K/A item 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1899883/000189988326000048/"
-    },
-    {
-     "text": "FTFT — 8-K item 2.01, 3.02, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/"
-    },
-    {
-     "text": "FULC — 8-K item 5.07",
-     "url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526486988/"
-    },
-    {
-     "text": "FUNC — 8-K item 8.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/763907/000110465926134192/"
-    },
-    {
-     "text": "GCO — 8-K item 2.02, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/18498/000119312526485933/"
-    },
-    {
-     "text": "GNE — 8-K item 7.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1528356/000143774926038743/"
-    },
-    {
-     "text": "HHS — 8-K item 1.01, 1.02, 5.02, 7.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/45919/000162828026077017/"
+     "text": "OMEX — 8-K/A item 8.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/"
     }
    ],
-   "note": "Filing day 2026-12-03. Listed alphabetically — nothing here is ordered by importance.",
-   "shown": 20,
+   "note": "Filing day 2026-12-04. Listed alphabetically — nothing here is ordered by importance.",
+   "shown": 12,
    "source": {
-    "age_days": 0.01,
+    "age_days": 0.0,
     "name": "OBSERVER filings",
-    "stamp": "2026-12-03T22:07:11+00:00",
+    "stamp": "2026-12-04T11:32:29+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
    },
    "title": "Filings in the watched universe",
-   "total": 37
+   "total": 12
   },
   {
    "dark": false,
    "id": "language",
    "lines": [
     {
-     "text": "5 filing pair(s) compared across 5 issuer(s): 0 removed, 1 added, 12 retained, 0 indeterminate",
-     "url": null
-    },
-    {
-     "text": "🔹 added TPCS 10-Q — \"restatement\" (2026-08-13 → 2026-12-03)",
+     "text": "0 filing pair(s) compared across 0 issuer(s): 0 removed, 0 added, 0 retained, 0 indeterminate",
      "url": null
     }
    ],
    "note": "A phrase-presence diff over pre-declared phrases, not a section diff: language nobody declared is invisible here, and Item 1A vs Item 7 is not observed.",
-   "shown": 2,
+   "shown": 1,
    "source": {
     "age_days": 0.0,
     "name": "LIBRARIAN brief",
-    "stamp": "2026-12-03T22:11:47+00:00",
+    "stamp": "2026-12-04T11:33:49+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
    },
    "title": "Filing language",
-   "total": 2
+   "total": 1
   },
   {
    "dark": false,
    "id": "insiders",
    "lines": [
     {
-     "text": "99 Form 4 filing(s) on 2026-12-03 in the watched universe: 99 not observed",
+     "text": "2 Form 4 filing(s) on 2026-12-04 in the watched universe: 2 not observed",
      "url": null
     },
     {
-     "text": "⚠️ 99 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
+     "text": "⚠️ 2 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
      "url": null
     },
     {
-     "text": "Resolved since the last brief: 1 Form 4 direction(s) for filings from 12-01: 1 purchase",
+     "text": "Resolved since the last brief: 11 Form 4 direction(s) for filings from 12-02: 7 other, 2 purchase, 2 sale",
      "url": null
     },
     {
-     "text": "OWLS — open-market purchase $5,783 by WANG CHUN KAI (filed 12-01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/2025416/000210933726000022/"
+     "text": "IDAI — open-market purchase $4,865 by Wilson Lance Robert — first open-market purchase by Wilson Lance Robert in the history available (since 2023-12-13) (filed 12-02)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1718939/000205311226000010/"
+    },
+    {
+     "text": "XBIT — open-market purchase $116,495 by Kuendig Thomas Martin (filed 12-02)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1626878/000119312526484492/"
     }
    ],
    "note": "A purchase is a code-P open-market transaction read from Finnhub by accession. Past cluster buys over 21 bars (n=160): median -0.2% vs SPY, middle half -7.1% to +6.8%; registry verdict NOT MET. Past cluster buys over 63 bars (n=406): median -4.5% vs SPY, middle half -20.5% to +9.8%; registry verdict NOT MET.",
-   "shown": 4,
+   "shown": 5,
    "source": {
-    "age_days": 0.01,
+    "age_days": 0.0,
     "name": "OBSERVER filings",
-    "stamp": "2026-12-03T22:07:11+00:00",
+    "stamp": "2026-12-04T11:32:29+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
    },
    "title": "Insider activity",
-   "total": 4
+   "total": 5
   },
   {
    "dark": false,
    "id": "base_rates",
    "lines": [
     {
-     "text": "14 event type(s) observed; 9 have no base rate (8k_item_1.02, 8k_item_2.01, 8k_item_3.02, 8k_item_3.03, 8k_item_5.07, 8k_item_9.01, filing_10-Q, form4_direction_not_observed, form4_purchase)",
+     "text": "10 event type(s) observed; 6 have no base rate (8k_item_1.02, 8k_item_2.03, 8k_item_9.01, form4_direction_not_observed, form4_other, form4_purchase)",
      "url": null
     },
     {
@@ -860,23 +732,23 @@
      "url": null
     },
     {
-     "text": "8k_item_1.01 (7 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_1.01 (2 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_2.02 (5 tonight) vs SPY: 63 bars n=1025 median -6.3%, middle half -20.6% to +8.0%, 37% positive — registry verdict NOT MET; covers only earnings 8-Ks (Item 2.02) whose two-session announcement abnormal return was +5% or more; whether tonight's filing clears that is not yet known when it is filed",
+     "text": "8k_item_5.02 (1 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_5.02 (6 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_8.01 (2 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_7.01 (7 tonight) vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
+     "text": "form4_sale (2 tonight) vs SPY: 21 bars n=2877 median -2.2%, middle half -9.6% to +5.6%, 41% positive; 63 bars n=1940 median -6.4%, middle half -19.6% to +7.6%, 37% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_8.01 (8 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_2.02 vs SPY: 63 bars n=1025 median -6.3%, middle half -20.6% to +8.0%, 37% positive — registry verdict NOT MET; covers only earnings 8-Ks (Item 2.02) whose two-session announcement abnormal return was +5% or more; whether tonight's filing clears that is not yet known when it is filed",
      "url": null
     },
     {
@@ -884,11 +756,11 @@
      "url": null
     },
     {
-     "text": "form4_cluster_buy vs SPY: 21 bars n=160 median -0.2%, middle half -7.1% to +6.8%, 49% positive; 63 bars n=406 median -4.5%, middle half -20.5% to +9.8%, 40% positive — registry verdict NOT MET",
+     "text": "8k_item_7.01 vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "form4_sale vs SPY: 21 bars n=2877 median -2.2%, middle half -9.6% to +5.6%, 41% positive; 63 bars n=1940 median -6.4%, middle half -19.6% to +7.6%, 37% positive — described, never tested — no read, no verdict",
+     "text": "form4_cluster_buy vs SPY: 21 bars n=160 median -0.2%, middle half -7.1% to +6.8%, 49% positive; 63 bars n=406 median -4.5%, middle half -20.5% to +9.8%, 40% positive — registry verdict NOT MET",
      "url": null
     }
    ],
@@ -897,7 +769,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-03T22:14:31+00:00",
+    "stamp": "2026-12-04T11:35:59+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -919,7 +791,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-03T22:14:31+00:00",
+    "stamp": "2026-12-04T11:35:59+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -945,7 +817,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-03T22:14:31+00:00",
+    "stamp": "2026-12-04T11:35:59+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -998,36 +870,36 @@
      "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
     },
     {
-     "text": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-     "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+     "text": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+     "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html"
     },
     {
-     "text": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-     "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
+     "text": "Oil extends decline as rising US inventories offset Middle East disruptions - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
     },
     {
-     "text": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-     "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+     "text": "Treasury yields move lower as investors await jobs data",
+     "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
     },
     {
-     "text": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-     "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
+     "text": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5"
     },
     {
-     "text": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
-     "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html"
+     "text": "Clock ticking, US senators see path to deal to avoid government shutdown - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5"
     },
     {
-     "text": "From Hormuz to Huang, the most mispronounced words of a difficult year - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjBPTThKTk1xemJ4dWVxOUVadk11SmNEREdPLVItYkZTTUFRSzBwTGlXZ2pULUVwWTdqczh3ZDlKZm8yMHRYRnR4UEJPcFpZcWhCM1F4dHJIT0JtZlY5YmxMUEhTdndVVUFqR0pUNkNVM21fWnBJYXJ1V1Rocmp5RDlvclJfNjJ5SlQ2dUNuUU8ta2VsdjFBbGpZWWRRaTg?oc=5"
+     "text": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5"
     },
     {
-     "text": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5"
+     "text": "Russia summons UK and French ambassadors over alleged Burnham-Macron call - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5"
     },
     {
-     "text": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
-     "url": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html"
+     "text": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5"
     }
    ],
    "note": "Collected, not curated: series state their own age and headlines are newest-first, not most-important-first.",
@@ -1035,7 +907,7 @@
    "source": {
     "age_days": 0.0,
     "name": "OBSERVER macro",
-    "stamp": "2026-12-03T22:11:44+00:00",
+    "stamp": "2026-12-04T11:33:46+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -1048,11 +920,15 @@
    "id": "universe",
    "lines": [
     {
-     "text": "1072 names pass the declared screen for session 2026-12-03 (+27 entered, −13 left)",
+     "text": "1074 names pass the declared screen for session 2026-12-03 (+2 entered, −0 left)",
      "url": null
     },
     {
      "text": "IWM 276.71 · 1d -0.09% · ytd +12.0%",
+     "url": null
+    },
+    {
+     "text": "SPY 739.18 · 1d +0.04% · ytd +9.0%",
      "url": null
     },
     {
@@ -1061,17 +937,17 @@
     }
    ],
    "note": "",
-   "shown": 3,
+   "shown": 4,
    "source": {
-    "age_days": 0.03,
+    "age_days": 0.02,
     "name": "daily snapshot",
-    "stamp": "2026-12-03T21:28:33Z",
+    "stamp": "2026-12-04T11:00:03Z",
     "status": "fresh",
     "usable": true,
     "why": "ok"
    },
    "title": "Universe and benchmarks",
-   "total": 3
+   "total": 4
   }
  ],
  "stance": "balanced",

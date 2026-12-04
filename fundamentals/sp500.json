@@ -13365,13 +13365,13 @@
    "name": "Cigna",
    "price": {
     "beta_1y": 0.11,
-    "high_52w": 315.88,
+    "high_52w": 314.05,
     "last_session": "2026-12-03",
-    "low_52w": 255.18,
+    "low_52w": 253.7,
     "n_days": 252,
-    "off_52w_high": -0.1477,
+    "off_52w_high": -0.1428,
     "price": 269.22,
-    "return_1y": 0.0185,
+    "return_1y": 0.0244,
     "vol_1y": 0.2693
    },
    "ratios": {
@@ -13387,13 +13387,13 @@
     "net_cash": -24956000000,
     "net_income_growth": -0.0855,
     "net_margin": 0.0209,
-    "off_52w_high": -0.1477,
+    "off_52w_high": -0.1428,
     "op_margin": 0.0341,
     "payout_ratio": 0.2729,
     "pb": 1.6352,
     "pe": 11.8704,
     "ps": 0.2478,
-    "return_1y": 0.0185,
+    "return_1y": 0.0244,
     "revenue_growth": 0.068,
     "roe": 0.1381,
     "vol_1y": 0.2693
@@ -13410,7 +13410,7 @@
      13.5
     ],
     "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -4.08,
+    "loss_1d_99_pct": -4.09,
     "model": "EWMA",
     "n": 271,
     "realized_63d_ann_pct": 27.1,
@@ -23286,7 +23286,7 @@
     "beta_1y": 0.1,
     "high_52w": 446.28,
     "last_session": "2026-12-03",
-    "low_52w": 276.68,
+    "low_52w": 276.69,
     "n_days": 252,
     "off_52w_high": -0.1318,
     "price": 387.47,
@@ -32608,13 +32608,13 @@
    "name": "Home Depot (The)",
    "price": {
     "beta_1y": 0.56,
-    "high_52w": 382.74,
+    "high_52w": 380.24,
     "last_session": "2026-12-03",
-    "low_52w": 281.15,
+    "low_52w": 279.31,
     "n_days": 252,
-    "off_52w_high": -0.0728,
+    "off_52w_high": -0.0667,
     "price": 354.87,
-    "return_1y": 0.0196,
+    "return_1y": 0.0263,
     "vol_1y": 0.2687
    },
    "ratios": {
@@ -32630,13 +32630,13 @@
     "net_cash": -40961000000,
     "net_income_growth": -0.0164,
     "net_margin": 0.0838,
-    "off_52w_high": -0.0728,
+    "off_52w_high": -0.0667,
     "op_margin": 0.1235,
     "payout_ratio": 0.6451,
     "pb": 19.5273,
     "pe": 24.6438,
     "ps": 2.0681,
-    "return_1y": 0.0196,
+    "return_1y": 0.0263,
     "revenue_growth": 0.0303,
     "roe": 0.7909,
     "vol_1y": 0.2687
@@ -34203,9 +34203,9 @@
     "last_session": "2026-12-03",
     "low_52w": 15.84,
     "n_days": 252,
-    "off_52w_high": -0.0174,
+    "off_52w_high": -0.0172,
     "price": 25.66,
-    "return_1y": 0.5682,
+    "return_1y": 0.5685,
     "vol_1y": 0.2443
    },
    "ratios": {
@@ -34221,13 +34221,13 @@
     "net_cash": 218000000,
     "net_income_growth": 0.2683,
     "net_margin": 0.1501,
-    "off_52w_high": -0.0174,
+    "off_52w_high": -0.0172,
     "op_margin": 0.1484,
     "payout_ratio": 0.7037,
     "pb": 2.7726,
     "pe": 19.0074,
     "ps": 2.8197,
-    "return_1y": 0.5682,
+    "return_1y": 0.5685,
     "revenue_growth": 0.0498,
     "roe": 0.1476,
     "vol_1y": 0.2443
@@ -34249,7 +34249,7 @@
     "n": 271,
     "realized_63d_ann_pct": 23.3,
     "status": "ok",
-    "vol_21d_ann_pct": 25.6
+    "vol_21d_ann_pct": 25.7
    },
    "sector": "Real Estate",
    "sector_source": "GICS (S&P)",
@@ -35404,7 +35404,7 @@
     "low_52w": 504.7,
     "n_days": 252,
     "off_52w_high": -0.0191,
-    "price": 712.04,
+    "price": 712.05,
     "return_1y": -0.0191,
     "vol_1y": 0.3524
    },
@@ -35417,16 +35417,16 @@
     "fcf": 1303893000,
     "fcf_yield": 0.0232,
     "gross_margin": 0.6272,
-    "market_cap": 56098972131,
+    "market_cap": 56099759993,
     "net_cash": -177341000,
     "net_income_growth": 0.1506,
     "net_margin": 0.2536,
     "off_52w_high": -0.0191,
     "op_margin": 0.323,
     "payout_ratio": null,
-    "pb": 30.0127,
-    "pe": 47.9811,
-    "ps": 12.0327,
+    "pb": 30.0131,
+    "pe": 47.9818,
+    "ps": 12.0328,
     "return_1y": -0.0191,
     "revenue_growth": 0.1187,
     "roe": 0.6325,
@@ -37763,14 +37763,14 @@
    "name": "Jacobs Solutions",
    "price": {
     "beta_1y": 0.79,
-    "high_52w": 160.24,
+    "high_52w": 159.86,
     "last_session": "2026-12-03",
-    "low_52w": 106.67,
+    "low_52w": 106.42,
     "n_days": 252,
-    "off_52w_high": -0.0378,
+    "off_52w_high": -0.0355,
     "price": 154.18,
-    "return_1y": 0.1205,
-    "vol_1y": 0.3295
+    "return_1y": 0.1232,
+    "vol_1y": 0.3296
    },
    "ratios": {
     "beta_1y": 0.79,
@@ -37785,16 +37785,16 @@
     "net_cash": -2322802000,
     "net_income_growth": 0.3191,
     "net_margin": 0.0242,
-    "off_52w_high": -0.0378,
+    "off_52w_high": -0.0355,
     "op_margin": 0.0488,
     "payout_ratio": null,
     "pb": 5.3536,
     "pe": 46.1617,
     "ps": 1.1351,
-    "return_1y": 0.1205,
+    "return_1y": 0.1232,
     "revenue_growth": 0.3115,
     "roe": 0.1141,
-    "vol_1y": 0.3295
+    "vol_1y": 0.3296
    },
    "reporting": {
     "currencies": [
@@ -37804,16 +37804,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -17.0,
-     20.5
+     -17.1,
+     20.6
     ],
     "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -9.12,
+    "loss_1d_99_pct": -9.16,
     "model": "EWMA",
     "n": 271,
     "realized_63d_ann_pct": 33.6,
     "status": "ok",
-    "vol_21d_ann_pct": 39.3
+    "vol_21d_ann_pct": 39.5
    },
    "sector": "Industrials",
    "sector_source": "GICS (S&P)",
@@ -41339,14 +41339,14 @@
    "name": "Linde plc",
    "price": {
     "beta_1y": 0.15,
-    "high_52w": 544.85,
+    "high_52w": 543.18,
     "last_session": "2026-12-03",
-    "low_52w": 385.58,
+    "low_52w": 384.4,
     "n_days": 252,
-    "off_52w_high": -0.0307,
+    "off_52w_high": -0.0277,
     "price": 528.14,
-    "return_1y": 0.3035,
-    "vol_1y": 0.1925
+    "return_1y": 0.3075,
+    "vol_1y": 0.1927
    },
    "ratios": {
     "beta_1y": 0.15,
@@ -41361,16 +41361,16 @@
     "net_cash": -18110000000,
     "net_income_growth": -0.0121,
     "net_margin": 0.1934,
-    "off_52w_high": -0.0307,
+    "off_52w_high": -0.0277,
     "op_margin": 0.2528,
     "payout_ratio": 0.4183,
     "pb": 6.1504,
     "pe": 35.0691,
     "ps": 6.6908,
-    "return_1y": 0.3035,
+    "return_1y": 0.3075,
     "revenue_growth": 0.0816,
     "roe": 0.1777,
-    "vol_1y": 0.1925
+    "vol_1y": 0.1927
    },
    "reporting": {
     "currencies": [
@@ -41380,16 +41380,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -8.4,
-     9.2
+     -8.5,
+     9.3
     ],
     "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.54,
+    "loss_1d_99_pct": -3.6,
     "model": "EWMA",
     "n": 271,
-    "realized_63d_ann_pct": 16.9,
+    "realized_63d_ann_pct": 17.0,
     "status": "ok",
-    "vol_21d_ann_pct": 18.5
+    "vol_21d_ann_pct": 18.7
    },
    "sector": "Materials",
    "sector_source": "GICS (S&P)",
@@ -43876,9 +43876,9 @@
     "last_session": "2026-12-03",
     "low_52w": 54.98,
     "n_days": 252,
-    "off_52w_high": -0.34,
-    "price": 66.83,
-    "return_1y": 0.0774,
+    "off_52w_high": -0.3399,
+    "price": 66.84,
+    "return_1y": 0.0775,
     "vol_1y": 0.5416
    },
    "ratios": {
@@ -43890,17 +43890,17 @@
     "fcf": 1455400000,
     "fcf_yield": 0.04,
     "gross_margin": 0.627,
-    "market_cap": 36370464992,
+    "market_cap": 36375907229,
     "net_cash": -5060200000,
     "net_income_growth": null,
     "net_margin": 0.1496,
-    "off_52w_high": -0.34,
+    "off_52w_high": -0.3399,
     "op_margin": 0.2089,
     "payout_ratio": 1.3684,
-    "pb": 5.4768,
-    "pe": 50.2481,
-    "ps": 6.4908,
-    "return_1y": 0.0774,
+    "pb": 5.4776,
+    "pe": 50.2556,
+    "ps": 6.4918,
+    "return_1y": 0.0775,
     "revenue_growth": 0.3302,
     "roe": 0.1262,
     "vol_1y": 0.5416
@@ -43917,7 +43917,7 @@
      46.5
     ],
     "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -11.81,
+    "loss_1d_99_pct": -11.82,
     "model": "EWMA",
     "n": 271,
     "realized_63d_ann_pct": 64.4,
@@ -56839,14 +56839,14 @@
    "name": "Qualcomm",
    "price": {
     "beta_1y": 2.1,
-    "high_52w": 248.74,
+    "high_52w": 247.37,
     "last_session": "2026-12-03",
-    "low_52w": 122.94,
+    "low_52w": 122.27,
     "n_days": 252,
-    "off_52w_high": -0.3205,
+    "off_52w_high": -0.3167,
     "price": 169.03,
-    "return_1y": -0.0144,
-    "vol_1y": 0.5694
+    "return_1y": -0.0089,
+    "vol_1y": 0.5696
    },
    "ratios": {
     "beta_1y": 2.1,
@@ -56861,16 +56861,16 @@
     "net_cash": -9977000000,
     "net_income_growth": 1.4595,
     "net_margin": 0.316,
-    "off_52w_high": -0.3205,
+    "off_52w_high": -0.3167,
     "op_margin": 0.2008,
     "payout_ratio": 0.285,
     "pb": 5.9492,
     "pe": 13.3094,
     "ps": 4.1944,
-    "return_1y": -0.0144,
+    "return_1y": -0.0089,
     "revenue_growth": -0.0263,
     "roe": 0.4483,
-    "vol_1y": 0.5694
+    "vol_1y": 0.5696
    },
    "reporting": {
     "currencies": [
@@ -56881,15 +56881,15 @@
    "risk": {
     "band_21d_pct": [
      -26.9,
-     36.7
+     36.9
     ],
     "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -10.47,
+    "loss_1d_99_pct": -10.51,
     "model": "EWMA",
     "n": 271,
     "realized_63d_ann_pct": 60.3,
     "status": "ok",
-    "vol_21d_ann_pct": 65.9
+    "vol_21d_ann_pct": 66.1
    },
    "sector": "Information Technology",
    "sector_source": "GICS (S&P)",
@@ -63652,18 +63652,11 @@
    "industry": "Life Sciences Tools & Services",
    "name": "Bio-Techne",
    "price": {
-    "beta_1y": 0.48,
-    "high_52w": 72.99,
-    "last_session": "2026-12-02",
-    "low_52w": 43.12,
-    "n_days": 252,
-    "off_52w_high": 0.0,
-    "price": 72.99,
-    "return_1y": 0.1658,
-    "vol_1y": 0.4187
+    "n_days": 1,
+    "price": 72.98999786376953
    },
    "ratios": {
-    "beta_1y": 0.48,
+    "beta_1y": null,
     "debt_to_equity": 0.1847,
     "debt_total": 400000000,
     "dividend_yield": 0.0044,
@@ -63671,20 +63664,20 @@
     "fcf": 308197000,
     "fcf_yield": 0.0269,
     "gross_margin": 0.6575,
-    "market_cap": 11466052164,
+    "market_cap": 11466051828,
     "net_cash": -49964000,
     "net_income_growth": 1.2052,
     "net_margin": 0.14,
-    "off_52w_high": 0.0,
+    "off_52w_high": null,
     "op_margin": 0.1961,
     "payout_ratio": 0.2909,
     "pb": 5.2944,
     "pe": 66.3545,
     "ps": 9.3357,
-    "return_1y": 0.1658,
+    "return_1y": null,
     "revenue_growth": 0.0094,
     "roe": 0.0794,
-    "vol_1y": 0.4187
+    "vol_1y": null
    },
    "reporting": {
     "currencies": [
@@ -63693,17 +63686,14 @@
     "standard": "US GAAP"
    },
    "risk": {
-    "band_21d_pct": [
-     -1.7,
-     1.7
-    ],
-    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -0.49,
-    "model": "EWMA",
-    "n": 270,
-    "realized_63d_ann_pct": 1.9,
-    "status": "ok",
-    "vol_21d_ann_pct": 3.5
+    "band_21d_pct": null,
+    "fallback_reason": "0 sessions of history, fewer than the 250 needed for any figure",
+    "loss_1d_99_pct": null,
+    "model": null,
+    "n": 0,
+    "realized_63d_ann_pct": null,
+    "status": "insufficient_history",
+    "vol_21d_ann_pct": null
    },
    "sector": "Health Care",
    "sector_source": "GICS (S&P)",
@@ -74449,7 +74439,7 @@
    "shares_class_shared": false
   }
  },
- "generated_at": "2026-12-03T22:12:23+00:00",
+ "generated_at": "2026-12-04T11:33:52+00:00",
  "is_not_a_recommendation": true,
  "last_session": "2026-12-03",
  "missing_prices": [],
@@ -74562,7 +74552,7 @@
    "vol_1y": 0.2613
   },
   "Health Care": {
-   "beta_1y": 0.395,
+   "beta_1y": 0.39,
    "debt_to_equity": 0.6642,
    "dividend_yield": 0.0101,
    "eps_growth": 0.1503,
@@ -74577,10 +74567,10 @@
    "pb": 3.8136,
    "pe": 32.8419,
    "ps": 3.5152,
-   "return_1y": 0.1825,
+   "return_1y": 0.1832,
    "revenue_growth": 0.0772,
    "roe": 0.1363,
-   "vol_1y": 0.3302
+   "vol_1y": 0.3298
   },
   "Industrials": {
    "beta_1y": 0.785,

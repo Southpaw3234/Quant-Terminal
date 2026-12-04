@@ -1699,13 +1699,13 @@
   {
    "complete_data": true,
    "current": true,
-   "drop_peak_to_low": -0.5708,
-   "ends": "2026-12-04",
+   "drop_peak_to_low": -0.5916,
+   "ends": "2026-12-05",
    "halving": "2024-04-20",
-   "low_after_peak": 53543.08,
-   "low_date": "2026-12-03",
-   "low_days_after": 957,
-   "n_days": 958,
+   "low_after_peak": 50949.71,
+   "low_date": "2026-12-04",
+   "low_days_after": 958,
+   "n_days": 959,
    "overlay": [
     [
      0,
@@ -2256,8 +2256,8 @@
      0.9127
     ],
     [
-     957,
-     0.8238
+     958,
+     0.7839
     ]
    ],
    "peak": 124752.53,
@@ -2269,8 +2269,8 @@
   }
  ],
  "data_from": "2014-09-17",
- "days_since_halving": 957,
- "generated_at": "2026-12-03T22:12:22+00:00",
+ "days_since_halving": 958,
+ "generated_at": "2026-12-04T11:33:51+00:00",
  "halvings": [
   "2012-11-28",
   "2016-07-09",
@@ -2279,10 +2279,10 @@
  ],
  "how_to_read": "A pattern that has repeated a few times, not a law. Past cycles peaked and bottomed at similar distances after each halving; that is the whole basis of the 'four-year cycle'. It has never been tested here, the sample is three or four cycles, and Bitcoin has fallen 70-85% from past peaks. Nothing here says which way the price goes next.",
  "is_not_a_recommendation": true,
- "last_session": "2026-12-03",
- "multiple_vs_halving": 0.82,
+ "last_session": "2026-12-04",
+ "multiple_vs_halving": 0.78,
  "next_halving_estimate": "2028-04-20",
- "off_cycle_high": -0.5708,
+ "off_cycle_high": -0.5916,
  "phase": {
   "label": "low window",
   "low_window": [
@@ -2303,13 +2303,13 @@
   ],
   "text": "inside the stretch where past cycles hit their lows"
  },
- "price": 53543.08,
+ "price": 50949.71,
  "price_at_halving": 64994.44,
  "same_stage_past": [
   {
    "halving": "2016-07-09",
-   "multiple_vs_halving": 6.07,
-   "off_cycle_high": -0.7972
+   "multiple_vs_halving": 6.15,
+   "off_cycle_high": -0.7946
   },
   {
    "halving": "2020-05-11",
@@ -2317,7 +2317,7 @@
    "off_cycle_high": -0.7507
   }
  ],
- "share_of_cycle": 0.655,
+ "share_of_cycle": 0.6557,
  "source": "yfinance BTC-USD daily close (UTC)",
  "status": "ok"
 }
