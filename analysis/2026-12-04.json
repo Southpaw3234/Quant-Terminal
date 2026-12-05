@@ -1140,7 +1140,140 @@
    }
   }
  ],
- "cluster_events": [],
+ "cluster_events": [
+  {
+   "base_rates": [
+    {
+     "abnormal": {
+      "best": 1.181539,
+      "mean": 0.017647,
+      "median": -0.001724,
+      "min_n": 30,
+      "n": 160,
+      "p05": -0.226355,
+      "p95": 0.366338,
+      "q25": -0.071496,
+      "q75": 0.068296,
+      "share_positive": 0.4875,
+      "sufficient": true,
+      "worst": -0.565368
+     },
+     "abnormal_median_range": null,
+     "basis": "pre-registered read",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "form4_cluster_buy",
+     "exits": {
+      "not recorded": 160
+     },
+     "horizon_bars": 21,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. The pre-registered read on this ledger returned NOT MET: the average was not established as different from zero at the declared threshold.",
+     "ledger_event_type": "form4_cluster_buy",
+     "n_events": 160,
+     "raw": {
+      "best": 1.20339,
+      "mean": 0.038897,
+      "median": 0.021703,
+      "min_n": 30,
+      "n": 160,
+      "p05": -0.214628,
+      "p95": 0.34686,
+      "q25": -0.053161,
+      "q75": 0.103459,
+      "share_positive": 0.5625,
+      "sufficient": true,
+      "worst": -0.580861
+     },
+     "registry": {
+      "declared_at": "2026-09-01",
+      "read_at": "2026-09-02",
+      "reason": "ok",
+      "spec_id": "form4_cluster_buy_v1",
+      "verdict": "NOT MET"
+     },
+     "sample": {
+      "from": "2025-09-04",
+      "to": "2026-07-28"
+     },
+     "source": {
+      "path": "data/events/event_study.csv",
+      "rows": 160,
+      "sha256": "73adbd608695b0f73bab216ba62c1637177ac45488c2f502896b6ad93c04f2ed"
+     }
+    },
+    {
+     "abnormal": {
+      "best": 2.686383,
+      "mean": 0.011851,
+      "median": -0.0449,
+      "min_n": 30,
+      "n": 406,
+      "p05": -0.451243,
+      "p95": 0.647318,
+      "q25": -0.205326,
+      "q75": 0.098431,
+      "share_positive": 0.4015,
+      "sufficient": true,
+      "worst": -0.771707
+     },
+     "abnormal_median_range": {
+      "clusters": 34,
+      "hi": -0.019289,
+      "level": 0.9,
+      "lo": -0.065214,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "pre-registered read",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "form4_cluster_buy",
+     "exits": {
+      "ok": 406
+     },
+     "horizon_bars": 63,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. The pre-registered read on this ledger returned NOT MET: the average was not established as different from zero at the declared threshold.",
+     "ledger_event_type": "form4_cluster_buy",
+     "n_events": 406,
+     "raw": {
+      "best": 2.742857,
+      "mean": 0.071739,
+      "median": 0.01705,
+      "min_n": 30,
+      "n": 406,
+      "p05": -0.393975,
+      "p95": 0.724362,
+      "q25": -0.144528,
+      "q75": 0.166437,
+      "share_positive": 0.532,
+      "sufficient": true,
+      "worst": -0.747209
+     },
+     "registry": {
+      "declared_at": "2026-09-04",
+      "read_at": "2026-09-05",
+      "reason": "ok",
+      "spec_id": "form4_cluster_buy_v2",
+      "verdict": "NOT MET"
+     },
+     "sample": {
+      "from": "2023-09-08",
+      "to": "2026-06-01"
+     },
+     "source": {
+      "path": "data/events/event_study_v2.csv",
+      "rows": 406,
+      "sha256": "45498e5cb74920c9cf51e18130bc20fa3abfce2108c9e60cab2278012bafe22f"
+     }
+    }
+   ],
+   "day": "2026-12-02",
+   "id": "derived:f4_CWBC_2026-12-02",
+   "n_insiders": 4,
+   "ticker": "CWBC",
+   "total_value": 232786.25
+  }
+ ],
  "day": "2026-12-04",
  "describes": "filings published 2026-12-04",
  "exposure": {
@@ -1160,7 +1293,7 @@
   "total_dollars": null
  },
  "falsifiers": [],
- "generated_at": "2026-12-04T11:35:59+00:00",
+ "generated_at": "2026-12-05T04:26:29+00:00",
  "is_not_a_recommendation": "This document reports distributions with n, concentration figures and ledger status. It contains no buy, sell, hold, rating, target or confidence, and nothing in it should be read as one.",
  "ledger": {
   "ok": true,
@@ -1307,7 +1440,7 @@
      }
     }
    ],
-   "count": 2,
+   "count": 5,
    "event_type": "8k_item_1.01"
   },
   {
@@ -1331,8 +1464,196 @@
      "sufficient": false
     }
    ],
-   "count": 1,
+   "count": 2,
    "event_type": "8k_item_2.03"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_2.05",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 2,
+   "event_type": "8k_item_2.05"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_2.06",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 1,
+   "event_type": "8k_item_2.06"
+  },
+  {
+   "base_rates": [
+    {
+     "abnormal": {
+      "best": 22.621929,
+      "mean": 0.027476,
+      "median": -0.049884,
+      "min_n": 30,
+      "n": 510,
+      "p05": -0.574996,
+      "p95": 0.672945,
+      "q25": -0.208228,
+      "q75": 0.091057,
+      "share_positive": 0.3824,
+      "sufficient": true,
+      "worst": -0.957622
+     },
+     "abnormal_median_range": {
+      "clusters": 36,
+      "hi": -0.030148,
+      "level": 0.9,
+      "lo": -0.074329,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "described",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "8k_item_3.01",
+     "exits": {
+      "ok": 510
+     },
+     "horizon_bars": 21,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
+     "ledger_event_type": "8k_item_3.01",
+     "n_events": 510,
+     "raw": {
+      "best": 22.673469,
+      "mean": 0.050284,
+      "median": -0.03235,
+      "min_n": 30,
+      "n": 510,
+      "p05": -0.562043,
+      "p95": 0.691281,
+      "q25": -0.194551,
+      "q75": 0.124925,
+      "share_positive": 0.4353,
+      "sufficient": true,
+      "worst": -0.9
+     },
+     "registry": {
+      "basis": "described",
+      "decided_at": "2026-11-26",
+      "definition": "an original 8-K whose `items` lists 3.01 -- notice of delisting or failure to satisfy a listing rule. One event per ticker per filing date.",
+      "described_type": "8k_item_3.01",
+      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
+      "refused": false,
+      "verdict": null
+     },
+     "sample": {
+      "from": "2023-09-06",
+      "to": "2026-08-28"
+     },
+     "source": {
+      "path": "data/events/described/outcomes_8k_item_3.01_21.csv",
+      "rows": 510,
+      "sha256": "03622f0fe5e687b5bd76a6ddd9346db41a6871122a4db43b5a6dcb88c99f8f64"
+     }
+    },
+    {
+     "abnormal": {
+      "best": 6.200894,
+      "mean": 0.037965,
+      "median": -0.125545,
+      "min_n": 30,
+      "n": 413,
+      "p05": -0.772615,
+      "p95": 1.304072,
+      "q25": -0.386629,
+      "q75": 0.15617,
+      "share_positive": 0.3632,
+      "sufficient": true,
+      "worst": -1.120152
+     },
+     "abnormal_median_range": {
+      "clusters": 36,
+      "hi": -0.078881,
+      "level": 0.9,
+      "lo": -0.171203,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "described",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "8k_item_3.01",
+     "exits": {
+      "ok": 413
+     },
+     "horizon_bars": 63,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
+     "ledger_event_type": "8k_item_3.01",
+     "n_events": 413,
+     "raw": {
+      "best": 6.285714,
+      "mean": 0.097901,
+      "median": -0.076923,
+      "min_n": 30,
+      "n": 413,
+      "p05": -0.716905,
+      "p95": 1.391513,
+      "q25": -0.3384,
+      "q75": 0.228438,
+      "share_positive": 0.4237,
+      "sufficient": true,
+      "worst": -0.980571
+     },
+     "registry": {
+      "basis": "described",
+      "decided_at": "2026-11-26",
+      "definition": "an original 8-K whose `items` lists 3.01 -- notice of delisting or failure to satisfy a listing rule. One event per ticker per filing date.",
+      "described_type": "8k_item_3.01",
+      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
+      "refused": false,
+      "verdict": null
+     },
+     "sample": {
+      "from": "2023-09-06",
+      "to": "2026-08-19"
+     },
+     "source": {
+      "path": "data/events/described/outcomes_8k_item_3.01_63.csv",
+      "rows": 413,
+      "sha256": "e15df4d53b7c2aa52eb8f94b2b884cb711766a610f54bfe380ef669679da3411"
+     }
+    }
+   ],
+   "count": 1,
+   "event_type": "8k_item_3.01"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_3.02",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 2,
+   "event_type": "8k_item_3.02"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_3.03",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 3,
+   "event_type": "8k_item_3.03"
   },
   {
    "base_rates": [
@@ -1473,8 +1794,174 @@
      }
     }
    ],
-   "count": 1,
+   "count": 7,
    "event_type": "8k_item_5.02"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_5.03",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 3,
+   "event_type": "8k_item_5.03"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_5.07",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 3,
+   "event_type": "8k_item_5.07"
+  },
+  {
+   "base_rates": [
+    {
+     "abnormal": {
+      "best": 43.654939,
+      "mean": 0.000809,
+      "median": -0.023125,
+      "min_n": 30,
+      "n": 4754,
+      "p05": -0.320871,
+      "p95": 0.327689,
+      "q25": -0.110451,
+      "q75": 0.062722,
+      "share_positive": 0.418,
+      "sufficient": true,
+      "worst": -0.996349
+     },
+     "abnormal_median_range": {
+      "clusters": 36,
+      "hi": -0.015791,
+      "level": 0.9,
+      "lo": -0.029647,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "described",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "8k_item_7.01",
+     "exits": {
+      "delisted": 7,
+      "ok": 4747
+     },
+     "horizon_bars": 21,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
+     "ledger_event_type": "8k_item_7.01",
+     "n_events": 4754,
+     "raw": {
+      "best": 43.661872,
+      "mean": 0.019069,
+      "median": -0.002749,
+      "min_n": 30,
+      "n": 4754,
+      "p05": -0.311827,
+      "p95": 0.353075,
+      "q25": -0.094176,
+      "q75": 0.086022,
+      "share_positive": 0.4817,
+      "sufficient": true,
+      "worst": -0.98792
+     },
+     "registry": {
+      "basis": "described",
+      "decided_at": "2026-11-26",
+      "definition": "an original 8-K whose `items` lists 7.01 -- Regulation FD disclosure. One event per ticker per filing date.",
+      "described_type": "8k_item_7.01",
+      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
+      "refused": false,
+      "verdict": null
+     },
+     "sample": {
+      "from": "2023-09-01",
+      "to": "2026-08-31"
+     },
+     "source": {
+      "path": "data/events/described/outcomes_8k_item_7.01_21.csv",
+      "rows": 4754,
+      "sha256": "68959d42d1ee829144176935cae4cb4ee1fb7eca6203a45457aa5e9d155ed658"
+     }
+    },
+    {
+     "abnormal": {
+      "best": 26.556158,
+      "mean": -0.020045,
+      "median": -0.056438,
+      "min_n": 30,
+      "n": 3153,
+      "p05": -0.577011,
+      "p95": 0.58026,
+      "q25": -0.219543,
+      "q75": 0.093033,
+      "share_positive": 0.3863,
+      "sufficient": true,
+      "worst": -1.120152
+     },
+     "abnormal_median_range": {
+      "clusters": 36,
+      "hi": -0.043327,
+      "level": 0.9,
+      "lo": -0.066554,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "described",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "8k_item_7.01",
+     "exits": {
+      "delisted": 7,
+      "ok": 3146
+     },
+     "horizon_bars": 63,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
+     "ledger_event_type": "8k_item_7.01",
+     "n_events": 3153,
+     "raw": {
+      "best": 26.496404,
+      "mean": 0.034658,
+      "median": -0.002536,
+      "min_n": 30,
+      "n": 3153,
+      "p05": -0.536137,
+      "p95": 0.636718,
+      "q25": -0.166297,
+      "q75": 0.15179,
+      "share_positive": 0.4865,
+      "sufficient": true,
+      "worst": -0.991935
+     },
+     "registry": {
+      "basis": "described",
+      "decided_at": "2026-11-26",
+      "definition": "an original 8-K whose `items` lists 7.01 -- Regulation FD disclosure. One event per ticker per filing date.",
+      "described_type": "8k_item_7.01",
+      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
+      "refused": false,
+      "verdict": null
+     },
+     "sample": {
+      "from": "2023-09-01",
+      "to": "2026-08-25"
+     },
+     "source": {
+      "path": "data/events/described/outcomes_8k_item_7.01_63.csv",
+      "rows": 3153,
+      "sha256": "edc1bd73d58668bd4658cc4744ac0783683d7985f66f7a4780771c8141292c8b"
+     }
+    }
+   ],
+   "count": 8,
+   "event_type": "8k_item_7.01"
   },
   {
    "base_rates": [
@@ -1615,7 +2102,7 @@
      }
     }
    ],
-   "count": 2,
+   "count": 11,
    "event_type": "8k_item_8.01"
   },
   {
@@ -1627,8 +2114,137 @@
      "sufficient": false
     }
    ],
-   "count": 3,
+   "count": 22,
    "event_type": "8k_item_9.01"
+  },
+  {
+   "base_rates": [
+    {
+     "abnormal": {
+      "best": 1.181539,
+      "mean": 0.017647,
+      "median": -0.001724,
+      "min_n": 30,
+      "n": 160,
+      "p05": -0.226355,
+      "p95": 0.366338,
+      "q25": -0.071496,
+      "q75": 0.068296,
+      "share_positive": 0.4875,
+      "sufficient": true,
+      "worst": -0.565368
+     },
+     "abnormal_median_range": null,
+     "basis": "pre-registered read",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "form4_cluster_buy",
+     "exits": {
+      "not recorded": 160
+     },
+     "horizon_bars": 21,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. The pre-registered read on this ledger returned NOT MET: the average was not established as different from zero at the declared threshold.",
+     "ledger_event_type": "form4_cluster_buy",
+     "n_events": 160,
+     "raw": {
+      "best": 1.20339,
+      "mean": 0.038897,
+      "median": 0.021703,
+      "min_n": 30,
+      "n": 160,
+      "p05": -0.214628,
+      "p95": 0.34686,
+      "q25": -0.053161,
+      "q75": 0.103459,
+      "share_positive": 0.5625,
+      "sufficient": true,
+      "worst": -0.580861
+     },
+     "registry": {
+      "declared_at": "2026-09-01",
+      "read_at": "2026-09-02",
+      "reason": "ok",
+      "spec_id": "form4_cluster_buy_v1",
+      "verdict": "NOT MET"
+     },
+     "sample": {
+      "from": "2025-09-04",
+      "to": "2026-07-28"
+     },
+     "source": {
+      "path": "data/events/event_study.csv",
+      "rows": 160,
+      "sha256": "73adbd608695b0f73bab216ba62c1637177ac45488c2f502896b6ad93c04f2ed"
+     }
+    },
+    {
+     "abnormal": {
+      "best": 2.686383,
+      "mean": 0.011851,
+      "median": -0.0449,
+      "min_n": 30,
+      "n": 406,
+      "p05": -0.451243,
+      "p95": 0.647318,
+      "q25": -0.205326,
+      "q75": 0.098431,
+      "share_positive": 0.4015,
+      "sufficient": true,
+      "worst": -0.771707
+     },
+     "abnormal_median_range": {
+      "clusters": 34,
+      "hi": -0.019289,
+      "level": 0.9,
+      "lo": -0.065214,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "pre-registered read",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "form4_cluster_buy",
+     "exits": {
+      "ok": 406
+     },
+     "horizon_bars": 63,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. The pre-registered read on this ledger returned NOT MET: the average was not established as different from zero at the declared threshold.",
+     "ledger_event_type": "form4_cluster_buy",
+     "n_events": 406,
+     "raw": {
+      "best": 2.742857,
+      "mean": 0.071739,
+      "median": 0.01705,
+      "min_n": 30,
+      "n": 406,
+      "p05": -0.393975,
+      "p95": 0.724362,
+      "q25": -0.144528,
+      "q75": 0.166437,
+      "share_positive": 0.532,
+      "sufficient": true,
+      "worst": -0.747209
+     },
+     "registry": {
+      "declared_at": "2026-09-04",
+      "read_at": "2026-09-05",
+      "reason": "ok",
+      "spec_id": "form4_cluster_buy_v2",
+      "verdict": "NOT MET"
+     },
+     "sample": {
+      "from": "2023-09-08",
+      "to": "2026-06-01"
+     },
+     "source": {
+      "path": "data/events/event_study_v2.csv",
+      "rows": 406,
+      "sha256": "45498e5cb74920c9cf51e18130bc20fa3abfce2108c9e60cab2278012bafe22f"
+     }
+    }
+   ],
+   "count": 1,
+   "event_type": "form4_cluster_buy"
   },
   {
    "base_rates": [
@@ -1639,7 +2255,7 @@
      "sufficient": false
     }
    ],
-   "count": 3,
+   "count": 91,
    "event_type": "form4_direction_not_observed"
   },
   {
@@ -1651,7 +2267,7 @@
      "sufficient": false
     }
    ],
-   "count": 7,
+   "count": 53,
    "event_type": "form4_other"
   },
   {
@@ -1663,7 +2279,7 @@
      "sufficient": false
     }
    ],
-   "count": 2,
+   "count": 10,
    "event_type": "form4_purchase"
   },
   {
@@ -1805,7 +2421,7 @@
      }
     }
    ],
-   "count": 2,
+   "count": 35,
    "event_type": "form4_sale"
   }
  ],
@@ -2049,7 +2665,7 @@
   "librarian": {
    "age_days": 0.0,
    "name": "librarian brief",
-   "stamp": "2026-12-04T11:33:49+00:00",
+   "stamp": "2026-12-05T04:24:16+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -2057,7 +2673,7 @@
   "observations": {
    "age_days": 0.0,
    "name": "observations",
-   "stamp": "2026-12-04T11:32:29+00:00",
+   "stamp": "2026-12-05T04:20:18+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -2067,24 +2683,47 @@
   "method": "GJR-GARCH where the stock trades nearly every day and has ~4 years of history and the fit passes its gates; EWMA otherwise. Tail from the stock's own standardized returns. See qt/volatility.py and research/volatility_eval.py.",
   "missing": {},
   "names": {
-   "IWM": {
+   "CWBC": {
     "band_21d_pct": [
-     -10.9,
-     12.2
+     -12.8,
+     14.6
     ],
     "fallback_reason": null,
     "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-03",
-    "loss_1d_99_pct": -3.55,
+    "last_session": "2026-12-04",
+    "loss_1d_99_pct": -4.63,
     "model": "GJR-GARCH",
-    "n": 2493,
-    "realized_63d_ann_pct": 20.7,
-    "realized_long_ann_pct": 22.6,
+    "n": 2494,
+    "realized_63d_ann_pct": 20.3,
+    "realized_long_ann_pct": 29.8,
     "realized_long_sessions": 1260,
     "status": "ok",
-    "vol_1d_pct": 1.522,
-    "vol_21d_ann_pct": 24.2,
-    "vol_ann_pct": 24.2,
+    "vol_1d_pct": 1.63,
+    "vol_21d_ann_pct": 28.8,
+    "vol_ann_pct": 25.9,
+    "why": [
+     "cluster buy"
+    ],
+    "zero_share": 0.0269
+   },
+   "IWM": {
+    "band_21d_pct": [
+     -10.5,
+     11.7
+    ],
+    "fallback_reason": null,
+    "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
+    "last_session": "2026-12-04",
+    "loss_1d_99_pct": -3.41,
+    "model": "GJR-GARCH",
+    "n": 2494,
+    "realized_63d_ann_pct": 20.6,
+    "realized_long_ann_pct": 22.5,
+    "realized_long_sessions": 1260,
+    "status": "ok",
+    "vol_1d_pct": 1.458,
+    "vol_21d_ann_pct": 23.3,
+    "vol_ann_pct": 23.1,
     "why": [
      "benchmark"
     ],
@@ -2092,22 +2731,22 @@
    },
    "SPY": {
     "band_21d_pct": [
-     -9.8,
-     10.8
+     -10.5,
+     11.7
     ],
     "fallback_reason": null,
     "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-03",
-    "loss_1d_99_pct": -3.73,
+    "last_session": "2026-12-04",
+    "loss_1d_99_pct": -4.05,
     "model": "GJR-GARCH",
-    "n": 2493,
-    "realized_63d_ann_pct": 19.8,
+    "n": 2494,
+    "realized_63d_ann_pct": 20.0,
     "realized_long_ann_pct": 17.5,
     "realized_long_sessions": 1260,
     "status": "ok",
-    "vol_1d_pct": 1.421,
-    "vol_21d_ann_pct": 21.6,
-    "vol_ann_pct": 22.6,
+    "vol_1d_pct": 1.544,
+    "vol_21d_ann_pct": 23.3,
+    "vol_ann_pct": 24.5,
     "why": [
      "benchmark"
     ],
@@ -2115,9 +2754,9 @@
    }
   },
   "source": {
-   "age_days": 1.48,
+   "age_days": 1.19,
    "name": "prices",
-   "stamp": "2026-12-03",
+   "stamp": "2026-12-04",
    "status": "fresh",
    "usable": true,
    "why": "ok"
