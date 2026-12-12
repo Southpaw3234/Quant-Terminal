@@ -1,19 +1,19 @@
 {
- "added_this_run": 4,
- "cik_cache": 10346,
+ "added_this_run": 188,
+ "cik_cache": 11012,
  "direction": {
   "capped": false,
   "clusters": 0,
   "duplicate_clusters_suppressed": 0,
   "failed": 0,
-  "filled": 0,
-  "finalized": 3,
+  "filled": 1,
+  "finalized": 0,
   "first_purchases": 0,
   "key": true,
-  "note": "Form 4 bodies are on www.sec.gov, which answers 403 to this client; direction comes from Finnhub by accession, which lags EDGAR by about two days — 14 still pending and rechecked on later runs, 3 marked final after 5 rechecks",
-  "pending": 14,
-  "tickers_checked": 9,
-  "tickers_needed": 9
+  "note": "Form 4 bodies are on www.sec.gov, which answers 403 to this client; direction comes from Finnhub by accession, which lags EDGAR by about two days — 157 still pending and rechecked on later runs",
+  "pending": 157,
+  "tickers_checked": 71,
+  "tickers_needed": 71
  },
  "filing_day": "2026-12-11",
  "forms": [
@@ -23,46 +23,46 @@
   "10-K",
   "424B5"
  ],
- "generated_at": "2026-12-11T12:01:16+00:00",
- "records": 4,
+ "generated_at": "2026-12-12T12:19:48+00:00",
+ "records": 192,
  "thesis_added": 0,
  "totals": {
   "10-K": {
-   "documents": 1,
+   "documents": 12,
    "error": null,
-   "filings": 1,
-   "in_universe": 0,
+   "filings": 12,
+   "in_universe": 2,
    "truncated": false
   },
   "10-Q": {
-   "documents": 2,
+   "documents": 16,
    "error": null,
-   "filings": 2,
-   "in_universe": 0,
+   "filings": 16,
+   "in_universe": 5,
    "truncated": false
   },
   "4": {
-   "documents": 14,
+   "documents": 717,
    "error": null,
-   "filings": 14,
-   "in_universe": 2,
+   "filings": 717,
+   "in_universe": 145,
    "truncated": false
   },
   "424B5": {
-   "documents": 3,
+   "documents": 14,
    "error": null,
-   "filings": 3,
-   "in_universe": 0,
+   "filings": 14,
+   "in_universe": 1,
    "truncated": false
   },
   "8-K": {
-   "documents": 24,
+   "documents": 206,
    "error": null,
-   "filings": 24,
-   "in_universe": 2,
+   "filings": 206,
+   "in_universe": 39,
    "truncated": false
   }
  },
- "universe_source": "daily snapshot 2026-12-10",
- "watched": 1040
+ "universe_source": "daily snapshot 2026-12-11",
+ "watched": 1023
 }

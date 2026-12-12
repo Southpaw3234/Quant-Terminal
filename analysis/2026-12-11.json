@@ -1160,7 +1160,7 @@
   "total_dollars": null
  },
  "falsifiers": [],
- "generated_at": "2026-12-11T12:02:44+00:00",
+ "generated_at": "2026-12-12T12:27:03+00:00",
  "is_not_a_recommendation": "This document reports distributions with n, concentration figures and ledger status. It contains no buy, sell, hold, rating, target or confidence, and nothing in it should be read as one.",
  "ledger": {
   "ok": true,
@@ -1307,8 +1307,232 @@
      }
     }
    ],
-   "count": 1,
+   "count": 10,
    "event_type": "8k_item_1.01"
+  },
+  {
+   "base_rates": [
+    {
+     "abnormal": {
+      "best": 2.187373,
+      "mean": -0.03808,
+      "median": -0.063297,
+      "min_n": 30,
+      "n": 1025,
+      "p05": -0.452776,
+      "p95": 0.510015,
+      "q25": -0.206071,
+      "q75": 0.079508,
+      "share_positive": 0.3746,
+      "sufficient": true,
+      "worst": -1.024666
+     },
+     "abnormal_median_range": {
+      "clusters": 35,
+      "hi": -0.047977,
+      "level": 0.9,
+      "lo": -0.07848,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "pre-registered read",
+     "condition": "earnings 8-Ks (Item 2.02) whose two-session announcement abnormal return was +5% or more; whether tonight's filing clears that is not yet known when it is filed",
+     "control": "SPY",
+     "event_type": "8k_item_2.02",
+     "exits": {
+      "delisted": 4,
+      "ok": 1021
+     },
+     "horizon_bars": 63,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. The pre-registered read on this ledger returned NOT MET: the average was not established as different from zero at the declared threshold. Covers only: earnings 8-Ks (Item 2.02) whose two-session announcement abnormal return was +5% or more; whether tonight's filing clears that is not yet known when it is filed.",
+     "ledger_event_type": "8k_item202_car_ge5_pit",
+     "n_events": 1025,
+     "raw": {
+      "best": 2.226216,
+      "mean": 0.022206,
+      "median": -0.005155,
+      "min_n": 30,
+      "n": 1025,
+      "p05": -0.407567,
+      "p95": 0.566765,
+      "q25": -0.149847,
+      "q75": 0.139429,
+      "share_positive": 0.4868,
+      "sufficient": true,
+      "worst": -0.976952
+     },
+     "registry": {
+      "declared_at": "2026-09-05",
+      "read_at": "2026-11-10",
+      "reason": "ok",
+      "spec_id": "pead_8k_car_v3",
+      "verdict": "NOT MET"
+     },
+     "sample": {
+      "from": "2023-10-06",
+      "to": "2026-08-07"
+     },
+     "source": {
+      "path": "data/events/event_study_v3.csv",
+      "rows": 1025,
+      "sha256": "2b54a54f56cfe4e65554c580442186648ebcca0d60f8b6d30454c1968f9fc78a"
+     }
+    }
+   ],
+   "count": 2,
+   "event_type": "8k_item_2.02"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_2.03",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 2,
+   "event_type": "8k_item_2.03"
+  },
+  {
+   "base_rates": [
+    {
+     "abnormal": {
+      "best": 22.621929,
+      "mean": 0.027476,
+      "median": -0.049884,
+      "min_n": 30,
+      "n": 510,
+      "p05": -0.574996,
+      "p95": 0.672945,
+      "q25": -0.208228,
+      "q75": 0.091057,
+      "share_positive": 0.3824,
+      "sufficient": true,
+      "worst": -0.957622
+     },
+     "abnormal_median_range": {
+      "clusters": 36,
+      "hi": -0.030148,
+      "level": 0.9,
+      "lo": -0.074329,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "described",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "8k_item_3.01",
+     "exits": {
+      "ok": 510
+     },
+     "horizon_bars": 21,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
+     "ledger_event_type": "8k_item_3.01",
+     "n_events": 510,
+     "raw": {
+      "best": 22.673469,
+      "mean": 0.050284,
+      "median": -0.03235,
+      "min_n": 30,
+      "n": 510,
+      "p05": -0.562043,
+      "p95": 0.691281,
+      "q25": -0.194551,
+      "q75": 0.124925,
+      "share_positive": 0.4353,
+      "sufficient": true,
+      "worst": -0.9
+     },
+     "registry": {
+      "basis": "described",
+      "decided_at": "2026-11-26",
+      "definition": "an original 8-K whose `items` lists 3.01 -- notice of delisting or failure to satisfy a listing rule. One event per ticker per filing date.",
+      "described_type": "8k_item_3.01",
+      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
+      "refused": false,
+      "verdict": null
+     },
+     "sample": {
+      "from": "2023-09-06",
+      "to": "2026-08-28"
+     },
+     "source": {
+      "path": "data/events/described/outcomes_8k_item_3.01_21.csv",
+      "rows": 510,
+      "sha256": "03622f0fe5e687b5bd76a6ddd9346db41a6871122a4db43b5a6dcb88c99f8f64"
+     }
+    },
+    {
+     "abnormal": {
+      "best": 6.200894,
+      "mean": 0.037965,
+      "median": -0.125545,
+      "min_n": 30,
+      "n": 413,
+      "p05": -0.772615,
+      "p95": 1.304072,
+      "q25": -0.386629,
+      "q75": 0.15617,
+      "share_positive": 0.3632,
+      "sufficient": true,
+      "worst": -1.120152
+     },
+     "abnormal_median_range": {
+      "clusters": 36,
+      "hi": -0.078881,
+      "level": 0.9,
+      "lo": -0.171203,
+      "method": "median resampled by whole calendar month of the event",
+      "reps": 200
+     },
+     "basis": "described",
+     "condition": null,
+     "control": "SPY",
+     "event_type": "8k_item_3.01",
+     "exits": {
+      "ok": 413
+     },
+     "horizon_bars": 63,
+     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
+     "ledger_event_type": "8k_item_3.01",
+     "n_events": 413,
+     "raw": {
+      "best": 6.285714,
+      "mean": 0.097901,
+      "median": -0.076923,
+      "min_n": 30,
+      "n": 413,
+      "p05": -0.716905,
+      "p95": 1.391513,
+      "q25": -0.3384,
+      "q75": 0.228438,
+      "share_positive": 0.4237,
+      "sufficient": true,
+      "worst": -0.980571
+     },
+     "registry": {
+      "basis": "described",
+      "decided_at": "2026-11-26",
+      "definition": "an original 8-K whose `items` lists 3.01 -- notice of delisting or failure to satisfy a listing rule. One event per ticker per filing date.",
+      "described_type": "8k_item_3.01",
+      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
+      "refused": false,
+      "verdict": null
+     },
+     "sample": {
+      "from": "2023-09-06",
+      "to": "2026-08-19"
+     },
+     "source": {
+      "path": "data/events/described/outcomes_8k_item_3.01_63.csv",
+      "rows": 413,
+      "sha256": "e15df4d53b7c2aa52eb8f94b2b884cb711766a610f54bfe380ef669679da3411"
+     }
+    }
+   ],
+   "count": 3,
+   "event_type": "8k_item_3.01"
   },
   {
    "base_rates": [
@@ -1319,8 +1543,32 @@
      "sufficient": false
     }
    ],
-   "count": 1,
+   "count": 4,
    "event_type": "8k_item_3.02"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_3.03",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 3,
+   "event_type": "8k_item_3.03"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_4.01",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 1,
+   "event_type": "8k_item_4.01"
   },
   {
    "base_rates": [
@@ -1473,8 +1721,44 @@
      }
     }
    ],
-   "count": 1,
+   "count": 11,
    "event_type": "8k_item_5.02"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_5.03",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 4,
+   "event_type": "8k_item_5.03"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_5.04",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 1,
+   "event_type": "8k_item_5.04"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_5.07",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 5,
+   "event_type": "8k_item_5.07"
   },
   {
    "base_rates": [
@@ -1615,7 +1899,7 @@
      }
     }
    ],
-   "count": 1,
+   "count": 4,
    "event_type": "8k_item_7.01"
   },
   {
@@ -1757,7 +2041,7 @@
      }
     }
    ],
-   "count": 1,
+   "count": 10,
    "event_type": "8k_item_8.01"
   },
   {
@@ -1769,8 +2053,32 @@
      "sufficient": false
     }
    ],
-   "count": 1,
+   "count": 29,
    "event_type": "8k_item_9.01"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "filing_10-K",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 2,
+   "event_type": "filing_10-K"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "filing_10-Q",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 5,
+   "event_type": "filing_10-Q"
   },
   {
    "base_rates": [
@@ -1781,8 +2089,20 @@
      "sufficient": false
     }
    ],
-   "count": 2,
+   "count": 145,
    "event_type": "form4_direction_not_observed"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "form4_other",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 1,
+   "event_type": "form4_other"
   }
  ],
  "risk_dollars": {
@@ -2025,15 +2345,15 @@
   "librarian": {
    "age_days": 0.0,
    "name": "librarian brief",
-   "stamp": "2026-12-11T12:01:56+00:00",
+   "stamp": "2026-12-12T12:24:24+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
   },
   "observations": {
-   "age_days": 0.0,
+   "age_days": 0.01,
    "name": "observations",
-   "stamp": "2026-12-11T12:01:16+00:00",
+   "stamp": "2026-12-12T12:19:48+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -2041,59 +2361,38 @@
  },
  "volatility": {
   "method": "GJR-GARCH where the stock trades nearly every day and has ~4 years of history and the fit passes its gates; EWMA otherwise. Tail from the stock's own standardized returns. See qt/volatility.py and research/volatility_eval.py.",
-  "missing": {},
+  "missing": {
+   "SPY": "the price source returned an empty series"
+  },
   "names": {
    "IWM": {
     "band_21d_pct": [
-     -12.5,
-     14.3
+     -12.1,
+     13.7
     ],
     "fallback_reason": null,
     "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-10",
-    "loss_1d_99_pct": -4.19,
+    "last_session": "2026-12-11",
+    "loss_1d_99_pct": -4.01,
     "model": "GJR-GARCH",
-    "n": 2498,
+    "n": 2499,
     "realized_63d_ann_pct": 21.5,
     "realized_long_ann_pct": 22.5,
     "realized_long_sessions": 1260,
     "status": "ok",
-    "vol_1d_pct": 1.803,
-    "vol_21d_ann_pct": 28.2,
-    "vol_ann_pct": 28.6,
+    "vol_1d_pct": 1.723,
+    "vol_21d_ann_pct": 27.1,
+    "vol_ann_pct": 27.4,
     "why": [
      "benchmark"
     ],
     "zero_share": 0.0016
-   },
-   "SPY": {
-    "band_21d_pct": [
-     -12.9,
-     14.8
-    ],
-    "fallback_reason": null,
-    "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-10",
-    "loss_1d_99_pct": -5.1,
-    "model": "GJR-GARCH",
-    "n": 2498,
-    "realized_63d_ann_pct": 20.8,
-    "realized_long_ann_pct": 17.5,
-    "realized_long_sessions": 1260,
-    "status": "ok",
-    "vol_1d_pct": 1.958,
-    "vol_21d_ann_pct": 29.1,
-    "vol_ann_pct": 31.1,
-    "why": [
-     "benchmark"
-    ],
-    "zero_share": 0.002
    }
   },
   "source": {
-   "age_days": 1.5,
+   "age_days": 1.52,
    "name": "prices",
-   "stamp": "2026-12-10",
+   "stamp": "2026-12-11",
    "status": "fresh",
    "usable": true,
    "why": "ok"
