@@ -1848,126 +1848,6 @@
    "sector": "Utilities",
    "sector_source": "GICS (S&P)"
   },
-  "AES": {
-   "added": "1998-10-02",
-   "cik": 874761,
-   "facts": {
-    "assets": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "Assets",
-     "val": 56047000000.0
-    },
-    "capex": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 6451000000.0
-    },
-    "cash": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 1972000000.0
-    },
-    "debt_current": null,
-    "debt_long": null,
-    "dividends_per_share": {
-     "basis": "trailing 12 months",
-     "end": "2026-03-31",
-     "filed": "2026-05-05",
-     "tag": "CommonStockDividendsPerShareDeclared",
-     "val": 0.7038
-    },
-    "eps": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "EarningsPerShareDiluted",
-     "val": 2.4899999999999998
-    },
-    "eps_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "filed": "2025-11-04",
-     "tag": "EarningsPerShareDiluted",
-     "val": 1.47
-    },
-    "equity": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "StockholdersEquity",
-     "val": 5712000000.0
-    },
-    "gross_profit": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "GrossProfit",
-     "val": 2896000000.0
-    },
-    "liabilities": null,
-    "net_income": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "NetIncomeLoss",
-     "val": 1786000000.0
-    },
-    "net_income_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "filed": "2025-11-04",
-     "tag": "NetIncomeLoss",
-     "val": 1057000000.0
-    },
-    "op_cash_flow": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 4935000000.0
-    },
-    "op_income": null,
-    "revenue": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-03",
-     "tag": "Revenues",
-     "val": 13575000000.0
-    },
-    "revenue_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "filed": "2025-11-04",
-     "tag": "Revenues",
-     "val": 12094000000.0
-    },
-    "shares": {
-     "basis": "as of",
-     "end": "2026-10-30",
-     "filed": "2026-11-03",
-     "tag": "EntityCommonStockSharesOutstanding",
-     "val": 713564658.0
-    }
-   },
-   "founded": "1981",
-   "hq": "Arlington, Virginia",
-   "industry": "Independent Power Producers & Energy Traders",
-   "name": "AES Corporation",
-   "reporting": {
-    "currencies": [
-     "USD"
-    ],
-    "standard": "US GAAP"
-   },
-   "sector": "Utilities",
-   "sector_source": "GICS (S&P)"
-  },
   "AFL": {
    "added": "1999-05-28",
    "cik": 4977,
@@ -3102,129 +2982,129 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "Assets",
-     "val": 43522000000.0
+     "val": 45400000000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 2773000000.0
+     "val": 2672000000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 7037000000.0
+     "val": 7239000000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "LongTermDebtCurrent",
-     "val": 1199000000.0
+     "val": 1200000000.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "LongTermDebtNoncurrent",
-     "val": 5245000000.0
+     "val": 5233000000.0
     },
     "dividends_per_share": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "CommonStockDividendsPerShareDeclared",
-     "val": 1.9799999999999998
+     "val": 2.05
     },
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "EarningsPerShareDiluted",
-     "val": 11.590000000000003
+     "val": 12.62
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-27",
-     "filed": "2025-08-21",
+     "end": "2025-10-26",
+     "filed": "2025-12-12",
      "tag": "EarningsPerShareDiluted",
-     "val": 8.379999999999999
+     "val": 8.66
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "StockholdersEquity",
-     "val": 25626000000.0
+     "val": 26106000000.0
     },
     "gross_profit": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "GrossProfit",
-     "val": 15233000000.0
+     "val": 17219000000.0
     },
     "liabilities": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "Liabilities",
-     "val": 17896000000.0
+     "val": 19294000000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "NetIncomeLoss",
-     "val": 9267000000.0
+     "val": 10088000000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-27",
-     "filed": "2025-08-21",
+     "end": "2025-10-26",
+     "filed": "2025-12-12",
      "tag": "NetIncomeLoss",
-     "val": 6832000000.0
+     "val": 6998000000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 8396000000.0
+     "val": 8868000000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "OperatingIncomeLoss",
-     "val": 9141000000.0
+     "val": 11087000000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-10-25",
+     "filed": "2026-12-11",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 30837000000.0
+     "val": 34446000000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-27",
-     "filed": "2025-08-21",
+     "end": "2025-10-26",
+     "filed": "2025-12-12",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 28613000000.0
+     "val": 28368000000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-20",
+     "end": "2026-12-04",
+     "filed": "2026-12-11",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 793597443.0
+     "val": 787127571.0
     }
    },
    "founded": "1967",
@@ -4734,9 +4614,9 @@
     "net_income": {
      "basis": "trailing 12 months",
      "end": "2026-09-30",
-     "filed": "2026-11-19",
+     "filed": "2026-12-10",
      "tag": "NetIncomeLoss",
-     "val": 532100000.0
+     "val": 550000000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
@@ -9696,111 +9576,111 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "Assets",
-     "val": 9121263000.0
+     "val": 9356695000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 740269000.0
+     "val": 792140000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 524059000.0
+     "val": 583548000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "LongTermDebtCurrent",
-     "val": 104323000.0
+     "val": 107670000.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "LongTermDebtNoncurrent",
-     "val": 2326200000.0
+     "val": 2323857000.0
     },
     "dividends_per_share": null,
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "EarningsPerShareDiluted",
-     "val": 20.76
+     "val": 21.190000000000005
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-09-08",
+     "end": "2025-10-31",
+     "filed": "2025-12-09",
      "tag": "EarningsPerShareDiluted",
-     "val": 15.58
+     "val": 16.25
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "StockholdersEquity",
-     "val": 4093913000.0
+     "val": 4253597000.0
     },
     "gross_profit": null,
     "liabilities": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "Liabilities",
-     "val": 5027350000.0
+     "val": 5103098000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "NetIncomeLoss",
-     "val": 772813000.0
+     "val": 787050000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-09-08",
+     "end": "2025-10-31",
+     "filed": "2025-12-09",
      "tag": "NetIncomeLoss",
-     "val": 581677000.0
+     "val": 607095000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 1389195000.0
+     "val": 1413733000.0
     },
     "op_income": null,
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-31",
+     "filed": "2026-12-08",
      "tag": "Revenues",
-     "val": 18672331000.0
+     "val": 20045322000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-09-08",
+     "end": "2025-10-31",
+     "filed": "2025-12-09",
      "tag": "Revenues",
-     "val": 16410268000.0
+     "val": 16969581000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-09-02",
-     "filed": "2026-09-08",
+     "end": "2026-12-02",
+     "filed": "2026-12-08",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 36960167.0
+     "val": 36889050.0
     }
    },
    "founded": "1967",
@@ -11826,123 +11706,123 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "Assets",
-     "val": 7997240000.0
+     "val": 8239508000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 240321000.0
+     "val": 259797000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 2445708000.0
+     "val": 2106710000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "LongTermDebtCurrent",
      "val": 0.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "LongTermDebtNoncurrent",
-     "val": 3229843000.0
+     "val": 3232126000.0
     },
     "dividends_per_share": null,
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "EarningsPerShareDiluted",
-     "val": 4.47
+     "val": 5.81
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-02",
-     "filed": "2025-09-04",
+     "end": "2025-11-01",
+     "filed": "2025-12-12",
      "tag": "EarningsPerShareDiluted",
-     "val": 0.9799999999999998
+     "val": 0.85
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "StockholdersEquity",
-     "val": 3056738000.0
+     "val": 3138000000.0
     },
     "gross_profit": {
      "basis": "trailing 12 months",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "GrossProfit",
-     "val": 2653518000.0
+     "val": 2803829000.0
     },
     "liabilities": {
      "basis": "as of",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "Liabilities",
-     "val": 4940502000.0
+     "val": 5101508000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "NetIncomeLoss",
-     "val": 654410000.0
+     "val": 848611000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-02",
-     "filed": "2025-09-04",
+     "end": "2025-11-01",
+     "filed": "2025-12-12",
      "tag": "NetIncomeLoss",
-     "val": 140877000.0
+     "val": 123338000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 1054683000.0
+     "val": 943882000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "OperatingIncomeLoss",
-     "val": 738953000.0
+     "val": 965486000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-08-01",
-     "filed": "2026-09-03",
+     "end": "2026-10-31",
+     "filed": "2026-12-11",
      "tag": "Revenues",
-     "val": 6020894000.0
+     "val": 6466491000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-02",
-     "filed": "2025-09-04",
+     "end": "2025-11-01",
+     "filed": "2025-12-12",
      "tag": "Revenues",
-     "val": 4541635000.0
+     "val": 4769507000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-08-28",
-     "filed": "2026-09-03",
+     "end": "2026-12-04",
+     "filed": "2026-12-11",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 141808525.0
+     "val": 141751120.0
     }
    },
    "founded": "1992",
@@ -13632,123 +13512,123 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "Assets",
-     "val": 12673400000.0
+     "val": 12632500000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 355300000.0
+     "val": 326200000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 154700000.0
+     "val": 118300000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "DebtCurrent",
-     "val": 628100000.0
+     "val": 601400000.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "LongTermDebtNoncurrent",
-     "val": 1914500000.0
+     "val": 2158300000.0
     },
     "dividends_per_share": null,
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "EarningsPerShareDiluted",
-     "val": 2.91
+     "val": 3.08
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-08-28",
+     "end": "2025-10-31",
+     "filed": "2025-12-05",
      "tag": "EarningsPerShareDiluted",
-     "val": 2.04
+     "val": 1.87
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "StockholdersEquity",
-     "val": 8328200000.0
+     "val": 8285900000.0
     },
     "gross_profit": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "GrossProfit",
-     "val": 2793300000.0
+     "val": 2856400000.0
     },
     "liabilities": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "Liabilities",
-     "val": 4345000000.0
+     "val": 4346400000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "NetIncomeLoss",
-     "val": 570300000.0
+     "val": 596600000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-08-28",
+     "end": "2025-10-31",
+     "filed": "2025-12-05",
      "tag": "NetIncomeLoss",
-     "val": 407800000.0
+     "val": 374900000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 1033300000.0
+     "val": 769800000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "OperatingIncomeLoss",
-     "val": 544200000.0
+     "val": 587800000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-09",
+     "end": "2026-10-31",
+     "filed": "2026-12-10",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 4236900000.0
+     "val": 4246300000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-08-28",
+     "end": "2025-10-31",
+     "filed": "2025-12-05",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 4045700000.0
+     "val": 4092400000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-09-03",
-     "filed": "2026-09-09",
+     "end": "2026-11-30",
+     "filed": "2026-12-10",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 190155294.0
+     "val": 187228995.0
     }
    },
    "founded": "1958",
@@ -14106,7 +13986,7 @@
     "net_income": {
      "basis": "trailing 12 months",
      "end": "2026-08-30",
-     "filed": "2026-10-07",
+     "filed": "2026-12-09",
      "tag": "NetIncomeLoss",
      "val": 9226000000.0
     },
@@ -14298,105 +14178,105 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "Assets",
-     "val": 10027810000.0
+     "val": 10213281000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 337363000.0
+     "val": 318802000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
-     "val": 1907901000.0
+     "val": 1478319000.0
     },
     "debt_current": null,
     "debt_long": null,
     "dividends_per_share": null,
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "EarningsPerShareDiluted",
-     "val": 1.55
+     "val": 1.49
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-09-26",
+     "end": "2025-10-31",
+     "filed": "2025-11-24",
      "tag": "EarningsPerShareDiluted",
-     "val": 1.59
+     "val": 1.63
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
-     "val": 9097295000.0
+     "val": 8748164000.0
     },
     "gross_profit": null,
     "liabilities": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "Liabilities",
-     "val": 913930000.0
+     "val": 1449698000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-10-22",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "NetIncomeLoss",
-     "val": 1484270000.0
+     "val": 1407548000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-09-26",
+     "end": "2025-10-31",
+     "filed": "2025-11-24",
      "tag": "NetIncomeLoss",
-     "val": 1552449000.0
+     "val": 1594077000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 1604492000.0
+     "val": 1497294000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "OperatingIncomeLoss",
-     "val": 1652590000.0
+     "val": 1586320000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-29",
+     "end": "2026-10-31",
+     "filed": "2026-12-09",
      "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
-     "val": 4666209000.0
+     "val": 4722123000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "filed": "2025-09-26",
+     "end": "2025-10-31",
+     "filed": "2025-11-24",
      "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
-     "val": 4646958000.0
+     "val": 4655159000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-09-25",
-     "filed": "2026-09-29",
+     "end": "2026-12-08",
+     "filed": "2026-12-09",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 926330452.0
+     "val": 872262440.0
     }
    },
    "founded": "1982",
@@ -17064,129 +16944,129 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "Assets",
-     "val": 127393000000.0
+     "val": 145212000000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 3592000000.0
+     "val": 3908000000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 11569000000.0
+     "val": 13553000000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "DebtCurrent",
-     "val": 8481000000.0
+     "val": 6492000000.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "LongTermDebtNoncurrent",
-     "val": 25985000000.0
+     "val": 31205000000.0
     },
     "dividends_per_share": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "CommonStockDividendsPerShareDeclared",
-     "val": 2.3100000000000005
+     "val": 2.415
     },
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "EarningsPerShareDiluted",
-     "val": 17.189999999999998
+     "val": 23.72
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-01",
-     "filed": "2025-09-08",
+     "end": "2025-10-31",
+     "filed": "2025-12-09",
      "tag": "EarningsPerShareDiluted",
-     "val": 6.85
+     "val": 7.479999999999999
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "StockholdersEquity",
-     "val": -1427000000.0
+     "val": -456000000.0
     },
     "gross_profit": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "GrossProfit",
-     "val": 29935000000.0
+     "val": 35901000000.0
     },
     "liabilities": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "Liabilities",
-     "val": 128820000000.0
+     "val": 145668000000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "NetIncomeLoss",
-     "val": 11378000000.0
+     "val": 15503000000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-01",
-     "filed": "2025-09-08",
+     "end": "2025-10-31",
+     "filed": "2025-12-09",
      "tag": "NetIncomeLoss",
-     "val": 4837000000.0
+     "val": 5210000000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 12152000000.0
+     "val": 15439000000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "OperatingIncomeLoss",
-     "val": 14252000000.0
+     "val": 19575000000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "Revenues",
-     "val": 151197000000.0
+     "val": 179129000000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-01",
-     "filed": "2025-09-08",
+     "end": "2025-10-31",
+     "filed": "2025-12-09",
      "tag": "Revenues",
-     "val": 101451000000.0
+     "val": 104090000000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "filed": "2026-09-08",
+     "end": "2026-10-30",
+     "filed": "2026-12-08",
      "tag": "CommonStockSharesOutstanding",
-     "val": 640000000.0
+     "val": 631000000.0
     }
    },
    "founded": "2016",
@@ -17532,7 +17412,7 @@
     "net_income": {
      "basis": "trailing 12 months",
      "end": "2026-09-30",
-     "filed": "2026-12-01",
+     "filed": "2026-12-11",
      "tag": "NetIncomeLoss",
      "val": 2937400000.0
     },
@@ -20778,7 +20658,7 @@
     "net_income": {
      "basis": "trailing 12 months",
      "end": "2026-09-30",
-     "filed": "2026-11-09",
+     "filed": "2026-12-11",
      "tag": "NetIncomeLoss",
      "val": 2691000000.0
     },
@@ -33552,7 +33432,7 @@
     "net_income": {
      "basis": "trailing 12 months",
      "end": "2026-08-31",
-     "filed": "2026-10-23",
+     "filed": "2026-12-10",
      "tag": "NetIncomeLoss",
      "val": 1042000000.0
     },
@@ -35436,38 +35316,38 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "Assets",
-     "val": 49491000000.0
+     "val": 49992000000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "PaymentsToAcquireProductiveAssets",
-     "val": 4324000000.0
+     "val": 4414000000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 1676000000.0
+     "val": 1310000000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "LongTermDebtCurrent",
-     "val": 1452000000.0
+     "val": 636000000.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "LongTermDebtNoncurrent",
-     "val": 13915000000.0
+     "val": 15513000000.0
     },
     "dividends_per_share": {
      "basis": "trailing 12 months",
@@ -35478,81 +35358,81 @@
     },
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "EarningsPerShareDiluted",
-     "val": 1.8499999999999996
+     "val": 4.93
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-16",
-     "filed": "2025-09-19",
+     "end": "2025-11-08",
+     "filed": "2025-12-12",
      "tag": "EarningsPerShareDiluted",
-     "val": 3.9400000000000004
+     "val": 1.13
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "StockholdersEquity",
-     "val": 5840000000.0
+     "val": 5508000000.0
     },
     "gross_profit": null,
     "liabilities": {
      "basis": "as of",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "Liabilities",
-     "val": 43645000000.0
+     "val": 44465000000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "NetIncomeLoss",
-     "val": 1084000000.0
+     "val": 3066000000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-16",
-     "filed": "2025-09-19",
+     "end": "2025-11-08",
+     "filed": "2025-12-12",
      "tag": "NetIncomeLoss",
-     "val": 2727000000.0
+     "val": 789000000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 6708000000.0
+     "val": 6716000000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "OperatingIncomeLoss",
-     "val": 2083000000.0
+     "val": 4619000000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-08-15",
-     "filed": "2026-09-18",
+     "end": "2026-11-07",
+     "filed": "2026-12-11",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 149326000000.0
+     "val": 150341000000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-16",
-     "filed": "2025-09-19",
+     "end": "2025-11-08",
+     "filed": "2025-12-12",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 147000000000.0
+     "val": 147225000000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-09-15",
-     "filed": "2026-09-18",
+     "end": "2026-12-08",
+     "filed": "2026-12-11",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 590588700.0
+     "val": 582895608.0
     }
    },
    "founded": "1883",
@@ -37326,29 +37206,29 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "Assets",
-     "val": 8484578000.0
+     "val": 8684930000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 627697000.0
+     "val": 612938000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
-     "val": 1389737000.0
+     "val": 1159872000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "ShortTermBorrowings",
      "val": 0.0
     },
@@ -37356,87 +37236,87 @@
     "dividends_per_share": null,
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "EarningsPerShareDiluted",
-     "val": 12.150000000000002
+     "val": 11.310000000000002
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-03",
-     "filed": "2025-09-04",
+     "end": "2025-11-02",
+     "filed": "2025-12-11",
      "tag": "EarningsPerShareDiluted",
-     "val": 14.649999999999999
+     "val": 14.379999999999999
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "StockholdersEquity",
-     "val": 4791174000.0
+     "val": 4715541000.0
     },
     "gross_profit": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "GrossProfit",
-     "val": 6224500000.0
+     "val": 6136777000.0
     },
     "liabilities": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "Liabilities",
-     "val": 3693404000.0
+     "val": 3969389000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "NetIncomeLoss",
-     "val": 1417977000.0
+     "val": 1302592000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-03",
-     "filed": "2025-09-04",
+     "end": "2025-11-02",
+     "filed": "2025-12-11",
      "tag": "NetIncomeLoss",
-     "val": 1785750000.0
+     "val": 1740715000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 1982033000.0
+     "val": 1918351000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "OperatingIncomeLoss",
-     "val": 1978775000.0
+     "val": 1809072000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-03",
+     "end": "2026-11-01",
+     "filed": "2026-12-08",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 11093955000.0
+     "val": 10871429000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-03",
-     "filed": "2025-09-04",
+     "end": "2025-11-02",
+     "filed": "2025-12-11",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 10904036000.0
+     "val": 11073296000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-08-28",
-     "filed": "2026-09-03",
+     "end": "2026-12-02",
+     "filed": "2026-12-08",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 105594064.0
+     "val": 102801615.0
     }
    },
    "founded": "1998",
@@ -44256,129 +44136,129 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "Assets",
-     "val": 320272000000.0
+     "val": 372188000000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "PaymentsToAcquireProductiveAssets",
-     "val": 7354000000.0
+     "val": 10140000000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 22443000000.0
+     "val": 29089000000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "LongTermDebtCurrent",
-     "val": 1000000000.0
+     "val": 0.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "LongTermDebtNoncurrent",
-     "val": 32366000000.0
+     "val": 32371000000.0
     },
     "dividends_per_share": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "CommonStockDividendsPerShareDeclared",
-     "val": 0.27999999999999997
+     "val": 0.52
     },
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "EarningsPerShareDiluted",
-     "val": 7.91
+     "val": 9.309999999999999
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-27",
-     "filed": "2025-08-27",
+     "end": "2025-10-26",
+     "filed": "2025-11-19",
      "tag": "EarningsPerShareDiluted",
-     "val": 3.5100000000000002
+     "val": 4.04
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "StockholdersEquity",
-     "val": 228984000000.0
+     "val": 266666000000.0
     },
     "gross_profit": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "GrossProfit",
-     "val": 226241000000.0
+     "val": 271069000000.0
     },
     "liabilities": {
      "basis": "as of",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "Liabilities",
-     "val": 91288000000.0
+     "val": 105522000000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "NetIncomeLoss",
-     "val": 192880000000.0
+     "val": 226257000000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-27",
-     "filed": "2025-08-27",
+     "end": "2025-10-26",
+     "filed": "2025-11-19",
      "tag": "NetIncomeLoss",
-     "val": 86597000000.0
+     "val": 99198000000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 134360000000.0
+     "val": 158863000000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "OperatingIncomeLoss",
-     "val": 197579000000.0
+     "val": 239090000000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-07-26",
-     "filed": "2026-08-26",
+     "end": "2026-10-25",
+     "filed": "2026-12-09",
      "tag": "Revenues",
-     "val": 302970000000.0
+     "val": 361808000000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-27",
-     "filed": "2025-08-27",
+     "end": "2025-10-26",
+     "filed": "2025-11-19",
      "tag": "Revenues",
-     "val": 165218000000.0
+     "val": 187142000000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-08-21",
-     "filed": "2026-08-26",
+     "end": "2026-12-07",
+     "filed": "2026-12-09",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 24100000000.0
+     "val": 24000000000.0
     }
    },
    "founded": "1993",
@@ -46188,24 +46068,24 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "Assets",
-     "val": 5220409000.0
+     "val": 5707538000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 299639000.0
+     "val": 414103000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 385694000.0
+     "val": 653927000.0
     },
     "debt_current": {
      "basis": "as of",
@@ -46218,87 +46098,87 @@
     "dividends_per_share": null,
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "EarningsPerShareDiluted",
-     "val": 0.7300000000000001
+     "val": 0.8600000000000001
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-03",
-     "filed": "2025-09-10",
+     "end": "2025-11-02",
+     "filed": "2025-12-10",
      "tag": "EarningsPerShareDiluted",
-     "val": 0.41000000000000003
+     "val": 0.38000000000000006
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "StockholdersEquity",
-     "val": 1540838000.0
+     "val": 1695165000.0
     },
     "gross_profit": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "GrossProfit",
-     "val": 2972184000.0
+     "val": 3267407000.0
     },
     "liabilities": {
      "basis": "as of",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "Liabilities",
-     "val": 3679571000.0
+     "val": 4012373000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "NetIncomeLoss",
-     "val": 253285000.0
+     "val": 298874000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-03",
-     "filed": "2025-09-10",
+     "end": "2025-11-02",
+     "filed": "2025-12-10",
      "tag": "NetIncomeLoss",
-     "val": 139197000.0
+     "val": 130364000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 427808000.0
+     "val": 754546000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "OperatingIncomeLoss",
-     "val": 224210000.0
+     "val": 320349000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-08-02",
-     "filed": "2026-09-04",
+     "end": "2026-11-01",
+     "filed": "2026-12-09",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 4262150000.0
+     "val": 4757488000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-03",
-     "filed": "2025-09-10",
+     "end": "2025-11-02",
+     "filed": "2025-12-10",
      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 3350401000.0
+     "val": 3483782000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-08-31",
-     "filed": "2026-09-04",
+     "end": "2026-12-02",
+     "filed": "2026-12-09",
      "tag": "EntityCommonStockSharesOutstanding",
-     "val": 333227251.0
+     "val": 334615174.0
     }
    },
    "founded": "2009",
@@ -50976,6 +50856,126 @@
    "sector": "Financials",
    "sector_source": "GICS (S&P)"
   },
+  "RKT": {
+   "added": "2026-12-04",
+   "cik": 1805284,
+   "facts": {
+    "assets": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "Assets",
+     "val": 60154000000.0
+    },
+    "capex": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "val": 160000000.0
+    },
+    "cash": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "CashAndCashEquivalentsAtCarryingValue",
+     "val": 2699000000.0
+    },
+    "debt_current": null,
+    "debt_long": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "LongTermDebt",
+     "val": 10716000000.0
+    },
+    "dividends_per_share": null,
+    "eps": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "EarningsPerShareDiluted",
+     "val": 0.55
+    },
+    "eps_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "filed": "2025-11-06",
+     "tag": "EarningsPerShareDiluted",
+     "val": 0.06999999999999998
+    },
+    "equity": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+     "val": 24311000000.0
+    },
+    "gross_profit": null,
+    "liabilities": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "Liabilities",
+     "val": 35843000000.0
+    },
+    "net_income": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "NetIncomeLoss",
+     "val": 1304000000.0
+    },
+    "net_income_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "filed": "2025-11-06",
+     "tag": "NetIncomeLoss",
+     "val": -102151000.0
+    },
+    "op_cash_flow": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "NetCashProvidedByUsedInOperatingActivities",
+     "val": 1320000000.0
+    },
+    "op_income": null,
+    "revenue": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "RevenuesNetOfInterestExpense",
+     "val": 11456000000.0
+    },
+    "revenue_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "filed": "2025-11-06",
+     "tag": "RevenuesNetOfInterestExpense",
+     "val": 5772211000.0
+    },
+    "shares": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-10-30",
+     "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+     "val": 2844794900.0
+    }
+   },
+   "founded": "1985",
+   "hq": "Detroit, Michigan",
+   "industry": "Commercial & Residential Mortgage Finance",
+   "name": "Rocket Companies",
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Financials",
+   "sector_source": "GICS (S&P)"
+  },
   "RL": {
    "added": "2007-02-02",
    "cik": 1037038,
@@ -53188,6 +53188,126 @@
     "standard": "US GAAP"
    },
    "sector": "Information Technology",
+   "sector_source": "GICS (S&P)"
+  },
+  "SN": {
+   "added": "2026-12-02",
+   "cik": 1957132,
+   "facts": {
+    "assets": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "Assets",
+     "val": 6290514000.0
+    },
+    "capex": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+     "val": 185773000.0
+    },
+    "cash": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "CashAndCashEquivalentsAtCarryingValue",
+     "val": 487815000.0
+    },
+    "debt_current": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "LongTermDebtCurrent",
+     "val": 39344000.0
+    },
+    "debt_long": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "LongTermDebtNoncurrent",
+     "val": 667287000.0
+    },
+    "dividends_per_share": null,
+    "eps": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "EarningsPerShareDiluted",
+     "val": 5.960000000000001
+    },
+    "eps_year_ago": null,
+    "equity": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "StockholdersEquity",
+     "val": 3160534000.0
+    },
+    "gross_profit": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "GrossProfit",
+     "val": 3732944000.0
+    },
+    "liabilities": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "Liabilities",
+     "val": 3129980000.0
+    },
+    "net_income": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "NetIncomeLoss",
+     "val": 844877000.0
+    },
+    "net_income_year_ago": null,
+    "op_cash_flow": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "NetCashProvidedByUsedInOperatingActivities",
+     "val": 694443000.0
+    },
+    "op_income": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "OperatingIncomeLoss",
+     "val": 1130561000.0
+    },
+    "revenue": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "filed": "2026-11-04",
+     "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+     "val": 7256143000.0
+    },
+    "revenue_year_ago": null,
+    "shares": {
+     "basis": "as of",
+     "end": "2026-10-29",
+     "filed": "2026-11-04",
+     "tag": "EntityCommonStockSharesOutstanding",
+     "val": 140911501.0
+    }
+   },
+   "founded": "1994",
+   "hq": "Needham, Massachusetts",
+   "industry": "Household Appliances",
+   "name": "SharkNinja",
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "sector": "Consumer Discretionary",
    "sector_source": "GICS (S&P)"
   },
   "SNA": {
@@ -56110,144 +56230,6 @@
     "standard": "US GAAP"
    },
    "sector": "Information Technology",
-   "sector_source": "GICS (S&P)"
-  },
-  "TECH": {
-   "added": "2021-08-30",
-   "cik": 842023,
-   "facts": {
-    "assets": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "Assets",
-     "val": 2636820000.0
-    },
-    "capex": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-     "val": 29404000.0
-    },
-    "cash": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "CashAndCashEquivalentsAtCarryingValue",
-     "val": 350036000.0
-    },
-    "debt_current": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "ShortTermBorrowings",
-     "val": 200000000.0
-    },
-    "debt_long": {
-     "basis": "as of",
-     "end": "2026-06-30",
-     "filed": "2026-11-12",
-     "tag": "LongTermDebtAndCapitalLeaseObligations",
-     "val": 200000000.0
-    },
-    "dividends_per_share": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "CommonStockDividendsPerShareDeclared",
-     "val": 0.32
-    },
-    "eps": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "EarningsPerShareDiluted",
-     "val": 1.0999999999999999
-    },
-    "eps_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "filed": "2025-11-05",
-     "tag": "EarningsPerShareDiluted",
-     "val": 0.49
-    },
-    "equity": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "StockholdersEquity",
-     "val": 2165689000.0
-    },
-    "gross_profit": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "GrossProfit",
-     "val": 807582000.0
-    },
-    "liabilities": null,
-    "net_income": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "ProfitLoss",
-     "val": 171970000.0
-    },
-    "net_income_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "filed": "2025-11-05",
-     "tag": "NetIncomeLoss",
-     "val": 77985000.0
-    },
-    "op_cash_flow": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "NetCashProvidedByUsedInOperatingActivities",
-     "val": 337601000.0
-    },
-    "op_income": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "OperatingIncomeLoss",
-     "val": 240835000.0
-    },
-    "revenue": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "filed": "2026-11-12",
-     "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 1228196000.0
-    },
-    "revenue_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "filed": "2025-11-05",
-     "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-     "val": 1216732000.0
-    },
-    "shares": {
-     "basis": "as of",
-     "end": "2026-11-02",
-     "filed": "2026-11-12",
-     "tag": "EntityCommonStockSharesOutstanding",
-     "val": 157090727.0
-    }
-   },
-   "founded": "1976",
-   "hq": "Minneapolis, Minnesota",
-   "industry": "Life Sciences Tools & Services",
-   "name": "Bio-Techne",
-   "reporting": {
-    "currencies": [
-     "USD"
-    ],
-    "standard": "US GAAP"
-   },
-   "sector": "Health Care",
    "sector_source": "GICS (S&P)"
   },
   "TEL": {
@@ -60636,7 +60618,7 @@
     "net_income": {
      "basis": "trailing 12 months",
      "end": "2026-09-30",
-     "filed": "2026-11-05",
+     "filed": "2026-12-09",
      "tag": "NetIncomeLoss",
      "val": 23504000000.0
     },
@@ -65696,7 +65678,7 @@
   }
  },
  "failed": {},
- "generated_at": "2026-12-06T19:52:03+00:00",
+ "generated_at": "2026-12-14T03:13:34+00:00",
  "list_source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
  "n": 503,
  "source": "SEC XBRL companyfacts (data.sec.gov), read by qt/company_facts.py",
