@@ -1,19 +1,19 @@
 {
- "added_this_run": 21,
- "cik_cache": 11091,
+ "added_this_run": 100,
+ "cik_cache": 11639,
  "direction": {
   "capped": false,
-  "clusters": 2,
+  "clusters": 0,
   "duplicate_clusters_suppressed": 0,
   "failed": 0,
-  "filled": 134,
-  "finalized": 11,
-  "first_purchases": 1,
+  "filled": 0,
+  "finalized": 0,
+  "first_purchases": 0,
   "key": true,
-  "note": "Form 4 bodies are on www.sec.gov, which answers 403 to this client; direction comes from Finnhub by accession, which lags EDGAR by about two days — 22 still pending and rechecked on later runs, 11 marked final after 5 rechecks",
-  "pending": 22,
-  "tickers_checked": 72,
-  "tickers_needed": 72
+  "note": "Form 4 bodies are on www.sec.gov, which answers 403 to this client; direction comes from Finnhub by accession, which lags EDGAR by about two days — 90 still pending and rechecked on later runs",
+  "pending": 90,
+  "tickers_checked": 58,
+  "tickers_needed": 58
  },
  "filing_day": "2026-12-15",
  "forms": [
@@ -23,46 +23,46 @@
   "10-K",
   "424B5"
  ],
- "generated_at": "2026-12-15T16:46:50+00:00",
- "records": 21,
+ "generated_at": "2026-12-16T10:12:20+00:00",
+ "records": 121,
  "thesis_added": 0,
  "totals": {
   "10-K": {
-   "documents": 0,
+   "documents": 11,
    "error": null,
-   "filings": 0,
-   "in_universe": 0,
+   "filings": 11,
+   "in_universe": 3,
    "truncated": false
   },
   "10-Q": {
-   "documents": 5,
+   "documents": 19,
    "error": null,
-   "filings": 5,
-   "in_universe": 0,
+   "filings": 19,
+   "in_universe": 5,
    "truncated": false
   },
   "4": {
-   "documents": 88,
+   "documents": 731,
    "error": null,
-   "filings": 88,
-   "in_universe": 10,
+   "filings": 731,
+   "in_universe": 78,
    "truncated": false
   },
   "424B5": {
-   "documents": 2,
+   "documents": 6,
    "error": null,
-   "filings": 2,
+   "filings": 6,
    "in_universe": 0,
    "truncated": false
   },
   "8-K": {
-   "documents": 62,
+   "documents": 243,
    "error": null,
-   "filings": 62,
-   "in_universe": 11,
+   "filings": 243,
+   "in_universe": 34,
    "truncated": false
   }
  },
- "universe_source": "daily snapshot 2026-12-15",
- "watched": 1020
+ "universe_source": "daily snapshot 2026-12-14",
+ "watched": 1019
 }
