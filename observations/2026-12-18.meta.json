@@ -1,0 +1,68 @@
+{
+ "added_this_run": 161,
+ "cik_cache": 13606,
+ "direction": {
+  "capped": false,
+  "clusters": 4,
+  "duplicate_clusters_suppressed": 0,
+  "failed": 0,
+  "filled": 154,
+  "finalized": 11,
+  "first_purchases": 6,
+  "key": true,
+  "note": "Form 4 bodies are on www.sec.gov, which answers 403 to this client; direction comes from Finnhub by accession, which lags EDGAR by about two days — 128 still pending and rechecked on later runs, 11 marked final after 5 rechecks",
+  "pending": 128,
+  "tickers_checked": 113,
+  "tickers_needed": 113
+ },
+ "filing_day": "2026-12-18",
+ "forms": [
+  "8-K",
+  "4",
+  "10-Q",
+  "10-K",
+  "424B5"
+ ],
+ "generated_at": "2026-12-19T02:06:39+00:00",
+ "records": 161,
+ "thesis_added": 0,
+ "totals": {
+  "10-K": {
+   "documents": 5,
+   "error": null,
+   "filings": 5,
+   "in_universe": 2,
+   "truncated": false
+  },
+  "10-Q": {
+   "documents": 10,
+   "error": null,
+   "filings": 10,
+   "in_universe": 0,
+   "truncated": false
+  },
+  "4": {
+   "documents": 665,
+   "error": null,
+   "filings": 665,
+   "in_universe": 115,
+   "truncated": false
+  },
+  "424B5": {
+   "documents": 6,
+   "error": null,
+   "filings": 6,
+   "in_universe": 2,
+   "truncated": false
+  },
+  "8-K": {
+   "documents": 244,
+   "error": null,
+   "filings": 244,
+   "in_universe": 42,
+   "truncated": false
+  }
+ },
+ "universe_source": "daily snapshot 2026-12-17",
+ "watched": 1008
+}
