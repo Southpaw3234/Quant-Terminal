@@ -12216,13 +12216,13 @@
    "price": {
     "beta_1y": 0.13,
     "high_52w": 9.33,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 2.76,
-    "n_days": 251,
-    "off_52w_high": -0.6747,
-    "price": 3.04,
-    "return_1y": -0.6192,
-    "vol_1y": 1.3044
+    "n_days": 252,
+    "off_52w_high": -0.6945,
+    "price": 2.85,
+    "return_1y": -0.6424,
+    "vol_1y": 1.3031
    },
    "ratios": {
     "beta_1y": 0.13,
@@ -12231,22 +12231,22 @@
     "dividend_yield": null,
     "eps_growth": null,
     "fcf": -1104996,
-    "fcf_yield": -0.0188,
+    "fcf_yield": -0.0201,
     "gross_margin": null,
-    "market_cap": 58712654,
+    "market_cap": 55043113,
     "net_cash": null,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.6747,
+    "off_52w_high": -0.6945,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 1.5226,
+    "pb": 1.4274,
     "pe": null,
     "ps": null,
-    "return_1y": -0.6192,
+    "return_1y": -0.6424,
     "revenue_growth": null,
     "roe": -0.0109,
-    "vol_1y": 1.3044
+    "vol_1y": 1.3031
    },
    "reporting": {
     "currencies": [
@@ -12256,16 +12256,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -70.9,
-     244.1
+     -70.0,
+     233.2
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs; 11% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
-    "loss_1d_99_pct": -35.8,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs; 11% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "loss_1d_99_pct": -35.05,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 177.7,
+    "n": 270,
+    "realized_63d_ann_pct": 177.8,
     "status": "ok",
-    "vol_21d_ann_pct": 260.2
+    "vol_21d_ann_pct": 253.5
    },
    "sector": "Industrials",
    "sector_source": "SEC industry code (approximate)",
@@ -12821,13 +12821,13 @@
    "price": {
     "beta_1y": 0.35,
     "high_52w": 34.95,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 26.19,
-    "n_days": 251,
-    "off_52w_high": -0.0973,
-    "price": 31.55,
-    "return_1y": 0.1612,
-    "vol_1y": 0.1784
+    "n_days": 252,
+    "off_52w_high": -0.1019,
+    "price": 31.39,
+    "return_1y": 0.1553,
+    "vol_1y": 0.1782
    },
    "ratios": {
     "beta_1y": 0.35,
@@ -12836,22 +12836,22 @@
     "dividend_yield": null,
     "eps_growth": null,
     "fcf": 52855000,
-    "fcf_yield": 0.1522,
+    "fcf_yield": 0.1529,
     "gross_margin": null,
-    "market_cap": 347377300,
+    "market_cap": 345615640,
     "net_cash": 354059000,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.0973,
+    "off_52w_high": -0.1019,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 1.1598,
-    "pe": 8.9631,
+    "pb": 1.1539,
+    "pe": 8.9176,
     "ps": null,
-    "return_1y": 0.1612,
+    "return_1y": 0.1553,
     "revenue_growth": null,
     "roe": 0.1129,
-    "vol_1y": 0.1784
+    "vol_1y": 0.1782
    },
    "reporting": {
     "currencies": [
@@ -12861,16 +12861,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -8.8,
-     9.6
+     -8.6,
+     9.4
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.2,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.12,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 18.5,
+    "n": 270,
+    "realized_63d_ann_pct": 18.0,
     "status": "ok",
-    "vol_21d_ann_pct": 19.4
+    "vol_21d_ann_pct": 18.9
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -13236,13 +13236,13 @@
    "price": {
     "beta_1y": 1.73,
     "high_52w": 42.81,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 4.8,
-    "n_days": 251,
-    "off_52w_high": -0.395,
-    "price": 25.9,
-    "return_1y": -0.2532,
-    "vol_1y": 1.7278
+    "n_days": 252,
+    "off_52w_high": -0.416,
+    "price": 25.0,
+    "return_1y": -0.2791,
+    "vol_1y": 1.7247
    },
    "ratios": {
     "beta_1y": 1.73,
@@ -13251,22 +13251,22 @@
     "dividend_yield": null,
     "eps_growth": null,
     "fcf": -42790000,
-    "fcf_yield": -0.3608,
+    "fcf_yield": -0.3738,
     "gross_margin": null,
-    "market_cap": 118596696,
+    "market_cap": 114475575,
     "net_cash": null,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.395,
+    "off_52w_high": -0.416,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 21.5513,
+    "pb": 20.8024,
     "pe": null,
     "ps": null,
-    "return_1y": -0.2532,
+    "return_1y": -0.2791,
     "revenue_growth": null,
     "roe": -7.445,
-    "vol_1y": 1.7278
+    "vol_1y": 1.7247
    },
    "reporting": {
     "currencies": [
@@ -13276,16 +13276,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -49.7,
-     99.0
+     -48.8,
+     95.5
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -29.91,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -29.21,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 124.4,
+    "n": 270,
+    "realized_63d_ann_pct": 123.6,
     "status": "ok",
-    "vol_21d_ann_pct": 144.9
+    "vol_21d_ann_pct": 141.1
    },
    "sector": "Health Care",
    "sector_source": "SEC industry code (approximate)",
@@ -16295,12 +16295,12 @@
    "price": {
     "beta_1y": 0.02,
     "high_52w": 10.9,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 10.39,
-    "n_days": 251,
-    "off_52w_high": -0.0073,
-    "price": 10.82,
-    "return_1y": 0.0208,
+    "n_days": 252,
+    "off_52w_high": -0.011,
+    "price": 10.78,
+    "return_1y": 0.017,
     "vol_1y": 0.0475
    },
    "ratios": {
@@ -16316,13 +16316,13 @@
     "net_cash": null,
     "net_income_growth": -0.4172,
     "net_margin": null,
-    "off_52w_high": -0.0073,
+    "off_52w_high": -0.011,
     "op_margin": null,
     "payout_ratio": null,
     "pb": null,
     "pe": null,
     "ps": null,
-    "return_1y": 0.0208,
+    "return_1y": 0.017,
     "revenue_growth": null,
     "roe": null,
     "vol_1y": 0.0475
@@ -16338,13 +16338,13 @@
      -2.1,
      2.1
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs; 35% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
-    "loss_1d_99_pct": -0.64,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs; 35% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "loss_1d_99_pct": -0.65,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 5.7,
+    "n": 270,
+    "realized_63d_ann_pct": 5.4,
     "status": "ok",
-    "vol_21d_ann_pct": 4.4
+    "vol_21d_ann_pct": 4.5
    },
    "sector": "Information Technology",
    "sector_source": "SEC industry code (approximate)",
@@ -16932,13 +16932,13 @@
    "price": {
     "beta_1y": -0.27,
     "high_52w": 10.34,
-    "last_session": "2026-12-21",
-    "low_52w": 7.1,
-    "n_days": 226,
-    "off_52w_high": -0.3133,
-    "price": 7.1,
-    "return_1y": -0.2886,
-    "vol_1y": 0.257
+    "last_session": "2026-12-22",
+    "low_52w": 6.86,
+    "n_days": 227,
+    "off_52w_high": -0.3366,
+    "price": 6.86,
+    "return_1y": -0.3126,
+    "vol_1y": 0.2588
    },
    "ratios": {
     "beta_1y": -0.27,
@@ -16953,16 +16953,16 @@
     "net_cash": null,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.3133,
+    "off_52w_high": -0.3366,
     "op_margin": null,
     "payout_ratio": null,
     "pb": null,
     "pe": null,
     "ps": null,
-    "return_1y": -0.2886,
+    "return_1y": -0.3126,
     "revenue_growth": null,
     "roe": null,
-    "vol_1y": 0.257
+    "vol_1y": 0.2588
    },
    "reporting": {
     "currencies": [
@@ -16972,10 +16972,10 @@
    },
    "risk": {
     "band_21d_pct": null,
-    "fallback_reason": "225 sessions of history, fewer than the 250 needed for any figure",
+    "fallback_reason": "226 sessions of history, fewer than the 250 needed for any figure",
     "loss_1d_99_pct": null,
     "model": null,
-    "n": 225,
+    "n": 226,
     "realized_63d_ann_pct": null,
     "status": "insufficient_history",
     "vol_21d_ann_pct": null
@@ -18738,39 +18738,32 @@
    "industry": "Pharmaceutical Preparations",
    "name": "Boundless Bio, Inc.",
    "price": {
-    "beta_1y": 0.34,
-    "high_52w": 0.46,
-    "last_session": "2026-12-21",
-    "low_52w": 0.16,
-    "n_days": 251,
-    "off_52w_high": -0.0679,
-    "price": 0.43,
-    "return_1y": 1.2734,
-    "vol_1y": 0.7717
+    "n_days": 1,
+    "price": 0.4311000108718872
    },
    "ratios": {
-    "beta_1y": 0.34,
+    "beta_1y": null,
     "debt_to_equity": null,
     "debt_total": null,
     "dividend_yield": null,
     "eps_growth": null,
     "fcf": -57404000,
-    "fcf_yield": -5.6539,
+    "fcf_yield": -5.6395,
     "gross_margin": null,
-    "market_cap": 10152905,
+    "market_cap": 10178877,
     "net_cash": null,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.0679,
+    "off_52w_high": null,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 0.1645,
+    "pb": 0.1649,
     "pe": null,
     "ps": null,
-    "return_1y": 1.2734,
+    "return_1y": null,
     "revenue_growth": null,
     "roe": -0.8991,
-    "vol_1y": 0.7717
+    "vol_1y": null
    },
    "reporting": {
     "currencies": [
@@ -18779,17 +18772,14 @@
     "standard": "US GAAP"
    },
    "risk": {
-    "band_21d_pct": [
-     -18.6,
-     22.9
-    ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs; 14% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
-    "loss_1d_99_pct": -5.53,
-    "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 41.2,
-    "status": "ok",
-    "vol_21d_ann_pct": 43.3
+    "band_21d_pct": null,
+    "fallback_reason": "0 sessions of history, fewer than the 250 needed for any figure",
+    "loss_1d_99_pct": null,
+    "model": null,
+    "n": 0,
+    "realized_63d_ann_pct": null,
+    "status": "insufficient_history",
+    "vol_21d_ann_pct": null
    },
    "sector": "Health Care",
    "sector_source": "SEC industry code (approximate)",
@@ -22298,37 +22288,37 @@
    "price": {
     "beta_1y": -0.03,
     "high_52w": 25.7,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 12.65,
-    "n_days": 248,
-    "off_52w_high": -0.3988,
-    "price": 15.45,
-    "return_1y": -0.3425,
-    "vol_1y": 0.4673
+    "n_days": 249,
+    "off_52w_high": -0.3957,
+    "price": 15.53,
+    "return_1y": -0.3391,
+    "vol_1y": 0.4664
    },
    "ratios": {
     "beta_1y": -0.03,
     "debt_to_equity": 0.5609,
     "debt_total": 334836000,
-    "dividend_yield": 0.0311,
+    "dividend_yield": 0.0309,
     "eps_growth": null,
     "fcf": 527000.0,
     "fcf_yield": 0.0016,
     "gross_margin": 0.3465,
-    "market_cap": 330967861,
+    "market_cap": 332681610,
     "net_cash": -321235000,
     "net_income_growth": null,
     "net_margin": -0.5144,
-    "off_52w_high": -0.3988,
+    "off_52w_high": -0.3957,
     "op_margin": -0.5723,
     "payout_ratio": null,
-    "pb": 0.5544,
+    "pb": 0.5573,
     "pe": null,
-    "ps": 0.6796,
-    "return_1y": -0.3425,
+    "ps": 0.6831,
+    "return_1y": -0.3391,
     "revenue_growth": -0.1587,
     "roe": -0.4197,
-    "vol_1y": 0.4673
+    "vol_1y": 0.4664
    },
    "reporting": {
     "currencies": [
@@ -22338,16 +22328,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -20.0,
-     25.0
+     -19.5,
+     24.2
     ],
-    "fallback_reason": "266 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -7.3,
+    "fallback_reason": "267 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -7.09,
     "model": "EWMA",
-    "n": 266,
-    "realized_63d_ann_pct": 48.7,
+    "n": 267,
+    "realized_63d_ann_pct": 48.5,
     "status": "ok",
-    "vol_21d_ann_pct": 47.0
+    "vol_21d_ann_pct": 45.6
    },
    "sector": "Industrials",
    "sector_source": "SEC industry code (approximate)",
@@ -22971,37 +22961,37 @@
    "price": {
     "beta_1y": 0.35,
     "high_52w": 35.17,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 23.76,
-    "n_days": 251,
-    "off_52w_high": -0.1553,
-    "price": 29.71,
-    "return_1y": 0.2111,
-    "vol_1y": 0.215
+    "n_days": 252,
+    "off_52w_high": -0.159,
+    "price": 29.58,
+    "return_1y": 0.2058,
+    "vol_1y": 0.2146
    },
    "ratios": {
     "beta_1y": 0.35,
     "debt_to_equity": 0.6788,
     "debt_total": 211325653,
-    "dividend_yield": 0.0067,
+    "dividend_yield": 0.0068,
     "eps_growth": null,
     "fcf": 39652030,
-    "fcf_yield": 0.0973,
+    "fcf_yield": 0.0978,
     "gross_margin": null,
-    "market_cap": 407329893,
+    "market_cap": 405547568,
     "net_cash": -28746259,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.1553,
+    "off_52w_high": -0.159,
     "op_margin": null,
     "payout_ratio": 0.0676,
-    "pb": 1.3085,
-    "pe": 10.0372,
+    "pb": 1.3027,
+    "pe": 9.9932,
     "ps": null,
-    "return_1y": 0.2111,
+    "return_1y": 0.2058,
     "revenue_growth": null,
     "roe": 0.1309,
-    "vol_1y": 0.215
+    "vol_1y": 0.2146
    },
    "reporting": {
     "currencies": [
@@ -23011,16 +23001,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -8.4,
-     9.1
+     -8.2,
+     8.9
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.18,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.1,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 19.2,
+    "n": 270,
+    "realized_63d_ann_pct": 18.5,
     "status": "ok",
-    "vol_21d_ann_pct": 18.4
+    "vol_21d_ann_pct": 17.9
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -25509,37 +25499,37 @@
    "price": {
     "beta_1y": 0.41,
     "high_52w": 36.22,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 24.23,
-    "n_days": 251,
-    "off_52w_high": -0.1412,
-    "price": 31.1,
-    "return_1y": 0.2076,
-    "vol_1y": 0.2427
+    "n_days": 252,
+    "off_52w_high": -0.1578,
+    "price": 30.5,
+    "return_1y": 0.1843,
+    "vol_1y": 0.2431
    },
    "ratios": {
     "beta_1y": 0.41,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.0113,
+    "dividend_yield": 0.0115,
     "eps_growth": 0.3936,
     "fcf": 21039000,
-    "fcf_yield": 0.1011,
+    "fcf_yield": 0.1031,
     "gross_margin": null,
-    "market_cap": 208048270,
+    "market_cap": 204034478,
     "net_cash": null,
     "net_income_growth": 0.3971,
     "net_margin": null,
-    "off_52w_high": -0.1412,
+    "off_52w_high": -0.1578,
     "op_margin": null,
     "payout_ratio": 0.1009,
-    "pb": 1.0427,
-    "pe": 8.9625,
+    "pb": 1.0226,
+    "pe": 8.7896,
     "ps": null,
-    "return_1y": 0.2076,
+    "return_1y": 0.1843,
     "revenue_growth": null,
     "roe": 0.1136,
-    "vol_1y": 0.2427
+    "vol_1y": 0.2431
    },
    "reporting": {
     "currencies": [
@@ -25549,16 +25539,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -9.6,
-     10.6
+     -9.9,
+     11.0
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -4.0,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -4.12,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 18.8,
+    "n": 270,
+    "realized_63d_ann_pct": 18.9,
     "status": "ok",
-    "vol_21d_ann_pct": 21.2
+    "vol_21d_ann_pct": 21.9
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -36161,12 +36151,12 @@
    "price": {
     "beta_1y": 0.0,
     "high_52w": 10.3,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 9.88,
-    "n_days": 251,
-    "off_52w_high": -0.001,
-    "price": 10.29,
-    "return_1y": 0.0415,
+    "n_days": 252,
+    "off_52w_high": 0.0,
+    "price": 10.3,
+    "return_1y": 0.0425,
     "vol_1y": 0.0163
    },
    "ratios": {
@@ -36178,17 +36168,17 @@
     "fcf": -646855.0,
     "fcf_yield": -0.001,
     "gross_margin": null,
-    "market_cap": 655473000,
+    "market_cap": 656110000,
     "net_cash": -331768.0,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.001,
+    "off_52w_high": 0.0,
     "op_margin": null,
     "payout_ratio": null,
     "pb": null,
     "pe": null,
     "ps": null,
-    "return_1y": 0.0415,
+    "return_1y": 0.0425,
     "revenue_growth": null,
     "roe": null,
     "vol_1y": 0.0163
@@ -36204,10 +36194,10 @@
      -0.7,
      0.7
     ],
-    "fallback_reason": "263 sessions of history, fewer than the 1000 GJR-GARCH needs; 41% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "fallback_reason": "264 sessions of history, fewer than the 1000 GJR-GARCH needs; 41% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
     "loss_1d_99_pct": -0.27,
     "model": "EWMA",
-    "n": 263,
+    "n": 264,
     "realized_63d_ann_pct": 1.3,
     "status": "ok",
     "vol_21d_ann_pct": 1.4
@@ -36457,12 +36447,12 @@
    "price": {
     "beta_1y": 0.01,
     "high_52w": 10.19,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 9.91,
-    "n_days": 226,
-    "off_52w_high": -0.0029,
-    "price": 10.16,
-    "return_1y": 0.016,
+    "n_days": 227,
+    "off_52w_high": -0.0039,
+    "price": 10.15,
+    "return_1y": 0.015,
     "vol_1y": 0.024
    },
    "ratios": {
@@ -36478,13 +36468,13 @@
     "net_cash": null,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.0029,
+    "off_52w_high": -0.0039,
     "op_margin": null,
     "payout_ratio": null,
     "pb": null,
     "pe": null,
     "ps": null,
-    "return_1y": 0.016,
+    "return_1y": 0.015,
     "revenue_growth": null,
     "roe": null,
     "vol_1y": 0.024
@@ -36497,10 +36487,10 @@
    },
    "risk": {
     "band_21d_pct": null,
-    "fallback_reason": "225 sessions of history, fewer than the 250 needed for any figure",
+    "fallback_reason": "226 sessions of history, fewer than the 250 needed for any figure",
     "loss_1d_99_pct": null,
     "model": null,
-    "n": 225,
+    "n": 226,
     "realized_63d_ann_pct": null,
     "status": "insufficient_history",
     "vol_21d_ann_pct": null
@@ -36924,7 +36914,7 @@
      -16.9,
      20.4
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs; 9% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs; 10% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
     "loss_1d_99_pct": -5.59,
     "model": "EWMA",
     "n": 269,
@@ -38227,13 +38217,13 @@
    "price": {
     "beta_1y": 0.28,
     "high_52w": 46.61,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 31.29,
-    "n_days": 251,
-    "off_52w_high": -0.1352,
-    "price": 40.31,
-    "return_1y": 0.0354,
-    "vol_1y": 0.2417
+    "n_days": 252,
+    "off_52w_high": -0.136,
+    "price": 40.27,
+    "return_1y": 0.0344,
+    "vol_1y": 0.2412
    },
    "ratios": {
     "beta_1y": 0.28,
@@ -38242,22 +38232,22 @@
     "dividend_yield": 0.0308,
     "eps_growth": 0.328,
     "fcf": 25665000,
-    "fcf_yield": 0.1176,
+    "fcf_yield": 0.1177,
     "gross_margin": null,
-    "market_cap": 218208591,
+    "market_cap": 217992061,
     "net_cash": 132661000,
     "net_income_growth": 0.7688,
     "net_margin": null,
-    "off_52w_high": -0.1352,
+    "off_52w_high": -0.136,
     "op_margin": null,
     "payout_ratio": 0.3735,
-    "pb": 1.1174,
-    "pe": 12.1416,
+    "pb": 1.1163,
+    "pe": 12.1295,
     "ps": null,
-    "return_1y": 0.0354,
+    "return_1y": 0.0344,
     "revenue_growth": null,
     "roe": 0.0912,
-    "vol_1y": 0.2417
+    "vol_1y": 0.2412
    },
    "reporting": {
     "currencies": [
@@ -38267,16 +38257,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -8.0,
-     8.7
+     -7.8,
+     8.4
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -2.87,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -2.78,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 14.9,
+    "n": 270,
+    "realized_63d_ann_pct": 14.4,
     "status": "ok",
-    "vol_21d_ann_pct": 17.6
+    "vol_21d_ann_pct": 17.1
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -46171,37 +46161,37 @@
    "price": {
     "beta_1y": 0.24,
     "high_52w": 37.15,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 25.02,
-    "n_days": 251,
-    "off_52w_high": -0.1626,
-    "price": 31.11,
-    "return_1y": 0.1923,
-    "vol_1y": 0.2514
+    "n_days": 252,
+    "off_52w_high": -0.1604,
+    "price": 31.19,
+    "return_1y": 0.1953,
+    "vol_1y": 0.2509
    },
    "ratios": {
     "beta_1y": 0.24,
     "debt_to_equity": 0.5028,
     "debt_total": 144882000,
-    "dividend_yield": 0.0482,
+    "dividend_yield": 0.0481,
     "eps_growth": 0.2456,
     "fcf": 32565000,
-    "fcf_yield": 0.0927,
+    "fcf_yield": 0.0925,
     "gross_margin": null,
-    "market_cap": 351233020,
+    "market_cap": 352136223,
     "net_cash": -112765000,
     "net_income_growth": 0.2505,
     "net_margin": null,
-    "off_52w_high": -0.1626,
+    "off_52w_high": -0.1604,
     "op_margin": null,
     "payout_ratio": 0.4286,
-    "pb": 1.2189,
-    "pe": 8.8886,
+    "pb": 1.2221,
+    "pe": 8.9114,
     "ps": null,
-    "return_1y": 0.1923,
+    "return_1y": 0.1953,
     "revenue_growth": null,
     "roe": 0.1367,
-    "vol_1y": 0.2514
+    "vol_1y": 0.2509
    },
    "reporting": {
     "currencies": [
@@ -46211,16 +46201,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -11.1,
-     12.5
+     -10.8,
+     12.1
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.55,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.45,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 22.8,
+    "n": 270,
+    "realized_63d_ann_pct": 22.5,
     "status": "ok",
-    "vol_21d_ann_pct": 24.7
+    "vol_21d_ann_pct": 24.0
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -46647,37 +46637,37 @@
    "price": {
     "beta_1y": 0.39,
     "high_52w": 45.03,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 30.06,
-    "n_days": 251,
-    "off_52w_high": -0.2066,
-    "price": 35.72,
-    "return_1y": -0.036,
-    "vol_1y": 0.3287
+    "n_days": 252,
+    "off_52w_high": -0.208,
+    "price": 35.66,
+    "return_1y": -0.0377,
+    "vol_1y": 0.3281
    },
    "ratios": {
     "beta_1y": 0.39,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.0134,
+    "dividend_yield": 0.0135,
     "eps_growth": -0.0681,
     "fcf": 18016000,
-    "fcf_yield": 0.1165,
+    "fcf_yield": 0.1167,
     "gross_margin": null,
-    "market_cap": 154692032,
+    "market_cap": 154432191,
     "net_cash": null,
     "net_income_growth": -0.0639,
     "net_margin": null,
-    "off_52w_high": -0.2066,
+    "off_52w_high": -0.208,
     "op_margin": null,
     "payout_ratio": 0.2697,
-    "pb": 0.98,
-    "pe": 20.0674,
+    "pb": 0.9784,
+    "pe": 20.0337,
     "ps": null,
-    "return_1y": -0.036,
+    "return_1y": -0.0377,
     "revenue_growth": null,
     "roe": 0.0487,
-    "vol_1y": 0.3287
+    "vol_1y": 0.3281
    },
    "reporting": {
     "currencies": [
@@ -46687,16 +46677,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -11.6,
-     13.2
+     -11.3,
+     12.7
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -4.29,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -4.16,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 22.6,
+    "n": 270,
+    "realized_63d_ann_pct": 22.5,
     "status": "ok",
-    "vol_21d_ann_pct": 26.0
+    "vol_21d_ann_pct": 25.3
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -48976,13 +48966,13 @@
    "price": {
     "beta_1y": 0.41,
     "high_52w": 18.95,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 13.37,
-    "n_days": 251,
-    "off_52w_high": -0.2265,
-    "price": 14.66,
-    "return_1y": 0.0761,
-    "vol_1y": 0.2034
+    "n_days": 252,
+    "off_52w_high": -0.2233,
+    "price": 14.72,
+    "return_1y": 0.0805,
+    "vol_1y": 0.203
    },
    "ratios": {
     "beta_1y": 0.41,
@@ -48991,22 +48981,22 @@
     "dividend_yield": null,
     "eps_growth": 0.265,
     "fcf": 29884000,
-    "fcf_yield": 0.113,
+    "fcf_yield": 0.1126,
     "gross_margin": null,
-    "market_cap": 264381445,
+    "market_cap": 265463498,
     "net_cash": null,
     "net_income_growth": 0.262,
     "net_margin": 12.3655,
-    "off_52w_high": -0.2265,
+    "off_52w_high": -0.2233,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 0.9847,
-    "pe": 9.9054,
-    "ps": 121.5547,
-    "return_1y": 0.0761,
+    "pb": 0.9887,
+    "pe": 9.9459,
+    "ps": 122.0522,
+    "return_1y": 0.0805,
     "revenue_growth": 0.3862,
     "roe": 0.1002,
-    "vol_1y": 0.2034
+    "vol_1y": 0.203
    },
    "reporting": {
     "currencies": [
@@ -49016,16 +49006,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -7.3,
-     7.9
+     -7.1,
+     7.7
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -2.3,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -2.24,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 19.0,
+    "n": 270,
+    "realized_63d_ann_pct": 18.7,
     "status": "ok",
-    "vol_21d_ann_pct": 16.0
+    "vol_21d_ann_pct": 15.6
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -49371,37 +49361,37 @@
    "price": {
     "beta_1y": 0.33,
     "high_52w": 31.98,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 23.95,
-    "n_days": 251,
-    "off_52w_high": -0.1823,
-    "price": 26.15,
-    "return_1y": 0.0467,
-    "vol_1y": 0.2356
+    "n_days": 252,
+    "off_52w_high": -0.1886,
+    "price": 25.95,
+    "return_1y": 0.0387,
+    "vol_1y": 0.2353
    },
    "ratios": {
     "beta_1y": 0.33,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.026,
+    "dividend_yield": 0.0262,
     "eps_growth": 1.3303,
     "fcf": 26845000,
-    "fcf_yield": 0.1133,
+    "fcf_yield": 0.1142,
     "gross_margin": null,
-    "market_cap": 236864686,
+    "market_cap": 235053102,
     "net_cash": null,
     "net_income_growth": 1.0446,
     "net_margin": 1.683,
-    "off_52w_high": -0.1823,
+    "off_52w_high": -0.1886,
     "op_margin": null,
     "payout_ratio": 0.2677,
-    "pb": 1.2113,
-    "pe": 10.2953,
-    "ps": 17.3071,
-    "return_1y": 0.0467,
+    "pb": 1.202,
+    "pe": 10.2165,
+    "ps": 17.1747,
+    "return_1y": 0.0387,
     "revenue_growth": -0.2252,
     "roe": 0.1178,
-    "vol_1y": 0.2356
+    "vol_1y": 0.2353
    },
    "reporting": {
     "currencies": [
@@ -49411,16 +49401,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -9.5,
-     10.5
+     -9.3,
+     10.3
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.41,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.34,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 23.1,
+    "n": 270,
+    "realized_63d_ann_pct": 22.1,
     "status": "ok",
-    "vol_21d_ann_pct": 21.1
+    "vol_21d_ann_pct": 20.6
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -61853,37 +61843,37 @@
    "price": {
     "beta_1y": 0.44,
     "high_52w": 52.64,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 32.93,
-    "n_days": 251,
-    "off_52w_high": -0.3714,
-    "price": 33.09,
-    "return_1y": -0.3714,
-    "vol_1y": 0.354
+    "n_days": 252,
+    "off_52w_high": -0.3672,
+    "price": 33.31,
+    "return_1y": -0.3672,
+    "vol_1y": 0.3534
    },
    "ratios": {
     "beta_1y": 0.44,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.0338,
+    "dividend_yield": 0.0336,
     "eps_growth": 0.1707,
     "fcf": 27217000,
-    "fcf_yield": 0.1075,
+    "fcf_yield": 0.1068,
     "gross_margin": null,
-    "market_cap": 253173079,
+    "market_cap": 254856309,
     "net_cash": null,
     "net_income_growth": 0.1708,
     "net_margin": null,
-    "off_52w_high": -0.3714,
+    "off_52w_high": -0.3672,
     "op_margin": null,
     "payout_ratio": 0.3889,
-    "pb": 1.0309,
-    "pe": 11.4896,
+    "pb": 1.0378,
+    "pe": 11.566,
     "ps": null,
-    "return_1y": -0.3714,
+    "return_1y": -0.3672,
     "revenue_growth": null,
     "roe": 0.0868,
-    "vol_1y": 0.354
+    "vol_1y": 0.3534
    },
    "reporting": {
     "currencies": [
@@ -61893,16 +61883,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -10.5,
-     11.7
+     -10.3,
+     11.4
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.42,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.33,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 26.9,
+    "n": 270,
+    "realized_63d_ann_pct": 26.5,
     "status": "ok",
-    "vol_21d_ann_pct": 23.4
+    "vol_21d_ann_pct": 22.8
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -64320,13 +64310,13 @@
    "price": {
     "beta_1y": 0.43,
     "high_52w": 14.39,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 11.55,
-    "n_days": 251,
-    "off_52w_high": -0.1542,
-    "price": 12.17,
-    "return_1y": -0.0779,
-    "vol_1y": 0.2106
+    "n_days": 252,
+    "off_52w_high": -0.1548,
+    "price": 12.16,
+    "return_1y": -0.0786,
+    "vol_1y": 0.2102
    },
    "ratios": {
     "beta_1y": 0.43,
@@ -64335,22 +64325,22 @@
     "dividend_yield": null,
     "eps_growth": 0.0175,
     "fcf": 115306000,
-    "fcf_yield": 0.144,
+    "fcf_yield": 0.1441,
     "gross_margin": null,
-    "market_cap": 800841483,
+    "market_cap": 800183437,
     "net_cash": null,
     "net_income_growth": -0.4726,
     "net_margin": null,
-    "off_52w_high": -0.1542,
+    "off_52w_high": -0.1548,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 0.7728,
-    "pe": 6.9943,
+    "pb": 0.7722,
+    "pe": 6.9885,
     "ps": null,
-    "return_1y": -0.0779,
+    "return_1y": -0.0786,
     "revenue_growth": null,
     "roe": 0.0546,
-    "vol_1y": 0.2106
+    "vol_1y": 0.2102
    },
    "reporting": {
     "currencies": [
@@ -64360,16 +64350,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -10.0,
-     11.1
+     -9.7,
+     10.7
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.17,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.08,
     "model": "EWMA",
-    "n": 269,
+    "n": 270,
     "realized_63d_ann_pct": 20.9,
     "status": "ok",
-    "vol_21d_ann_pct": 22.1
+    "vol_21d_ann_pct": 21.5
    },
    "sector": "Other",
    "sector_source": "SEC industry code (approximate)",
@@ -67023,13 +67013,13 @@
    "price": {
     "beta_1y": 0.81,
     "high_52w": 13.9,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 7.43,
-    "n_days": 251,
-    "off_52w_high": -0.4317,
-    "price": 7.9,
-    "return_1y": -0.4317,
-    "vol_1y": 0.4436
+    "n_days": 252,
+    "off_52w_high": -0.446,
+    "price": 7.7,
+    "return_1y": -0.446,
+    "vol_1y": 0.4434
    },
    "ratios": {
     "beta_1y": 0.81,
@@ -67038,22 +67028,22 @@
     "dividend_yield": null,
     "eps_growth": null,
     "fcf": 5268000,
-    "fcf_yield": 0.023,
+    "fcf_yield": 0.0236,
     "gross_margin": null,
-    "market_cap": 228554900,
+    "market_cap": 222768700,
     "net_cash": -60287000,
     "net_income_growth": null,
     "net_margin": -0.0439,
-    "off_52w_high": -0.4317,
+    "off_52w_high": -0.446,
     "op_margin": 0.0071,
     "payout_ratio": null,
-    "pb": 23.1448,
+    "pb": 22.5589,
     "pe": null,
-    "ps": 1.4669,
-    "return_1y": -0.4317,
+    "ps": 1.4298,
+    "return_1y": -0.446,
     "revenue_growth": 0.2358,
     "roe": -0.6932,
-    "vol_1y": 0.4436
+    "vol_1y": 0.4434
    },
    "reporting": {
     "currencies": [
@@ -67063,16 +67053,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -22.3,
-     28.6
+     -22.0,
+     28.2
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -9.36,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -9.23,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 51.8,
+    "n": 270,
+    "realized_63d_ann_pct": 51.4,
     "status": "ok",
-    "vol_21d_ann_pct": 53.0
+    "vol_21d_ann_pct": 52.4
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -80132,7 +80122,7 @@
      19.5
     ],
     "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -10.79,
+    "loss_1d_99_pct": -10.78,
     "model": "EWMA",
     "n": 269,
     "realized_63d_ann_pct": 34.4,
@@ -80217,13 +80207,13 @@
    "price": {
     "beta_1y": 0.5,
     "high_52w": 13.92,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 10.39,
-    "n_days": 251,
-    "off_52w_high": -0.2075,
-    "price": 11.03,
-    "return_1y": -0.0948,
-    "vol_1y": 0.2461
+    "n_days": 252,
+    "off_52w_high": -0.1946,
+    "price": 11.21,
+    "return_1y": -0.0801,
+    "vol_1y": 0.2462
    },
    "ratios": {
     "beta_1y": 0.5,
@@ -80232,22 +80222,22 @@
     "dividend_yield": null,
     "eps_growth": -0.177,
     "fcf": 139464000,
-    "fcf_yield": 0.2575,
+    "fcf_yield": 0.2533,
     "gross_margin": null,
-    "market_cap": 541669744,
+    "market_cap": 550509323,
     "net_cash": -1003495000,
     "net_income_growth": -0.4417,
     "net_margin": null,
-    "off_52w_high": -0.2075,
+    "off_52w_high": -0.1946,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 0.6401,
-    "pe": 5.9301,
+    "pb": 0.6506,
+    "pe": 6.0269,
     "ps": null,
-    "return_1y": -0.0948,
+    "return_1y": -0.0801,
     "revenue_growth": null,
     "roe": 0.0522,
-    "vol_1y": 0.2461
+    "vol_1y": 0.2462
    },
    "reporting": {
     "currencies": [
@@ -80260,11 +80250,11 @@
      -11.5,
      13.0
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.92,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.91,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 24.8,
+    "n": 270,
+    "realized_63d_ann_pct": 24.6,
     "status": "ok",
     "vol_21d_ann_pct": 25.7
    },
@@ -86994,37 +86984,37 @@
    "price": {
     "beta_1y": 0.26,
     "high_52w": 24.1,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 17.8,
-    "n_days": 251,
-    "off_52w_high": -0.2391,
-    "price": 18.34,
-    "return_1y": -0.0402,
-    "vol_1y": 0.2193
+    "n_days": 252,
+    "off_52w_high": -0.2337,
+    "price": 18.47,
+    "return_1y": -0.0334,
+    "vol_1y": 0.219
    },
    "ratios": {
     "beta_1y": 0.26,
     "debt_to_equity": 0.2318,
     "debt_total": 44537000,
-    "dividend_yield": 0.0318,
+    "dividend_yield": 0.0315,
     "eps_growth": 0.1453,
     "fcf": 21097000,
-    "fcf_yield": 0.1444,
+    "fcf_yield": 0.1434,
     "gross_margin": null,
-    "market_cap": 146086005,
+    "market_cap": 147121511,
     "net_cash": -19678000,
     "net_income_growth": 0.1406,
     "net_margin": null,
-    "off_52w_high": -0.2391,
+    "off_52w_high": -0.2337,
     "op_margin": null,
     "payout_ratio": 0.2957,
-    "pb": 0.7604,
-    "pe": 9.3096,
+    "pb": 0.7657,
+    "pe": 9.3756,
     "ps": null,
-    "return_1y": -0.0402,
+    "return_1y": -0.0334,
     "revenue_growth": null,
     "roe": 0.0804,
-    "vol_1y": 0.2193
+    "vol_1y": 0.219
    },
    "reporting": {
     "currencies": [
@@ -87034,16 +87024,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -8.9,
-     9.7
+     -8.7,
+     9.5
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -2.99,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -2.93,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 19.1,
+    "n": 270,
+    "realized_63d_ann_pct": 18.8,
     "status": "ok",
-    "vol_21d_ann_pct": 19.6
+    "vol_21d_ann_pct": 19.2
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -90479,13 +90469,13 @@
    "price": {
     "beta_1y": 0.37,
     "high_52w": 45.27,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 33.28,
-    "n_days": 251,
-    "off_52w_high": -0.1977,
-    "price": 36.32,
-    "return_1y": 0.0316,
-    "vol_1y": 0.241
+    "n_days": 252,
+    "off_52w_high": -0.1984,
+    "price": 36.29,
+    "return_1y": 0.0307,
+    "vol_1y": 0.2405
    },
    "ratios": {
     "beta_1y": 0.37,
@@ -90494,22 +90484,22 @@
     "dividend_yield": 0.0322,
     "eps_growth": 0.1425,
     "fcf": 59458000,
-    "fcf_yield": 0.0832,
+    "fcf_yield": 0.0833,
     "gross_margin": null,
-    "market_cap": 714434703,
+    "market_cap": 713844586,
     "net_cash": null,
     "net_income_growth": 0.1947,
     "net_margin": 2.3496,
-    "off_52w_high": -0.1977,
+    "off_52w_high": -0.1984,
     "op_margin": null,
     "payout_ratio": 0.2606,
-    "pb": 1.1805,
-    "pe": 8.0891,
-    "ps": 19.2342,
-    "return_1y": 0.0316,
+    "pb": 1.1795,
+    "pe": 8.0824,
+    "ps": 19.2183,
+    "return_1y": 0.0307,
     "revenue_growth": 0.36,
     "roe": 0.1442,
-    "vol_1y": 0.241
+    "vol_1y": 0.2405
    },
    "reporting": {
     "currencies": [
@@ -90519,16 +90509,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -9.3,
-     10.3
+     -9.1,
+     10.0
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.49,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.38,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 20.9,
+    "n": 270,
+    "realized_63d_ann_pct": 20.7,
     "status": "ok",
-    "vol_21d_ann_pct": 20.6
+    "vol_21d_ann_pct": 20.0
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -91164,37 +91154,37 @@
    "price": {
     "beta_1y": 0.33,
     "high_52w": 35.29,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 29.03,
-    "n_days": 251,
-    "off_52w_high": -0.1574,
-    "price": 29.74,
-    "return_1y": -0.0002,
-    "vol_1y": 0.2055
+    "n_days": 252,
+    "off_52w_high": -0.1632,
+    "price": 29.53,
+    "return_1y": -0.0071,
+    "vol_1y": 0.2052
    },
    "ratios": {
     "beta_1y": 0.33,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.0252,
+    "dividend_yield": 0.0254,
     "eps_growth": -0.0211,
     "fcf": 27228000,
-    "fcf_yield": 0.1087,
+    "fcf_yield": 0.1095,
     "gross_margin": null,
-    "market_cap": 250408332,
+    "market_cap": 248640149,
     "net_cash": null,
     "net_income_growth": 0.278,
     "net_margin": null,
-    "off_52w_high": -0.1574,
+    "off_52w_high": -0.1632,
     "op_margin": null,
     "payout_ratio": 0.2698,
-    "pb": 1.3104,
-    "pe": 10.6978,
+    "pb": 1.3011,
+    "pe": 10.6223,
     "ps": null,
-    "return_1y": -0.0002,
+    "return_1y": -0.0071,
     "revenue_growth": null,
     "roe": 0.1577,
-    "vol_1y": 0.2055
+    "vol_1y": 0.2052
    },
    "reporting": {
     "currencies": [
@@ -91204,16 +91194,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -8.9,
-     9.8
+     -8.8,
+     9.6
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.14,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.08,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 19.9,
+    "n": 270,
+    "realized_63d_ann_pct": 19.4,
     "status": "ok",
-    "vol_21d_ann_pct": 19.7
+    "vol_21d_ann_pct": 19.3
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -91990,13 +91980,13 @@
    "price": {
     "beta_1y": 0.87,
     "high_52w": 17.56,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 7.26,
-    "n_days": 251,
-    "off_52w_high": -0.5461,
-    "price": 7.97,
-    "return_1y": -0.2787,
-    "vol_1y": 0.7482
+    "n_days": 252,
+    "off_52w_high": -0.5626,
+    "price": 7.68,
+    "return_1y": -0.305,
+    "vol_1y": 0.7476
    },
    "ratios": {
     "beta_1y": 0.87,
@@ -92005,22 +91995,22 @@
     "dividend_yield": null,
     "eps_growth": null,
     "fcf": -64571000,
-    "fcf_yield": -0.3871,
+    "fcf_yield": -0.4017,
     "gross_margin": null,
-    "market_cap": 166804712,
+    "market_cap": 160735281,
     "net_cash": -317719000,
     "net_income_growth": null,
     "net_margin": -0.0733,
-    "off_52w_high": -0.5461,
+    "off_52w_high": -0.5626,
     "op_margin": -0.0881,
     "payout_ratio": null,
-    "pb": 0.8555,
+    "pb": 0.8244,
     "pe": null,
-    "ps": 0.2733,
-    "return_1y": -0.2787,
+    "ps": 0.2633,
+    "return_1y": -0.305,
     "revenue_growth": -0.0207,
     "roe": -0.2296,
-    "vol_1y": 0.7482
+    "vol_1y": 0.7476
    },
    "reporting": {
     "currencies": [
@@ -92030,16 +92020,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -37.4,
-     59.7
+     -36.8,
+     58.2
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -13.73,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -13.47,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 82.7,
+    "n": 270,
+    "realized_63d_ann_pct": 82.9,
     "status": "ok",
-    "vol_21d_ann_pct": 98.6
+    "vol_21d_ann_pct": 96.6
    },
    "sector": "Industrials",
    "sector_source": "SEC industry code (approximate)",
@@ -93457,37 +93447,37 @@
    "price": {
     "beta_1y": 0.33,
     "high_52w": 44.8,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 34.55,
-    "n_days": 251,
-    "off_52w_high": -0.1663,
-    "price": 37.35,
-    "return_1y": 0.0225,
-    "vol_1y": 0.2229
+    "n_days": 252,
+    "off_52w_high": -0.1708,
+    "price": 37.15,
+    "return_1y": 0.017,
+    "vol_1y": 0.2225
    },
    "ratios": {
     "beta_1y": 0.33,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.0321,
+    "dividend_yield": 0.0323,
     "eps_growth": 4.025,
     "fcf": 24065000,
-    "fcf_yield": 0.118,
+    "fcf_yield": 0.1186,
     "gross_margin": null,
-    "market_cap": 203986652,
+    "market_cap": 202894354,
     "net_cash": null,
     "net_income_growth": 0.3125,
     "net_margin": null,
-    "off_52w_high": -0.1663,
+    "off_52w_high": -0.1708,
     "op_margin": null,
     "payout_ratio": 0.2985,
-    "pb": 1.2939,
-    "pe": 9.291,
+    "pb": 1.2869,
+    "pe": 9.2413,
     "ps": null,
-    "return_1y": 0.0225,
+    "return_1y": 0.017,
     "revenue_growth": null,
     "roe": 0.1395,
-    "vol_1y": 0.2229
+    "vol_1y": 0.2225
    },
    "reporting": {
     "currencies": [
@@ -93497,16 +93487,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -9.8,
-     10.9
+     -9.6,
+     10.6
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.77,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.67,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 23.7,
+    "n": 270,
+    "realized_63d_ann_pct": 23.1,
     "status": "ok",
-    "vol_21d_ann_pct": 21.8
+    "vol_21d_ann_pct": 21.2
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -94653,37 +94643,37 @@
    "price": {
     "beta_1y": 0.38,
     "high_52w": 64.1,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 42.94,
-    "n_days": 251,
-    "off_52w_high": -0.1788,
-    "price": 52.64,
-    "return_1y": 0.1832,
-    "vol_1y": 0.2152
+    "n_days": 252,
+    "off_52w_high": -0.1992,
+    "price": 51.33,
+    "return_1y": 0.1538,
+    "vol_1y": 0.2163
    },
    "ratios": {
     "beta_1y": 0.38,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.0245,
+    "dividend_yield": 0.0251,
     "eps_growth": 0.4151,
     "fcf": 41544000,
-    "fcf_yield": 0.1137,
+    "fcf_yield": 0.1166,
     "gross_margin": null,
-    "market_cap": 365367607,
+    "market_cap": 356275062,
     "net_cash": null,
     "net_income_growth": 0.5942,
     "net_margin": null,
-    "off_52w_high": -0.1788,
+    "off_52w_high": -0.1992,
     "op_margin": null,
     "payout_ratio": 0.215,
-    "pb": 1.3921,
-    "pe": 8.7733,
+    "pb": 1.3575,
+    "pe": 8.555,
     "ps": null,
-    "return_1y": 0.1832,
+    "return_1y": 0.1538,
     "revenue_growth": null,
     "roe": 0.1603,
-    "vol_1y": 0.2152
+    "vol_1y": 0.2163
    },
    "reporting": {
     "currencies": [
@@ -94693,16 +94683,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -11.3,
-     12.7
+     -11.8,
+     13.3
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.7,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.86,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 19.0,
+    "n": 270,
+    "realized_63d_ann_pct": 19.3,
     "status": "ok",
-    "vol_21d_ann_pct": 25.3
+    "vol_21d_ann_pct": 26.4
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -95826,13 +95816,13 @@
    "price": {
     "beta_1y": 0.82,
     "high_52w": 4.81,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 2.58,
-    "n_days": 251,
-    "off_52w_high": -0.37,
-    "price": 3.03,
-    "return_1y": -0.3333,
-    "vol_1y": 0.3589
+    "n_days": 252,
+    "off_52w_high": -0.3721,
+    "price": 3.02,
+    "return_1y": -0.3355,
+    "vol_1y": 0.3582
    },
    "ratios": {
     "beta_1y": 0.82,
@@ -95841,22 +95831,22 @@
     "dividend_yield": null,
     "eps_growth": null,
     "fcf": 241885000,
-    "fcf_yield": 1.2226,
+    "fcf_yield": 1.2266,
     "gross_margin": null,
-    "market_cap": 197847165,
+    "market_cap": 197194204,
     "net_cash": null,
     "net_income_growth": -0.5864,
     "net_margin": null,
-    "off_52w_high": -0.37,
+    "off_52w_high": -0.3721,
     "op_margin": null,
     "payout_ratio": null,
-    "pb": 0.477,
+    "pb": 0.4754,
     "pe": null,
     "ps": null,
-    "return_1y": -0.3333,
+    "return_1y": -0.3355,
     "revenue_growth": null,
     "roe": 0.0326,
-    "vol_1y": 0.3589
+    "vol_1y": 0.3582
    },
    "reporting": {
     "currencies": [
@@ -95866,16 +95856,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -23.5,
-     30.7
+     -22.8,
+     29.6
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -10.37,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -10.07,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 43.4,
+    "n": 270,
+    "realized_63d_ann_pct": 43.3,
     "status": "ok",
-    "vol_21d_ann_pct": 56.3
+    "vol_21d_ann_pct": 54.6
    },
    "sector": "Other",
    "sector_source": "SEC industry code (approximate)",
@@ -104296,13 +104286,13 @@
    "price": {
     "beta_1y": 1.12,
     "high_52w": 119.1,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 19.92,
-    "n_days": 251,
-    "off_52w_high": -0.6809,
-    "price": 38.0,
-    "return_1y": -0.366,
-    "vol_1y": 1.2506
+    "n_days": 252,
+    "off_52w_high": -0.6871,
+    "price": 37.26,
+    "return_1y": -0.3783,
+    "vol_1y": 1.2482
    },
    "ratios": {
     "beta_1y": 1.12,
@@ -104311,22 +104301,22 @@
     "dividend_yield": null,
     "eps_growth": -1.4939,
     "fcf": -50113000,
-    "fcf_yield": -0.4098,
+    "fcf_yield": -0.418,
     "gross_margin": null,
-    "market_cap": 122276780,
+    "market_cap": 119895601,
     "net_cash": null,
     "net_income_growth": null,
     "net_margin": -0.7021,
-    "off_52w_high": -0.6809,
+    "off_52w_high": -0.6871,
     "op_margin": -0.4702,
     "payout_ratio": null,
     "pb": null,
     "pe": null,
-    "ps": 2.6036,
-    "return_1y": -0.366,
+    "ps": 2.5529,
+    "return_1y": -0.3783,
     "revenue_growth": null,
     "roe": null,
-    "vol_1y": 1.2506
+    "vol_1y": 1.2482
    },
    "reporting": {
     "currencies": [
@@ -104336,16 +104326,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -47.5,
-     90.5
+     -46.5,
+     87.0
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -22.04,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -21.4,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 125.4,
+    "n": 270,
+    "realized_63d_ann_pct": 125.5,
     "status": "ok",
-    "vol_21d_ann_pct": 135.8
+    "vol_21d_ann_pct": 131.8
    },
    "sector": "Health Care",
    "sector_source": "SEC industry code (approximate)",
@@ -107709,37 +107699,37 @@
    "price": {
     "beta_1y": 0.37,
     "high_52w": 31.25,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 19.51,
-    "n_days": 251,
-    "off_52w_high": -0.1396,
-    "price": 26.89,
-    "return_1y": 0.2346,
-    "vol_1y": 0.2981
+    "n_days": 252,
+    "off_52w_high": -0.1591,
+    "price": 26.28,
+    "return_1y": 0.2066,
+    "vol_1y": 0.2985
    },
    "ratios": {
     "beta_1y": 0.37,
     "debt_to_equity": 0.0435,
     "debt_total": 6285000,
-    "dividend_yield": 0.0227,
+    "dividend_yield": 0.0232,
     "eps_growth": 0.2654,
     "fcf": 19299000,
-    "fcf_yield": 0.1149,
+    "fcf_yield": 0.1176,
     "gross_margin": null,
-    "market_cap": 167958328,
+    "market_cap": 164148191,
     "net_cash": 96142000,
     "net_income_growth": 0.2166,
     "net_margin": null,
-    "off_52w_high": -0.1396,
+    "off_52w_high": -0.1591,
     "op_margin": null,
     "payout_ratio": 0.2285,
-    "pb": 1.1636,
-    "pe": 10.0712,
+    "pb": 1.1372,
+    "pe": 9.8427,
     "ps": null,
-    "return_1y": 0.2346,
+    "return_1y": 0.2066,
     "revenue_growth": null,
     "roe": 0.1154,
-    "vol_1y": 0.2981
+    "vol_1y": 0.2985
    },
    "reporting": {
     "currencies": [
@@ -107749,16 +107739,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -10.2,
-     11.3
+     -10.6,
+     11.9
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -3.08,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -3.22,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 24.9,
+    "n": 270,
+    "realized_63d_ann_pct": 25.3,
     "status": "ok",
-    "vol_21d_ann_pct": 22.6
+    "vol_21d_ann_pct": 23.6
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -109026,13 +109016,13 @@
    "price": {
     "beta_1y": 0.15,
     "high_52w": 48.67,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 40.48,
-    "n_days": 251,
-    "off_52w_high": -0.1128,
-    "price": 43.18,
-    "return_1y": 0.0112,
-    "vol_1y": 0.2667
+    "n_days": 252,
+    "off_52w_high": -0.1112,
+    "price": 43.26,
+    "return_1y": 0.013,
+    "vol_1y": 0.2662
    },
    "ratios": {
     "beta_1y": 0.15,
@@ -109041,22 +109031,22 @@
     "dividend_yield": 0.019,
     "eps_growth": 0.2642,
     "fcf": 8988000,
-    "fcf_yield": 0.081,
+    "fcf_yield": 0.0809,
     "gross_margin": null,
-    "market_cap": 110957444,
+    "market_cap": 111163016,
     "net_cash": null,
     "net_income_growth": 0.2666,
     "net_margin": null,
-    "off_52w_high": -0.1128,
+    "off_52w_high": -0.1112,
     "op_margin": null,
     "payout_ratio": 0.2448,
-    "pb": 0.9733,
-    "pe": 12.8896,
+    "pb": 0.9751,
+    "pe": 12.9134,
     "ps": null,
-    "return_1y": 0.0112,
+    "return_1y": 0.013,
     "revenue_growth": null,
     "roe": 0.0759,
-    "vol_1y": 0.2667
+    "vol_1y": 0.2662
    },
    "reporting": {
     "currencies": [
@@ -109066,16 +109056,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -13.1,
-     15.0
+     -12.7,
+     14.5
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -5.29,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -5.13,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 35.9,
+    "n": 270,
+    "realized_63d_ann_pct": 35.7,
     "status": "ok",
-    "vol_21d_ann_pct": 29.5
+    "vol_21d_ann_pct": 28.6
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -115845,13 +115835,13 @@
    "price": {
     "beta_1y": 0.0,
     "high_52w": 10.24,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 9.86,
-    "n_days": 206,
+    "n_days": 207,
     "off_52w_high": 0.0,
     "price": 10.24,
     "return_1y": 0.0364,
-    "vol_1y": 0.0153
+    "vol_1y": 0.0152
    },
    "ratios": {
     "beta_1y": 0.0,
@@ -115875,7 +115865,7 @@
     "return_1y": 0.0364,
     "revenue_growth": null,
     "roe": null,
-    "vol_1y": 0.0153
+    "vol_1y": 0.0152
    },
    "reporting": {
     "currencies": [
@@ -115885,10 +115875,10 @@
    },
    "risk": {
     "band_21d_pct": null,
-    "fallback_reason": "205 sessions of history, fewer than the 250 needed for any figure",
+    "fallback_reason": "206 sessions of history, fewer than the 250 needed for any figure",
     "loss_1d_99_pct": null,
     "model": null,
-    "n": 205,
+    "n": 206,
     "realized_63d_ann_pct": null,
     "status": "insufficient_history",
     "vol_21d_ann_pct": null
@@ -125321,37 +125311,37 @@
    "price": {
     "beta_1y": -0.11,
     "high_52w": 16.36,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 12.75,
-    "n_days": 251,
-    "off_52w_high": -0.0991,
-    "price": 14.74,
-    "return_1y": 0.0942,
-    "vol_1y": 0.3658
+    "n_days": 252,
+    "off_52w_high": -0.0246,
+    "price": 15.96,
+    "return_1y": 0.1848,
+    "vol_1y": 0.3736
    },
    "ratios": {
     "beta_1y": -0.11,
     "debt_to_equity": null,
     "debt_total": null,
-    "dividend_yield": 0.0645,
+    "dividend_yield": 0.0595,
     "eps_growth": -0.0153,
     "fcf": -257000.0,
-    "fcf_yield": -0.0031,
+    "fcf_yield": -0.0028,
     "gross_margin": null,
-    "market_cap": 84220867,
+    "market_cap": 91191657,
     "net_cash": null,
     "net_income_growth": -0.0163,
     "net_margin": null,
-    "off_52w_high": -0.0991,
+    "off_52w_high": -0.0246,
     "op_margin": null,
     "payout_ratio": 0.7364,
-    "pb": 1.6152,
-    "pe": 11.4264,
+    "pb": 1.7489,
+    "pe": 12.3721,
     "ps": null,
-    "return_1y": 0.0942,
+    "return_1y": 0.1848,
     "revenue_growth": null,
     "roe": 0.1427,
-    "vol_1y": 0.3658
+    "vol_1y": 0.3736
    },
    "reporting": {
     "currencies": [
@@ -125361,16 +125351,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -17.2,
-     20.8
+     -20.9,
+     26.4
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -7.3,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -8.99,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 37.2,
+    "n": 270,
+    "realized_63d_ann_pct": 39.7,
     "status": "ok",
-    "vol_21d_ann_pct": 39.7
+    "vol_21d_ann_pct": 49.4
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -130651,13 +130641,13 @@
    "price": {
     "beta_1y": 0.8,
     "high_52w": 24.76,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 13.34,
-    "n_days": 251,
-    "off_52w_high": -0.2096,
-    "price": 19.57,
-    "return_1y": 0.3056,
-    "vol_1y": 0.4122
+    "n_days": 252,
+    "off_52w_high": -0.2266,
+    "price": 19.15,
+    "return_1y": 0.2776,
+    "vol_1y": 0.412
    },
    "ratios": {
     "beta_1y": 0.8,
@@ -130672,16 +130662,16 @@
     "net_cash": null,
     "net_income_growth": null,
     "net_margin": null,
-    "off_52w_high": -0.2096,
+    "off_52w_high": -0.2266,
     "op_margin": null,
     "payout_ratio": null,
     "pb": null,
     "pe": null,
     "ps": null,
-    "return_1y": 0.3056,
+    "return_1y": 0.2776,
     "revenue_growth": null,
     "roe": null,
-    "vol_1y": 0.4122
+    "vol_1y": 0.412
    },
    "reporting": {
     "currencies": [],
@@ -130689,16 +130679,16 @@
    },
    "risk": {
     "band_21d_pct": [
-     -16.8,
-     20.2
+     -16.7,
+     20.0
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -5.86,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -5.81,
     "model": "EWMA",
-    "n": 269,
-    "realized_63d_ann_pct": 39.1,
+    "n": 270,
+    "realized_63d_ann_pct": 39.3,
     "status": "ok",
-    "vol_21d_ann_pct": 38.7
+    "vol_21d_ann_pct": 38.4
    },
    "sector": "Financials",
    "sector_source": "SEC industry code (approximate)",
@@ -131792,9 +131782,9 @@
    "price": {
     "beta_1y": 0.0,
     "high_52w": 10.55,
-    "last_session": "2026-12-21",
+    "last_session": "2026-12-22",
     "low_52w": 10.1,
-    "n_days": 251,
+    "n_days": 252,
     "off_52w_high": -0.0019,
     "price": 10.53,
     "return_1y": 0.0426,
@@ -131835,10 +131825,10 @@
      -0.6,
      0.6
     ],
-    "fallback_reason": "269 sessions of history, fewer than the 1000 GJR-GARCH needs; 54% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
-    "loss_1d_99_pct": -0.2,
+    "fallback_reason": "270 sessions of history, fewer than the 1000 GJR-GARCH needs; 54% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "loss_1d_99_pct": -0.19,
     "model": "EWMA",
-    "n": 269,
+    "n": 270,
     "realized_63d_ann_pct": 1.0,
     "status": "ok",
     "vol_21d_ann_pct": 1.3
@@ -136266,9 +136256,9 @@
    "shares_class_shared": false
   }
  },
- "generated_at": "2026-12-22T04:01:05+00:00",
+ "generated_at": "2026-12-23T03:24:05+00:00",
  "is_not_a_recommendation": true,
- "last_session": "2026-12-21",
+ "last_session": "2026-12-22",
  "missing_prices": [],
  "n": 1003,
  "sec_generated_at": "2026-12-20T16:53:30+00:00",
@@ -136283,7 +136273,7 @@
    "market_cap": 276307135.0,
    "n": 24,
    "net_margin": -0.0017,
-   "off_52w_high": -0.3131,
+   "off_52w_high": -0.3247,
    "op_margin": -0.0174,
    "payout_ratio": null,
    "pb": 1.2655,
@@ -136376,10 +136366,10 @@
    "return_1y": 0.0291,
    "revenue_growth": 0.0617,
    "roe": 0.1002,
-   "vol_1y": 0.2514
+   "vol_1y": 0.2512
   },
   "Health Care": {
-   "beta_1y": 1.06,
+   "beta_1y": 1.07,
    "debt_to_equity": 0.2731,
    "dividend_yield": 0.0718,
    "eps_growth": -0.6742,
@@ -136388,16 +136378,16 @@
    "market_cap": 151597243.5,
    "n": 211,
    "net_margin": -0.4543,
-   "off_52w_high": -0.496,
+   "off_52w_high": -0.5002,
    "op_margin": -0.4913,
    "payout_ratio": null,
    "pb": 1.8609,
    "pe": 6.5177,
    "ps": 2.9821,
-   "return_1y": -0.269,
+   "return_1y": -0.2797,
    "revenue_growth": 0.0541,
    "roe": -0.4511,
-   "vol_1y": 0.8364
+   "vol_1y": 0.8367
   },
   "Industrials": {
    "beta_1y": 0.9,
@@ -136467,16 +136457,16 @@
    "debt_to_equity": 1.164,
    "dividend_yield": 0.1279,
    "eps_growth": -0.2127,
-   "fcf_yield": 0.2565,
+   "fcf_yield": 0.2533,
    "gross_margin": null,
    "market_cap": 261525937.0,
    "n": 27,
    "net_margin": null,
-   "off_52w_high": -0.1966,
+   "off_52w_high": -0.1946,
    "op_margin": null,
    "payout_ratio": 0.9794,
    "pb": 0.5847,
-   "pe": 6.9943,
+   "pe": 6.9885,
    "ps": null,
    "return_1y": -0.1075,
    "revenue_growth": null,
