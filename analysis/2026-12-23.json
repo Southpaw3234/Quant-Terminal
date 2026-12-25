@@ -1267,11 +1267,11 @@
      }
     }
    ],
-   "day": "2026-12-22",
-   "id": "derived:f4_VRA_2026-12-22",
+   "day": "2026-12-23",
+   "id": "derived:f4_PRLD_2026-12-23",
    "n_insiders": 2,
-   "ticker": "VRA",
-   "total_value": 131317.18
+   "ticker": "PRLD",
+   "total_value": 16000000.0
   },
   {
    "base_rates": [
@@ -1399,143 +1399,11 @@
      }
     }
    ],
-   "day": "2026-12-22",
-   "id": "derived:f4_UBCP_2026-12-22",
-   "n_insiders": 7,
-   "ticker": "UBCP",
-   "total_value": 155376.5
-  },
-  {
-   "base_rates": [
-    {
-     "abnormal": {
-      "best": 1.181539,
-      "mean": 0.017647,
-      "median": -0.001724,
-      "min_n": 30,
-      "n": 160,
-      "p05": -0.226355,
-      "p95": 0.366338,
-      "q25": -0.071496,
-      "q75": 0.068296,
-      "share_positive": 0.4875,
-      "sufficient": true,
-      "worst": -0.565368
-     },
-     "abnormal_median_range": null,
-     "basis": "pre-registered read",
-     "condition": null,
-     "control": "SPY",
-     "event_type": "form4_cluster_buy",
-     "exits": {
-      "not recorded": 160
-     },
-     "horizon_bars": 21,
-     "how_to_read": "What followed past events of this type — a description, not a forecast. The pre-registered read on this ledger returned NOT MET: the average was not established as different from zero at the declared threshold.",
-     "ledger_event_type": "form4_cluster_buy",
-     "n_events": 160,
-     "raw": {
-      "best": 1.20339,
-      "mean": 0.038897,
-      "median": 0.021703,
-      "min_n": 30,
-      "n": 160,
-      "p05": -0.214628,
-      "p95": 0.34686,
-      "q25": -0.053161,
-      "q75": 0.103459,
-      "share_positive": 0.5625,
-      "sufficient": true,
-      "worst": -0.580861
-     },
-     "registry": {
-      "declared_at": "2026-09-01",
-      "read_at": "2026-09-02",
-      "reason": "ok",
-      "spec_id": "form4_cluster_buy_v1",
-      "verdict": "NOT MET"
-     },
-     "sample": {
-      "from": "2025-09-04",
-      "to": "2026-07-28"
-     },
-     "source": {
-      "path": "data/events/event_study.csv",
-      "rows": 160,
-      "sha256": "73adbd608695b0f73bab216ba62c1637177ac45488c2f502896b6ad93c04f2ed"
-     }
-    },
-    {
-     "abnormal": {
-      "best": 2.686383,
-      "mean": 0.011851,
-      "median": -0.0449,
-      "min_n": 30,
-      "n": 406,
-      "p05": -0.451243,
-      "p95": 0.647318,
-      "q25": -0.205326,
-      "q75": 0.098431,
-      "share_positive": 0.4015,
-      "sufficient": true,
-      "worst": -0.771707
-     },
-     "abnormal_median_range": {
-      "clusters": 34,
-      "hi": -0.019289,
-      "level": 0.9,
-      "lo": -0.065214,
-      "method": "median resampled by whole calendar month of the event",
-      "reps": 200
-     },
-     "basis": "pre-registered read",
-     "condition": null,
-     "control": "SPY",
-     "event_type": "form4_cluster_buy",
-     "exits": {
-      "ok": 406
-     },
-     "horizon_bars": 63,
-     "how_to_read": "What followed past events of this type — a description, not a forecast. The pre-registered read on this ledger returned NOT MET: the average was not established as different from zero at the declared threshold.",
-     "ledger_event_type": "form4_cluster_buy",
-     "n_events": 406,
-     "raw": {
-      "best": 2.742857,
-      "mean": 0.071739,
-      "median": 0.01705,
-      "min_n": 30,
-      "n": 406,
-      "p05": -0.393975,
-      "p95": 0.724362,
-      "q25": -0.144528,
-      "q75": 0.166437,
-      "share_positive": 0.532,
-      "sufficient": true,
-      "worst": -0.747209
-     },
-     "registry": {
-      "declared_at": "2026-09-04",
-      "read_at": "2026-09-05",
-      "reason": "ok",
-      "spec_id": "form4_cluster_buy_v2",
-      "verdict": "NOT MET"
-     },
-     "sample": {
-      "from": "2023-09-08",
-      "to": "2026-06-01"
-     },
-     "source": {
-      "path": "data/events/event_study_v2.csv",
-      "rows": 406,
-      "sha256": "45498e5cb74920c9cf51e18130bc20fa3abfce2108c9e60cab2278012bafe22f"
-     }
-    }
-   ],
-   "day": "2026-12-22",
-   "id": "derived:f4_XZO_2026-12-22",
+   "day": "2026-12-23",
+   "id": "derived:f4_ESOA_2026-12-23",
    "n_insiders": 3,
-   "ticker": "XZO",
-   "total_value": 453747.0
+   "ticker": "ESOA",
+   "total_value": 994391.75
   }
  ],
  "day": "2026-12-23",
@@ -1557,7 +1425,7 @@
   "total_dollars": null
  },
  "falsifiers": [],
- "generated_at": "2026-12-24T03:20:03+00:00",
+ "generated_at": "2026-12-25T03:07:20+00:00",
  "is_not_a_recommendation": "This document reports distributions with n, concentration figures and ledger status. It contains no buy, sell, hold, rating, target or confidence, and nothing in it should be read as one.",
  "ledger": {
   "ok": true,
@@ -1704,7 +1572,7 @@
      }
     }
    ],
-   "count": 10,
+   "count": 12,
    "event_type": "8k_item_1.01"
   },
   {
@@ -1718,6 +1586,18 @@
    ],
    "count": 1,
    "event_type": "8k_item_1.02"
+  },
+  {
+   "base_rates": [
+    {
+     "event_type": "8k_item_2.03",
+     "n": 0,
+     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
+     "sufficient": false
+    }
+   ],
+   "count": 1,
+   "event_type": "8k_item_2.03"
   },
   {
    "base_rates": [
@@ -1880,7 +1760,7 @@
      "sufficient": false
     }
    ],
-   "count": 2,
+   "count": 4,
    "event_type": "8k_item_3.02"
   },
   {
@@ -2046,7 +1926,7 @@
      "sufficient": false
     }
    ],
-   "count": 2,
+   "count": 3,
    "event_type": "8k_item_5.03"
   },
   {
@@ -2200,7 +2080,7 @@
      }
     }
    ],
-   "count": 6,
+   "count": 7,
    "event_type": "8k_item_7.01"
   },
   {
@@ -2342,7 +2222,7 @@
      }
     }
    ],
-   "count": 14,
+   "count": 16,
    "event_type": "8k_item_8.01"
   },
   {
@@ -2354,7 +2234,7 @@
      "sufficient": false
     }
    ],
-   "count": 20,
+   "count": 24,
    "event_type": "8k_item_9.01"
   },
   {
@@ -2483,7 +2363,7 @@
      }
     }
    ],
-   "count": 3,
+   "count": 2,
    "event_type": "form4_cluster_buy"
   },
   {
@@ -2495,7 +2375,7 @@
      "sufficient": false
     }
    ],
-   "count": 45,
+   "count": 7,
    "event_type": "form4_direction_not_observed"
   },
   {
@@ -2507,7 +2387,7 @@
      "sufficient": false
     }
    ],
-   "count": 75,
+   "count": 17,
    "event_type": "form4_other"
   },
   {
@@ -2519,7 +2399,7 @@
      "sufficient": false
     }
    ],
-   "count": 19,
+   "count": 10,
    "event_type": "form4_purchase"
   },
   {
@@ -2661,7 +2541,7 @@
      }
     }
    ],
-   "count": 22,
+   "count": 15,
    "event_type": "form4_sale"
   }
  ],
@@ -2905,7 +2785,7 @@
   "librarian": {
    "age_days": 0.0,
    "name": "librarian brief",
-   "stamp": "2026-12-24T03:17:50+00:00",
+   "stamp": "2026-12-25T03:05:12+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -2913,7 +2793,7 @@
   "observations": {
    "age_days": 0.0,
    "name": "observations",
-   "stamp": "2026-12-24T03:14:40+00:00",
+   "stamp": "2026-12-25T03:04:09+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -2923,126 +2803,103 @@
   "method": "GJR-GARCH where the stock trades nearly every day and has ~4 years of history and the fit passes its gates; EWMA otherwise. Tail from the stock's own standardized returns. See qt/volatility.py and research/volatility_eval.py.",
   "missing": {},
   "names": {
+   "ESOA": {
+    "band_21d_pct": [
+     -29.1,
+     41.1
+    ],
+    "fallback_reason": "20% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (EWMA scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
+    "last_session": "2026-12-24",
+    "loss_1d_99_pct": -13.67,
+    "model": "EWMA",
+    "n": 2508,
+    "realized_63d_ann_pct": 56.5,
+    "realized_long_ann_pct": 70.5,
+    "realized_long_sessions": 1260,
+    "status": "ok",
+    "vol_1d_pct": 4.566,
+    "vol_21d_ann_pct": 72.5,
+    "vol_ann_pct": 72.5,
+    "why": [
+     "cluster buy"
+    ],
+    "zero_share": 0.2026
+   },
    "IWM": {
     "band_21d_pct": [
-     -9.9,
-     11.0
+     -9.5,
+     10.5
     ],
     "fallback_reason": null,
     "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-23",
-    "loss_1d_99_pct": -3.18,
+    "last_session": "2026-12-24",
+    "loss_1d_99_pct": -3.05,
     "model": "GJR-GARCH",
-    "n": 2507,
+    "n": 2508,
     "realized_63d_ann_pct": 22.1,
     "realized_long_ann_pct": 22.4,
     "realized_long_sessions": 1260,
     "status": "ok",
-    "vol_1d_pct": 1.359,
-    "vol_21d_ann_pct": 21.9,
-    "vol_ann_pct": 21.6,
+    "vol_1d_pct": 1.301,
+    "vol_21d_ann_pct": 21.1,
+    "vol_ann_pct": 20.6,
     "why": [
      "benchmark"
     ],
     "zero_share": 0.0016
    },
-   "SPY": {
+   "PRLD": {
     "band_21d_pct": [
-     -8.4,
-     9.2
+     -38.2,
+     61.8
     ],
     "fallback_reason": null,
     "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-23",
-    "loss_1d_99_pct": -3.12,
+    "last_session": "2026-12-24",
+    "loss_1d_99_pct": -14.09,
     "model": "GJR-GARCH",
-    "n": 2507,
-    "realized_63d_ann_pct": 22.1,
+    "n": 1569,
+    "realized_63d_ann_pct": 89.9,
+    "realized_long_ann_pct": 115.5,
+    "realized_long_sessions": 1260,
+    "status": "ok",
+    "vol_1d_pct": 6.514,
+    "vol_21d_ann_pct": 101.4,
+    "vol_ann_pct": 103.4,
+    "why": [
+     "cluster buy"
+    ],
+    "zero_share": 0.0223
+   },
+   "SPY": {
+    "band_21d_pct": [
+     -8.0,
+     8.6
+    ],
+    "fallback_reason": null,
+    "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
+    "last_session": "2026-12-24",
+    "loss_1d_99_pct": -2.92,
+    "model": "GJR-GARCH",
+    "n": 2508,
+    "realized_63d_ann_pct": 22.2,
     "realized_long_ann_pct": 17.6,
     "realized_long_sessions": 1260,
     "status": "ok",
-    "vol_1d_pct": 1.188,
-    "vol_21d_ann_pct": 18.5,
-    "vol_ann_pct": 18.9,
+    "vol_1d_pct": 1.109,
+    "vol_21d_ann_pct": 17.5,
+    "vol_ann_pct": 17.6,
     "why": [
      "benchmark"
     ],
     "zero_share": 0.002
-   },
-   "UBCP": {
-    "band_21d_pct": [
-     -20.5,
-     25.7
-    ],
-    "fallback_reason": "8% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
-    "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (EWMA scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-23",
-    "loss_1d_99_pct": -7.52,
-    "model": "EWMA",
-    "n": 2507,
-    "realized_63d_ann_pct": 39.7,
-    "realized_long_ann_pct": 37.5,
-    "realized_long_sessions": 1260,
-    "status": "ok",
-    "vol_1d_pct": 3.035,
-    "vol_21d_ann_pct": 48.2,
-    "vol_ann_pct": 48.2,
-    "why": [
-     "cluster buy"
-    ],
-    "zero_share": 0.0774
-   },
-   "VRA": {
-    "band_21d_pct": [
-     -35.4,
-     54.9
-    ],
-    "fallback_reason": null,
-    "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (GJR-GARCH scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-23",
-    "loss_1d_99_pct": -16.31,
-    "model": "GJR-GARCH",
-    "n": 2507,
-    "realized_63d_ann_pct": 92.1,
-    "realized_long_ann_pct": 66.5,
-    "realized_long_sessions": 1260,
-    "status": "ok",
-    "vol_1d_pct": 6.12,
-    "vol_21d_ann_pct": 92.2,
-    "vol_ann_pct": 97.2,
-    "why": [
-     "cluster buy"
-    ],
-    "zero_share": 0.0263
-   },
-   "XZO": {
-    "band_21d_pct": [
-     -17.4,
-     21.0
-    ],
-    "fallback_reason": "283 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "how_to_read": "How far this has tended to move, not which way. One day in a hundred, the loss has been worse than the 1-day figure (EWMA scale, the stock's own tail). The one-month band holds about 90% of outcomes if conditions stay as they are; it is not a target.",
-    "last_session": "2026-12-22",
-    "loss_1d_99_pct": -8.46,
-    "model": "EWMA",
-    "n": 283,
-    "realized_63d_ann_pct": 47.2,
-    "realized_long_ann_pct": 60.3,
-    "realized_long_sessions": 283,
-    "status": "ok",
-    "vol_1d_pct": 2.532,
-    "vol_21d_ann_pct": 40.2,
-    "vol_ann_pct": 40.2,
-    "why": [
-     "cluster buy"
-    ],
-    "zero_share": 0.0071
    }
   },
   "source": {
-   "age_days": 1.14,
+   "age_days": 1.13,
    "name": "prices",
-   "stamp": "2026-12-23",
+   "stamp": "2026-12-24",
    "status": "fresh",
    "usable": true,
    "why": "ok"
