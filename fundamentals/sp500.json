@@ -6,89 +6,89 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "val": 13967000000.0
+     "end": "2026-10-31",
+     "val": 14353000000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "val": 342000000.0
+     "end": "2026-10-31",
+     "val": 354000000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "val": 1758000000.0
+     "end": "2026-10-31",
+     "val": 1847000000.0
     },
     "debt_current": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "val": 304000000.0
+     "end": "2026-10-31",
+     "val": 603000000.0
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "val": 3645000000.0
+     "end": "2026-10-31",
+     "val": 3047000000.0
     },
     "dividends_per_share": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "val": 1.0130000000000001
+     "end": "2026-10-31",
+     "val": 1.02
     },
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "val": 5.070000000000001
+     "end": "2026-10-31",
+     "val": 5.15
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "val": 4.279999999999999
+     "end": "2025-10-31",
+     "val": 4.57
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "val": 7363000000.0
+     "end": "2026-10-31",
+     "val": 7806000000.0
     },
     "gross_profit": null,
     "liabilities": {
      "basis": "as of",
-     "end": "2026-07-31",
-     "val": 6604000000.0
+     "end": "2026-10-31",
+     "val": 6547000000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "val": 1440000000.0
+     "end": "2026-10-31",
+     "val": 1457000000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "val": 1220000000.0
+     "end": "2025-10-31",
+     "val": 1303000000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "val": 1609000000.0
+     "end": "2026-10-31",
+     "val": 1651000000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "val": 1639000000.0
+     "end": "2026-10-31",
+     "val": 1705000000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-07-31",
-     "val": 7372000000.0
+     "end": "2026-10-31",
+     "val": 7551000000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-07-31",
-     "val": 6788000000.0
+     "end": "2025-10-31",
+     "val": 6948000000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-08-26",
-     "val": 281928854.0
+     "end": "2026-12-10",
+     "val": 281521821.0
     }
    },
    "founded": "1999",
@@ -108,26 +108,26 @@
    },
    "ratios": {
     "beta_1y": 0.78,
-    "debt_to_equity": 0.5363,
-    "debt_total": 3949000000,
+    "debt_to_equity": 0.4676,
+    "debt_total": 3650000000,
     "dividend_yield": 0.0055,
-    "eps_growth": 0.1846,
-    "fcf": 1267000000,
-    "fcf_yield": 0.0242,
+    "eps_growth": 0.1269,
+    "fcf": 1297000000,
+    "fcf_yield": 0.0249,
     "gross_margin": null,
-    "market_cap": 52255513089,
-    "net_cash": -2191000000,
-    "net_income_growth": 0.1803,
-    "net_margin": 0.1953,
+    "market_cap": 52180069522,
+    "net_cash": -1803000000,
+    "net_income_growth": 0.1182,
+    "net_margin": 0.193,
     "off_52w_high": -0.0081,
-    "op_margin": 0.2223,
-    "payout_ratio": 0.1998,
-    "pb": 7.097,
-    "pe": 36.5582,
-    "ps": 7.0884,
+    "op_margin": 0.2258,
+    "payout_ratio": 0.1981,
+    "pb": 6.6846,
+    "pe": 35.9903,
+    "ps": 6.9104,
     "return_1y": 0.3501,
-    "revenue_growth": 0.086,
-    "roe": 0.1956,
+    "revenue_growth": 0.0868,
+    "roe": 0.1867,
     "vol_1y": 0.3288
    },
    "reporting": {
@@ -5892,147 +5892,6 @@
    "sector_source": "GICS (S&P)",
    "shares_class_shared": false
   },
-  "ARE": {
-   "added": "2017-03-20",
-   "cik": 1035443,
-   "facts": {
-    "assets": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 34051722000.0
-    },
-    "capex": null,
-    "cash": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 508855000.0
-    },
-    "debt_current": null,
-    "debt_long": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 12896996000.0
-    },
-    "dividends_per_share": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 2.88
-    },
-    "eps": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": -8.41
-    },
-    "eps_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "val": -2.4699999999999998
-    },
-    "equity": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 14807199000.0
-    },
-    "gross_profit": null,
-    "liabilities": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 15633413000.0
-    },
-    "net_income": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": -1429691000.0
-    },
-    "net_income_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "val": -410940000.0
-    },
-    "op_cash_flow": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 1187788000.0
-    },
-    "op_income": null,
-    "revenue": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 2759402000.0
-    },
-    "revenue_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "val": 3061087000.0
-    },
-    "shares": {
-     "basis": "as of",
-     "end": "2026-10-15",
-     "val": 174160645.0
-    }
-   },
-   "founded": "1994",
-   "hq": "Pasadena, California",
-   "industry": "Office REITs",
-   "name": "Alexandria Real Estate Equities",
-   "price": {
-    "beta_1y": 0.7,
-    "high_52w": 57.14,
-    "last_session": "2026-12-24",
-    "low_52w": 37.45,
-    "n_days": 252,
-    "off_52w_high": -0.2972,
-    "price": 40.16,
-    "return_1y": -0.1269,
-    "vol_1y": 0.4443
-   },
-   "ratios": {
-    "beta_1y": 0.7,
-    "debt_to_equity": 0.871,
-    "debt_total": 12896996000,
-    "dividend_yield": 0.0717,
-    "eps_growth": null,
-    "fcf": 1187788000,
-    "fcf_yield": 0.1698,
-    "gross_margin": null,
-    "market_cap": 6994291503,
-    "net_cash": -12388141000,
-    "net_income_growth": null,
-    "net_margin": -0.5181,
-    "off_52w_high": -0.2972,
-    "op_margin": null,
-    "payout_ratio": null,
-    "pb": 0.4724,
-    "pe": null,
-    "ps": 2.5347,
-    "return_1y": -0.1269,
-    "revenue_growth": -0.0986,
-    "roe": -0.0966,
-    "vol_1y": 0.4443
-   },
-   "reporting": {
-    "currencies": [
-     "USD"
-    ],
-    "standard": "US GAAP"
-   },
-   "risk": {
-    "band_21d_pct": [
-     -17.4,
-     21.1
-    ],
-    "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -8.26,
-    "model": "EWMA",
-    "n": 271,
-    "realized_63d_ann_pct": 43.5,
-    "status": "ok",
-    "vol_21d_ann_pct": 40.3
-   },
-   "sector": "Real Estate",
-   "sector_source": "GICS (S&P)",
-   "shares_class_shared": false
-  },
   "ARES": {
    "added": "2025-12-11",
    "cik": 1176948,
@@ -6208,7 +6067,7 @@
     "net_income": {
      "basis": "trailing 12 months",
      "end": "2026-09-30",
-     "val": 1426530000.0
+     "val": 1426500000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
@@ -11440,7 +11299,7 @@
     "n_days": 252,
     "off_52w_high": -0.0395,
     "price": 373.37,
-    "return_1y": 0.473,
+    "return_1y": 0.4731,
     "vol_1y": 0.3745
    },
    "ratios": {
@@ -11462,7 +11321,7 @@
     "pb": 6.5728,
     "pe": 26.5744,
     "ps": 7.3798,
-    "return_1y": 0.473,
+    "return_1y": 0.4731,
     "revenue_growth": 0.1431,
     "roe": 0.2498,
     "vol_1y": 0.3745
@@ -41716,6 +41575,155 @@
    "sector_source": "GICS (S&P)",
    "shares_class_shared": false
   },
+  "LNG": {
+   "added": "2026-12-21",
+   "cik": 3570,
+   "facts": {
+    "assets": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 48835000000.0
+    },
+    "capex": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": 3392000000.0
+    },
+    "cash": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 1663000000.0
+    },
+    "debt_current": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 1349000000.0
+    },
+    "debt_long": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 22582000000.0
+    },
+    "dividends_per_share": null,
+    "eps": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": 14.05
+    },
+    "eps_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "val": 17.909999999999997
+    },
+    "equity": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 6555000000.0
+    },
+    "gross_profit": null,
+    "liabilities": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 36865000000.0
+    },
+    "net_income": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": 4502000000.0
+    },
+    "net_income_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "val": 4005000000.0
+    },
+    "op_cash_flow": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": 7179000000.0
+    },
+    "op_income": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": 6521000000.0
+    },
+    "revenue": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": 23735000000.0
+    },
+    "revenue_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "val": 18556000000.0
+    },
+    "shares": {
+     "basis": "as of",
+     "end": "2026-10-23",
+     "val": 204203914.0
+    }
+   },
+   "founded": "1996",
+   "hq": "Houston, Texas",
+   "industry": "Oil & Gas Storage & Transportation",
+   "name": "Cheniere Energy",
+   "price": {
+    "beta_1y": -0.25,
+    "high_52w": 329.58,
+    "last_session": "2026-12-24",
+    "low_52w": 187.54,
+    "n_days": 252,
+    "off_52w_high": -0.0454,
+    "price": 314.6,
+    "return_1y": 0.6685,
+    "vol_1y": 0.3237
+   },
+   "ratios": {
+    "beta_1y": -0.25,
+    "debt_to_equity": 3.6508,
+    "debt_total": 23931000000,
+    "dividend_yield": null,
+    "eps_growth": -0.2155,
+    "fcf": 3787000000,
+    "fcf_yield": 0.0589,
+    "gross_margin": null,
+    "market_cap": 64242551344,
+    "net_cash": -22268000000,
+    "net_income_growth": 0.1241,
+    "net_margin": 0.1897,
+    "off_52w_high": -0.0454,
+    "op_margin": 0.2747,
+    "payout_ratio": null,
+    "pb": 9.8005,
+    "pe": 22.3915,
+    "ps": 2.7067,
+    "return_1y": 0.6685,
+    "revenue_growth": 0.2791,
+    "roe": 0.6868,
+    "vol_1y": 0.3237
+   },
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "risk": {
+    "band_21d_pct": [
+     -13.8,
+     16.0
+    ],
+    "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -5.89,
+    "model": "EWMA",
+    "n": 271,
+    "realized_63d_ann_pct": 35.7,
+    "status": "ok",
+    "vol_21d_ann_pct": 31.3
+   },
+   "sector": "Energy",
+   "sector_source": "GICS (S&P)",
+   "shares_class_shared": false
+  },
   "LNT": {
    "added": "2016-07-01",
    "cik": 352541,
@@ -45607,159 +45615,6 @@
     "vol_21d_ann_pct": 22.6
    },
    "sector": "Consumer Staples",
-   "sector_source": "GICS (S&P)",
-   "shares_class_shared": false
-  },
-  "MOS": {
-   "added": "2011-09-26",
-   "cik": 1285785,
-   "facts": {
-    "assets": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 24137100000.0
-    },
-    "capex": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 1308200000.0
-    },
-    "cash": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 272600000.0
-    },
-    "debt_current": {
-     "basis": "as of",
-     "end": "2025-12-31",
-     "val": 759900000.0
-    },
-    "debt_long": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 5332800000.0
-    },
-    "dividends_per_share": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 440000.44
-    },
-    "eps": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": -3.5300000000000002
-    },
-    "eps_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "val": 3.86
-    },
-    "equity": {
-     "basis": "as of",
-     "end": "2026-09-30",
-     "val": 11298600000.0
-    },
-    "gross_profit": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 877000000.0
-    },
-    "liabilities": null,
-    "net_income": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": -1121700000.0
-    },
-    "net_income_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "val": 1229200000.0
-    },
-    "op_cash_flow": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 499900000.0
-    },
-    "op_income": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": -606200000.0
-    },
-    "revenue": {
-     "basis": "trailing 12 months",
-     "end": "2026-09-30",
-     "val": 11896400000.0
-    },
-    "revenue_year_ago": {
-     "basis": "trailing 12 months",
-     "end": "2025-09-30",
-     "val": 11894600000.0
-    },
-    "shares": {
-     "basis": "as of",
-     "end": "2026-10-30",
-     "val": 317903655.0
-    }
-   },
-   "founded": "2004 (1865 / 1909)",
-   "hq": "Tampa, Florida",
-   "industry": "Fertilizers & Agricultural Chemicals",
-   "name": "Mosaic Company (The)",
-   "price": {
-    "beta_1y": 0.72,
-    "high_52w": 30.47,
-    "last_session": "2026-12-24",
-    "low_52w": 17.1,
-    "n_days": 252,
-    "off_52w_high": -0.2643,
-    "price": 22.42,
-    "return_1y": -0.0402,
-    "vol_1y": 0.4831
-   },
-   "ratios": {
-    "beta_1y": 0.72,
-    "debt_to_equity": 0.5392,
-    "debt_total": 6092700000,
-    "dividend_yield": 19625.3541,
-    "eps_growth": -1.9145,
-    "fcf": -808300000,
-    "fcf_yield": -0.1134,
-    "gross_margin": 0.0737,
-    "market_cap": 7127399945,
-    "net_cash": -5820100000,
-    "net_income_growth": -1.9125,
-    "net_margin": -0.0943,
-    "off_52w_high": -0.2643,
-    "op_margin": -0.051,
-    "payout_ratio": null,
-    "pb": 0.6308,
-    "pe": null,
-    "ps": 0.5991,
-    "return_1y": -0.0402,
-    "revenue_growth": 0.0002,
-    "roe": -0.0993,
-    "vol_1y": 0.4831
-   },
-   "reporting": {
-    "currencies": [
-     "USD"
-    ],
-    "standard": "US GAAP"
-   },
-   "risk": {
-    "band_21d_pct": [
-     -19.6,
-     24.4
-    ],
-    "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
-    "loss_1d_99_pct": -7.38,
-    "model": "EWMA",
-    "n": 271,
-    "realized_63d_ann_pct": 54.3,
-    "status": "ok",
-    "vol_21d_ann_pct": 46.0
-   },
-   "sector": "Materials",
    "sector_source": "GICS (S&P)",
    "shares_class_shared": false
   },
@@ -52470,18 +52325,18 @@
    "facts": {
     "assets": {
      "basis": "as of",
-     "end": "2026-08-31",
-     "val": 15660700000.0
+     "end": "2026-11-30",
+     "val": 15471300000.0
     },
     "capex": {
      "basis": "trailing 12 months",
-     "end": "2026-08-31",
-     "val": 235100000.0
+     "end": "2026-11-30",
+     "val": 241600000.0
     },
     "cash": {
      "basis": "as of",
-     "end": "2026-08-31",
-     "val": 600900000.0
+     "end": "2026-11-30",
+     "val": 657600000.0
     },
     "debt_current": {
      "basis": "as of",
@@ -52490,69 +52345,69 @@
     },
     "debt_long": {
      "basis": "as of",
-     "end": "2026-08-31",
-     "val": 4558000000.0
+     "end": "2026-11-30",
+     "val": 4559900000.0
     },
     "dividends_per_share": {
      "basis": "trailing 12 months",
-     "end": "2026-08-31",
-     "val": 4.539999999999999
+     "end": "2026-11-30",
+     "val": 4.6499999999999995
     },
     "eps": {
      "basis": "trailing 12 months",
-     "end": "2026-08-31",
-     "val": 5.039999999999999
+     "end": "2026-11-30",
+     "val": 5.06
     },
     "eps_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-31",
-     "val": 4.460000000000001
+     "end": "2025-11-30",
+     "val": 4.42
     },
     "equity": {
      "basis": "as of",
-     "end": "2026-08-31",
-     "val": 3705500000.0
+     "end": "2026-11-30",
+     "val": 3650800000.0
     },
     "gross_profit": null,
     "liabilities": {
      "basis": "as of",
-     "end": "2026-08-31",
-     "val": 11955200000.0
+     "end": "2026-11-30",
+     "val": 11820500000.0
     },
     "net_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-31",
-     "val": 1805900000.0
+     "end": "2026-11-30",
+     "val": 1811600000.0
     },
     "net_income_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-31",
-     "val": 1613700000.0
+     "end": "2025-11-30",
+     "val": 1595700000.0
     },
     "op_cash_flow": {
      "basis": "trailing 12 months",
-     "end": "2026-08-31",
-     "val": 2251800000.0
+     "end": "2026-11-30",
+     "val": 2188500000.0
     },
     "op_income": {
      "basis": "trailing 12 months",
-     "end": "2026-08-31",
-     "val": 2587800000.0
+     "end": "2026-11-30",
+     "val": 2589700000.0
     },
     "revenue": {
      "basis": "trailing 12 months",
-     "end": "2026-08-31",
-     "val": 6389400000.0
+     "end": "2026-11-30",
+     "val": 6462200000.0
     },
     "revenue_year_ago": {
      "basis": "trailing 12 months",
-     "end": "2025-08-31",
-     "val": 5621400000.0
+     "end": "2025-11-30",
+     "val": 5843900000.0
     },
     "shares": {
      "basis": "as of",
-     "end": "2026-08-31",
-     "val": 355980473.0
+     "end": "2026-11-30",
+     "val": 356061443.0
     }
    },
    "founded": "1971",
@@ -52572,26 +52427,26 @@
    },
    "ratios": {
     "beta_1y": -0.04,
-    "debt_to_equity": 1.2301,
-    "debt_total": 4558000000,
-    "dividend_yield": 0.0402,
-    "eps_growth": 0.13,
-    "fcf": 2016700000,
-    "fcf_yield": 0.0502,
+    "debt_to_equity": 1.249,
+    "debt_total": 4559900000,
+    "dividend_yield": 0.0412,
+    "eps_growth": 0.1448,
+    "fcf": 1946900000,
+    "fcf_yield": 0.0484,
     "gross_margin": null,
-    "market_cap": 40197315011,
-    "net_cash": -3957100000,
-    "net_income_growth": 0.1191,
-    "net_margin": 0.2826,
+    "market_cap": 40206458144,
+    "net_cash": -3902300000,
+    "net_income_growth": 0.1353,
+    "net_margin": 0.2803,
     "off_52w_high": -0.1042,
-    "op_margin": 0.405,
-    "payout_ratio": 0.9008,
-    "pb": 10.848,
-    "pe": 22.4048,
-    "ps": 6.2913,
+    "op_margin": 0.4007,
+    "payout_ratio": 0.919,
+    "pb": 11.0131,
+    "pe": 22.3162,
+    "ps": 6.2218,
     "return_1y": 0.0294,
-    "revenue_growth": 0.1366,
-    "roe": 0.4874,
+    "revenue_growth": 0.1058,
+    "roe": 0.4962,
     "vol_1y": 0.3148
    },
    "reporting": {
@@ -58069,6 +57924,147 @@
     "realized_63d_ann_pct": 30.6,
     "status": "ok",
     "vol_21d_ann_pct": 24.4
+   },
+   "sector": "Health Care",
+   "sector_source": "GICS (S&P)",
+   "shares_class_shared": false
+  },
+  "ROIV": {
+   "added": "2026-12-21",
+   "cik": 1635088,
+   "facts": {
+    "assets": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 4975824000.0
+    },
+    "capex": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": -3047000.0
+    },
+    "cash": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 1642266000.0
+    },
+    "debt_current": null,
+    "debt_long": null,
+    "dividends_per_share": null,
+    "eps": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": -0.5800000000000001
+    },
+    "eps_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "val": -0.55
+    },
+    "equity": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 4020315000.0
+    },
+    "gross_profit": null,
+    "liabilities": {
+     "basis": "as of",
+     "end": "2026-09-30",
+     "val": 380104000.0
+    },
+    "net_income": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": -344353000.0
+    },
+    "net_income_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "val": -373968000.0
+    },
+    "op_cash_flow": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": -36388000.0
+    },
+    "op_income": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": -557955000.0
+    },
+    "revenue": {
+     "basis": "trailing 12 months",
+     "end": "2026-09-30",
+     "val": 41082000.0
+    },
+    "revenue_year_ago": {
+     "basis": "trailing 12 months",
+     "end": "2025-09-30",
+     "val": 20329000.0
+    },
+    "shares": {
+     "basis": "as of",
+     "end": "2026-11-03",
+     "val": 724561460.0
+    }
+   },
+   "founded": "2014",
+   "hq": "New York City, New York",
+   "industry": "Biotechnology",
+   "name": "Roivant Sciences",
+   "price": {
+    "beta_1y": 0.98,
+    "high_52w": 47.19,
+    "last_session": "2026-12-24",
+    "low_52w": 21.14,
+    "n_days": 252,
+    "off_52w_high": -0.0757,
+    "price": 43.62,
+    "return_1y": 0.9387,
+    "vol_1y": 0.462
+   },
+   "ratios": {
+    "beta_1y": 0.98,
+    "debt_to_equity": null,
+    "debt_total": null,
+    "dividend_yield": null,
+    "eps_growth": null,
+    "fcf": -33341000,
+    "fcf_yield": -0.0011,
+    "gross_margin": null,
+    "market_cap": 31605370885,
+    "net_cash": null,
+    "net_income_growth": null,
+    "net_margin": -8.3821,
+    "off_52w_high": -0.0757,
+    "op_margin": -13.5815,
+    "payout_ratio": null,
+    "pb": 7.8614,
+    "pe": null,
+    "ps": 769.3241,
+    "return_1y": 0.9387,
+    "revenue_growth": 1.0209,
+    "roe": -0.0857,
+    "vol_1y": 0.462
+   },
+   "reporting": {
+    "currencies": [
+     "USD"
+    ],
+    "standard": "US GAAP"
+   },
+   "risk": {
+    "band_21d_pct": [
+     -16.1,
+     19.2
+    ],
+    "fallback_reason": "271 sessions of history, fewer than the 1000 GJR-GARCH needs",
+    "loss_1d_99_pct": -6.8,
+    "model": "EWMA",
+    "n": 271,
+    "realized_63d_ann_pct": 40.8,
+    "status": "ok",
+    "vol_21d_ann_pct": 37.1
    },
    "sector": "Health Care",
    "sector_source": "GICS (S&P)",
@@ -74454,12 +74450,12 @@
    "shares_class_shared": false
   }
  },
- "generated_at": "2026-12-26T02:58:40+00:00",
+ "generated_at": "2026-12-27T17:52:42+00:00",
  "is_not_a_recommendation": true,
  "last_session": "2026-12-24",
  "missing_prices": [],
  "n": 503,
- "sec_generated_at": "2026-12-20T16:48:33+00:00",
+ "sec_generated_at": "2026-12-27T17:47:05+00:00",
  "sector_medians": {
   "Communication Services": {
    "beta_1y": 0.475,
@@ -74525,25 +74521,25 @@
    "vol_1y": 0.2902
   },
   "Energy": {
-   "beta_1y": -0.04,
-   "debt_to_equity": 0.4106,
+   "beta_1y": -0.06,
+   "debt_to_equity": 0.4279,
    "dividend_yield": 0.0239,
-   "eps_growth": 0.4229,
-   "fcf_yield": 0.1083,
+   "eps_growth": 0.3746,
+   "fcf_yield": 0.105,
    "gross_margin": null,
-   "market_cap": 67910635562.0,
-   "n": 21,
-   "net_margin": 0.1346,
-   "off_52w_high": -0.1697,
-   "op_margin": 0.2411,
+   "market_cap": 66076593453.0,
+   "n": 22,
+   "net_margin": 0.1448,
+   "off_52w_high": -0.1636,
+   "op_margin": 0.2571,
    "payout_ratio": 0.2634,
-   "pb": 2.4081,
-   "pe": 12.9541,
-   "ps": 2.1255,
-   "return_1y": 0.3388,
-   "revenue_growth": 0.2075,
-   "roe": 0.1775,
-   "vol_1y": 0.3306
+   "pb": 2.4245,
+   "pe": 14.3562,
+   "ps": 2.1325,
+   "return_1y": 0.3494,
+   "revenue_growth": 0.2094,
+   "roe": 0.18,
+   "vol_1y": 0.3271
   },
   "Financials": {
    "beta_1y": 0.6,
@@ -74567,31 +74563,31 @@
    "vol_1y": 0.265
   },
   "Health Care": {
-   "beta_1y": 0.36,
+   "beta_1y": 0.365,
    "debt_to_equity": 0.6763,
    "dividend_yield": 0.0101,
-   "eps_growth": 0.1508,
-   "fcf_yield": 0.0416,
+   "eps_growth": 0.1437,
+   "fcf_yield": 0.0411,
    "gross_margin": 0.604,
-   "market_cap": 52258125108.0,
-   "n": 59,
-   "net_margin": 0.0895,
-   "off_52w_high": -0.0674,
-   "op_margin": 0.1366,
+   "market_cap": 52219097315.0,
+   "n": 60,
+   "net_margin": 0.089,
+   "off_52w_high": -0.068,
+   "op_margin": 0.1355,
    "payout_ratio": 0.2729,
-   "pb": 3.7881,
+   "pb": 3.9096,
    "pe": 32.1339,
-   "ps": 3.6099,
-   "return_1y": 0.2106,
-   "revenue_growth": 0.078,
-   "roe": 0.1348,
-   "vol_1y": 0.3294
+   "ps": 3.7447,
+   "return_1y": 0.2173,
+   "revenue_growth": 0.0784,
+   "roe": 0.1332,
+   "vol_1y": 0.3295
   },
   "Industrials": {
    "beta_1y": 0.79,
    "debt_to_equity": 0.6603,
    "dividend_yield": 0.0132,
-   "eps_growth": 0.13,
+   "eps_growth": 0.1335,
    "fcf_yield": 0.0396,
    "gross_margin": 0.3902,
    "market_cap": 48801967339.0,
@@ -74630,46 +74626,46 @@
    "vol_1y": 0.542
   },
   "Materials": {
-   "beta_1y": 0.745,
-   "debt_to_equity": 0.7316,
-   "dividend_yield": 0.0188,
-   "eps_growth": 0.0599,
-   "fcf_yield": 0.0362,
-   "gross_margin": 0.2667,
-   "market_cap": 23295068800.0,
-   "n": 24,
-   "net_margin": 0.09,
-   "off_52w_high": -0.1774,
-   "op_margin": 0.1133,
+   "beta_1y": 0.75,
+   "debt_to_equity": 0.7372,
+   "dividend_yield": 0.0181,
+   "eps_growth": 0.0607,
+   "fcf_yield": 0.0367,
+   "gross_margin": 0.2707,
+   "market_cap": 25840882000.0,
+   "n": 23,
+   "net_margin": 0.0919,
+   "off_52w_high": -0.163,
+   "op_margin": 0.115,
    "payout_ratio": 0.3997,
-   "pb": 2.8869,
+   "pb": 2.9478,
    "pe": 19.491,
-   "ps": 1.5919,
-   "return_1y": 0.1104,
-   "revenue_growth": 0.069,
-   "roe": 0.1372,
-   "vol_1y": 0.3448
+   "ps": 1.5975,
+   "return_1y": 0.1447,
+   "revenue_growth": 0.0703,
+   "roe": 0.1432,
+   "vol_1y": 0.3418
   },
   "Real Estate": {
    "beta_1y": 0.14,
-   "debt_to_equity": 0.825,
-   "dividend_yield": 0.0407,
+   "debt_to_equity": 0.8231,
+   "dividend_yield": 0.0406,
    "eps_growth": 0.2736,
-   "fcf_yield": 0.0508,
+   "fcf_yield": 0.0492,
    "gross_margin": 0.7831,
-   "market_cap": 22937938814.0,
-   "n": 30,
-   "net_margin": 0.2637,
-   "off_52w_high": -0.0789,
+   "market_cap": 25766179786.0,
+   "n": 29,
+   "net_margin": 0.3042,
+   "off_52w_high": -0.0765,
    "op_margin": 0.4914,
    "payout_ratio": 1.2222,
-   "pb": 2.5855,
+   "pb": 2.5888,
    "pe": 33.4271,
-   "ps": 9.1836,
-   "return_1y": 0.1195,
-   "revenue_growth": 0.0743,
-   "roe": 0.0793,
-   "vol_1y": 0.23
+   "ps": 9.4318,
+   "return_1y": 0.1232,
+   "revenue_growth": 0.076,
+   "roe": 0.0801,
+   "vol_1y": 0.2299
   },
   "Utilities": {
    "beta_1y": 0.04,
