@@ -1,7 +1,7 @@
 {
  "attention": [],
- "day": "2026-12-23",
- "describes": "filings published 2026-12-23",
+ "day": "2026-12-28",
+ "describes": "filings published 2026-12-28",
  "facts": {
   "attention": [],
   "sections": {
@@ -10,7 +10,7 @@
     "id": "base_rates",
     "lines": [
      {
-      "text": "15 event type(s) observed; 10 have no base rate (8k_item_1.02, 8k_item_2.03, 8k_item_2.04, 8k_item_3.02, 8k_item_3.03, 8k_item_5.03, 8k_item_5.07, 8k_item_9.01, form4_direction_not_observed, form4_other)",
+      "text": "17 event type(s) observed; 12 have no base rate (8k_item_1.02, 8k_item_2.01, 8k_item_2.03, 8k_item_3.02, 8k_item_3.03, 8k_item_4.01, 8k_item_4.02, 8k_item_5.01, 8k_item_5.03, 8k_item_5.07, 8k_item_9.01, form4_direction_not_observed)",
       "url": null
      },
      {
@@ -18,23 +18,23 @@
       "url": null
      },
      {
-      "text": "8k_item_1.01 (12 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_1.01 (7 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_3.01 (1 tonight) vs SPY: 21 bars n=510 median -5.0%, middle half -20.8% to +9.1%, 38% positive; 63 bars n=413 median -12.6%, middle half -38.7% to +15.6%, 36% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_3.01 (2 tonight) vs SPY: 21 bars n=510 median -5.0%, middle half -20.8% to +9.1%, 38% positive; 63 bars n=413 median -12.6%, middle half -38.7% to +15.6%, 36% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_5.02 (4 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_5.02 (7 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_7.01 (7 tonight) vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_7.01 (8 tonight) vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
-      "text": "8k_item_8.01 (16 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
+      "text": "8k_item_8.01 (9 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
       "url": null
      },
      {
@@ -54,7 +54,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-26T03:00:29+00:00",
+     "stamp": "2026-12-29T04:42:44+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -74,7 +74,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-26T03:00:29+00:00",
+     "stamp": "2026-12-29T04:42:44+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -90,179 +90,151 @@
       "url": null
      },
      {
-      "text": "10-Q: 0 in the watched universe of 11 market-wide",
+      "text": "10-Q: 0 in the watched universe of 1 market-wide",
       "url": null
      },
      {
-      "text": "4: 43 in the watched universe of 445 market-wide",
+      "text": "4: 69 in the watched universe of 415 market-wide",
       "url": null
      },
      {
-      "text": "424B5: 5 in the watched universe of 8 market-wide",
+      "text": "424B5: 0 in the watched universe of 7 market-wide",
       "url": null
      },
      {
-      "text": "8-K: 29 in the watched universe of 226 market-wide",
+      "text": "8-K: 30 in the watched universe of 187 market-wide",
       "url": null
      },
      {
-      "text": "8-K items: 1.01 × 12, 1.02 × 1, 2.03 × 1, 2.04 × 1, 3.01 × 1, 3.02 × 4, 3.03 × 2, 5.02 × 4, 5.03 × 3, 5.07 × 3, 7.01 × 7, 8.01 × 16, 9.01 × 24",
+      "text": "8-K items: 1.01 × 7, 1.02 × 3, 2.01 × 2, 2.03 × 2, 3.01 × 2, 3.02 × 1, 3.03 × 2, 4.01 × 1, 4.02 × 1, 5.01 × 1, 5.02 × 7, 5.03 × 2, 5.07 × 2, 7.01 × 8, 8.01 × 9, 9.01 × 27",
       "url": null
      },
      {
-      "text": "AIFA — 8-K item 1.01, 1.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1708341/000121390026132457/"
+      "text": "ABX — 8-K item 4.02, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026081217/"
      },
      {
-      "text": "ALCO — 8-K item 5.02",
-      "url": "https://www.sec.gov/Archives/edgar/data/3545/000119312526508828/"
+      "text": "ADV — 8-K item 5.02, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1776661/000119312526510712/"
      },
      {
-      "text": "ATER — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926040687/"
+      "text": "AGPU — 8-K item 1.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326008281/"
      },
      {
-      "text": "BCTX — 8-K item 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226058145/"
+      "text": "AIFC — 8-K item 8.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/862861/000149315226058522/"
      },
      {
-      "text": "BGDE — 8-K item 1.01, 3.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/"
+      "text": "APYX — 8-K item 8.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/719135/000143774926040754/"
      },
      {
-      "text": "BLNK — 8-K item 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226058150/"
+      "text": "ARTNA — 8-K item 5.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/863110/000086311026000128/"
      },
      {
-      "text": "BNAI — 8-K item 8.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/"
+      "text": "BKKT — 8-K item 5.02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026081309/"
      },
      {
-      "text": "BOF — 424B5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226058006/"
+      "text": "CASS — 8-K item 8.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/"
      },
      {
-      "text": "CABO — 8-K item 2.04, 3.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/"
+      "text": "DERM — 8-K item 1.01, 1.02, 2.03, 8.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1867066/000110465926141034/"
      },
      {
-      "text": "CEPO — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026132468/"
+      "text": "DSAC — 8-K item 5.07, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2082149/000121390026133121/"
      },
      {
-      "text": "CLNN — 424B5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040622/"
+      "text": "IGC — 8-K item 1.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006235/"
      },
      {
-      "text": "CLNN — 424B5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040623/"
+      "text": "III — 8-K item 5.02, 7.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1371489/000110465926141035/"
      },
      {
-      "text": "CLNN — 8-K item 1.01, 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040629/"
+      "text": "MDXG — 8-K item 1.01, 1.02, 2.01, 2.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/"
      },
      {
-      "text": "CLRO — 8-K item 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002494/"
+      "text": "MIRA — 8-K item 7.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226058327/"
      },
      {
-      "text": "CLRO — 8-K item 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002495/"
+      "text": "NFE — 8-K item 8.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1749723/000174972326000192/"
      },
      {
-      "text": "CLW — 8-K item 1.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1441236/000162828026081156/"
+      "text": "NMAD — 8-K item 1.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1335105/000149315226058335/"
      },
      {
-      "text": "CMRC — 8-K item 1.01, 3.03, 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1626450/000119312526508832/"
+      "text": "NMAD — 8-K item 3.03, 5.03, 7.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1335105/000149315226058336/"
      },
      {
-      "text": "CZFS — 8-K item 8.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/739421/000073942126000109/"
+      "text": "NMAD — 8-K item 5.02, 5.07, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1335105/000149315226058352/"
      },
      {
-      "text": "DMAA — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028614/000147793226007711/"
+      "text": "NRXP — 8-K item 8.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926040778/"
      },
      {
-      "text": "DUOT — 8-K item 1.01, 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001654/"
+      "text": "NTHI — 8-K item 7.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013858/"
      },
      {
-      "text": "EZGO — 424B5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1806904/000121390026132267/"
+      "text": "NTWO — 8-K item 3.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/"
      },
      {
-      "text": "FGC — 8-K item 1.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226058174/"
+      "text": "NUCL — 8-K item 1.01, 3.02, 7.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2089283/000110465926140824/"
      },
      {
-      "text": "FGC — 424B5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226058183/"
+      "text": "NUS — 8-K item 7.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126049661/"
      },
      {
-      "text": "IGC — 8-K item 1.01, 2.03, 3.02, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006222/"
+      "text": "SIF — 8-K item 5.02, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/90168/000009016826000040/"
      },
      {
-      "text": "LFCR — 8-K item 5.07, 8.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126049466/"
+      "text": "SMTI — 8-K item 1.02, 2.01, 3.01, 3.03",
+      "url": "https://www.sec.gov/Archives/edgar/data/714256/000149315226058495/"
      },
      {
-      "text": "LGCY — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1836754/000149315226058236/"
+      "text": "SMXT — 8-K item 7.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1519472/000164033426001933/"
      },
      {
-      "text": "LONA — 8-K item 1.01, 3.02, 5.02, 7.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1620463/000119312526507407/"
+      "text": "SSAC — 8-K item 1.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/2081300/000119312526509242/"
      },
      {
-      "text": "NWAX — 8-K item 3.03, 5.03, 5.07, 8.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/2074878/000114036126049457/"
-     },
-     {
-      "text": "OZ — 424B5",
-      "url": "https://www.sec.gov/Archives/edgar/data/1807046/000149315226058162/"
-     },
-     {
-      "text": "PRTS — 8-K item 8.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1378950/000114036126049448/"
-     },
-     {
-      "text": "RGP — 8-K item 1.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/"
-     },
-     {
-      "text": "RILY — 8-K item 1.01, 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1464790/000121390026132554/"
-     },
-     {
-      "text": "RXST — 8-K item 5.02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1111485/000119312526508757/"
-     },
-     {
-      "text": "SNAL — 8-K item 1.01, 3.02, 5.03, 8.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1886894/000149315226057958/"
-     },
-     {
-      "text": "SVAQ — 8-K item 5.03, 5.07, 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026132594/"
-     },
-     {
-      "text": "TBN — 8-K item 5.02, 7.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1997652/000119312526508522/"
+      "text": "SUPA — 8-K item 8.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926040752/"
      },
      {
       "text": "TNXP — 8-K item 8.01, 9.01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1430306/000149315226057990/"
+      "url": "https://www.sec.gov/Archives/edgar/data/1430306/000149315226058301/"
+     },
+     {
+      "text": "VHC — 8-K item 4.01, 9.01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1082324/000114036126049665/"
      }
     ],
-    "note": "Filing day 2026-12-23. Listed alphabetically — nothing here is ordered by importance.",
+    "note": "Filing day 2026-12-28. Listed alphabetically — nothing here is ordered by importance.",
     "source": {
      "age_days": 0.0,
      "name": "OBSERVER filings",
-     "stamp": "2026-12-26T02:58:11+00:00",
+     "stamp": "2026-12-29T04:39:20+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -274,15 +246,15 @@
     "id": "insiders",
     "lines": [
      {
-      "text": "44 Form 4 filing(s) on 2026-12-23 in the watched universe: 1 not observed, 18 other, 10 purchase, 15 sale",
+      "text": "69 Form 4 filing(s) on 2026-12-28 in the watched universe: 69 not observed",
       "url": null
      },
      {
-      "text": "⚠️ 1 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
+      "text": "⚠️ 69 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
       "url": null
      },
      {
-      "text": "Resolved since the last brief: 1 Form 4 direction(s) for filings from 12-23: 1 other",
+      "text": "Resolved since the last brief: 0 Form 4 direction(s): none",
       "url": null
      }
     ],
@@ -290,7 +262,7 @@
     "source": {
      "age_days": 0.0,
      "name": "OBSERVER filings",
-     "stamp": "2026-12-26T02:58:11+00:00",
+     "stamp": "2026-12-29T04:39:20+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -310,7 +282,7 @@
     "source": {
      "age_days": 0.0,
      "name": "LIBRARIAN brief",
-     "stamp": "2026-12-26T02:58:38+00:00",
+     "stamp": "2026-12-29T04:41:50+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -322,31 +294,31 @@
     "id": "macro",
     "lines": [
      {
-      "text": "10-year Treasury yield: 5.02 % as of 2026-12-22 (+0 vs 2026-12-21)",
+      "text": "10-year Treasury yield: 5.04 % as of 2026-12-24 (+0.01 vs 2026-12-23)",
       "url": "https://fred.stlouisfed.org/series/DGS10"
      },
      {
-      "text": "2-year Treasury yield: 4.85 % as of 2026-12-22 (-0.01 vs 2026-12-21)",
+      "text": "2-year Treasury yield: 4.85 % as of 2026-12-24 (-0.01 vs 2026-12-23)",
       "url": "https://fred.stlouisfed.org/series/DGS2"
      },
      {
-      "text": "10y minus 2y spread: 0.19 pp as of 2026-12-24 (+0.02 vs 2026-12-23)",
+      "text": "10y minus 2y spread: 0.19 pp as of 2026-12-28 (+0 vs 2026-12-24)",
       "url": "https://fred.stlouisfed.org/series/T10Y2Y"
      },
      {
-      "text": "Effective fed funds rate: 4.14 % as of 2026-12-22 (+0 vs 2026-12-21)",
+      "text": "Effective fed funds rate: 4.14 % as of 2026-12-25 (+0 vs 2026-12-24)",
       "url": "https://fred.stlouisfed.org/series/DFF"
      },
      {
-      "text": "High-yield credit spread (OAS): 3.55 pp as of 2026-12-23 (-0.03 vs 2026-12-22)",
+      "text": "High-yield credit spread (OAS): 3.53 pp as of 2026-12-24 (-0.02 vs 2026-12-23)",
       "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
      },
      {
-      "text": "VIX: 15.68 index as of 2026-12-23 (-1.67 vs 2026-12-22)",
+      "text": "VIX: 14.82 index as of 2026-12-24 (-0.86 vs 2026-12-23)",
       "url": "https://fred.stlouisfed.org/series/VIXCLS"
      },
      {
-      "text": "Broad dollar index: 125.88 index as of 2026-12-18 (+0.0975 vs 2026-12-17)",
+      "text": "Broad dollar index: 125.375 index as of 2026-12-24 (-0.3334 vs 2026-12-23)",
       "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
      },
      {
@@ -362,111 +334,111 @@
       "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
      },
      {
-      "text": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+      "text": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
      },
      {
-      "text": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5"
+      "text": "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5"
      },
      {
-      "text": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5"
+      "text": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5"
      },
      {
-      "text": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5"
+      "text": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5"
      },
      {
-      "text": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
+      "text": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
      },
      {
-      "text": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5"
+      "text": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
      },
      {
-      "text": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5"
+      "text": "US prepared for Cuba retaliation that never came - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
      },
      {
-      "text": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5"
+      "text": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5"
      },
      {
-      "text": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
+      "text": "Explainer: Is the US attack on Cuba legal? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5"
      },
      {
-      "text": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5"
+      "text": "US stock bull market under pressure as 2027 kicks off - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5"
      },
      {
-      "text": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5"
+      "text": "One dead, five wounded, after shooting at Sikh temple in California - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5"
      },
      {
-      "text": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5"
+      "text": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
      },
      {
-      "text": "UAE markets subdued as US interest rate expectations weigh - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5"
+      "text": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY?oc=5"
      },
      {
-      "text": "China's central bank vows to maintain financial market stability - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5"
+      "text": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5"
      },
      {
-      "text": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5"
+      "text": "Pennsylvania measles cases rise to 2,040 this year, state health department says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5"
      },
      {
-      "text": "Kyrgyzstan curbs economic activity and power use to tackle fuel 'crisis' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5"
+      "text": "Macron calls US strikes on Cuba a violation of international law - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5"
      },
      {
-      "text": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5"
+      "text": "The housing market is still struggling, but prices keep rising. Here's why",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
      },
      {
-      "text": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0?oc=5"
+      "text": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5"
      },
      {
-      "text": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5"
+      "text": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5"
      },
      {
-      "text": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5"
+      "text": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
      },
      {
-      "text": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5"
+      "text": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html"
      },
      {
-      "text": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5"
+      "text": "We’re starting positions in what Jim Cramer calls two generational stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html"
      },
      {
-      "text": "Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5"
+      "text": "President Kiir launches campaign in South Sudan's first national election - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5"
      },
      {
-      "text": "KPMG global bosses approve bailout of Australian business, FT reports - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3BldzdqeGRsaWdCYmZwel92dnBhMkxzYkJKb0FSTWdmVHkzVkxQVzlqdzZkcU1jMDMyWFJwVWxRbWdHUjM4WjNEaWdhMmp3ZnpsU3hfRnFSTjFVSGE0cEE1emlyYzlBenoxRDRYTTJqUEZkdkZDdWpTTFEwM2xVV0ctYnpBYXUxbGNDZ3BWQ0UzLWV5Y1UweldtMmRxbDJ6aDdGUlBFbmw5MVV4cERRUWJYNjFSaEhaZFZ2bQ?oc=5"
+      "text": "Skies over Cuba empty after US strikes, airspace bans - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejFPVEhCYXBwYjRCeEFfTlBISE5UMl90YkxaSXQ1WEc1YXJHMkJKanpHTDNfYWkxR29yVy1Qa1RxRzA0ZE9KN0oyckR1bEVDR2FSc0FqTm9lUmd6cGJ1ZU5veG1IeFM3R0h3Q0RqdmhxUHBGZ3R0RjQ1NU5sSUhqeGRWRm9ZWHdJODZZSzhDS2tJb1pVTnZJVnFNUFdyczdOMndacG1R?oc=5"
      },
      {
-      "text": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5"
+      "text": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDJ0UjRMeFFVZWRBWlBPRmF1XzNoZ3VWcEd1OF9iZExxeTlqeHB3MGwzZDNibmRBeGt3ZC1TTzNsVk9ucWVRenQwZTNXUTRUekl4VDNieGZ3d0hTZldPMmNJSS0tems2cmtuYWhKejFtWGZzdVlrV21hY1RCX1FRNzlfUEpEVUhnOW9OaFVicnBmT0RGOFF4d2NvdXhON3BEUjJWbm1kT1pHRWdfNGJSX0dFbw?oc=5"
      }
     ],
     "note": "Collected, not curated: series state their own age and headlines are newest-first, not most-important-first.",
     "source": {
      "age_days": 0.0,
      "name": "OBSERVER macro",
-     "stamp": "2026-12-26T02:58:33+00:00",
+     "stamp": "2026-12-29T04:41:46+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -478,11 +450,11 @@
     "id": "risk",
     "lines": [
      {
-      "text": "IWM (benchmark): 21%/yr now vs 22% over the last 3 months · 1-day 99% loss bound -3.0% · 1-month 90% band -10% to +10% · GJR-GARCH",
+      "text": "IWM (benchmark): 20%/yr now vs 22% over the last 3 months · 1-day 99% loss bound -2.9% · 1-month 90% band -9% to +10% · GJR-GARCH",
       "url": null
      },
      {
-      "text": "SPY (benchmark): 18%/yr now vs 22% over the last 3 months · 1-day 99% loss bound -2.9% · 1-month 90% band -8% to +9% · GJR-GARCH",
+      "text": "⚫ SPY: no price history — the price source returned an empty series",
       "url": null
      }
     ],
@@ -490,7 +462,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-26T03:00:29+00:00",
+     "stamp": "2026-12-29T04:42:44+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -510,7 +482,7 @@
     "source": {
      "age_days": 0.0,
      "name": "ACTUARY analysis",
-     "stamp": "2026-12-26T03:00:29+00:00",
+     "stamp": "2026-12-29T04:42:44+00:00",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -522,15 +494,15 @@
     "id": "universe",
     "lines": [
      {
-      "text": "1036 names pass the declared screen for session 2026-12-24 (+18 entered, −13 left)",
+      "text": "1048 names pass the declared screen for session 2026-12-28 (+26 entered, −14 left)",
       "url": null
      },
      {
-      "text": "IWM 268.07 · 1d +0.49% · ytd +8.9%",
+      "text": "IWM 267.21 · 1d -0.32% · ytd +8.6%",
       "url": null
      },
      {
-      "text": "SPY 740.23 · 1d +0.79% · ytd +9.6%",
+      "text": "SPY 738.58 · 1d -0.22% · ytd +9.3%",
       "url": null
      },
      {
@@ -540,9 +512,9 @@
     ],
     "note": "",
     "source": {
-     "age_days": 0.03,
+     "age_days": 0.02,
      "name": "daily snapshot",
-     "stamp": "2026-12-26T02:12:48Z",
+     "stamp": "2026-12-29T04:11:46Z",
      "status": "fresh",
      "usable": true,
      "why": "ok"
@@ -551,21 +523,21 @@
    }
   }
  },
- "facts_sha256": "15908f9e64da797bce9ce9646d87337b92c06bf749e96a11f68ad4025bee6cee",
- "generated_at": "2026-12-26T03:00:31+00:00",
+ "facts_sha256": "1c197179b50240a5f43b62881c304da0ade03030c5530d85f8320b3d9be35344",
+ "generated_at": "2026-12-29T04:42:47+00:00",
  "inputs": {
   "analysis": {
    "age_days": 0.0,
    "name": "ACTUARY analysis",
-   "stamp": "2026-12-26T03:00:29+00:00",
+   "stamp": "2026-12-29T04:42:44+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
   },
   "daily snapshot": {
-   "age_days": 0.03,
+   "age_days": 0.02,
    "name": "daily snapshot",
-   "stamp": "2026-12-26T02:12:48Z",
+   "stamp": "2026-12-29T04:11:46Z",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -573,7 +545,7 @@
   "librarian": {
    "age_days": 0.0,
    "name": "LIBRARIAN brief",
-   "stamp": "2026-12-26T02:58:38+00:00",
+   "stamp": "2026-12-29T04:41:50+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -581,7 +553,7 @@
   "macro": {
    "age_days": 0.0,
    "name": "OBSERVER macro",
-   "stamp": "2026-12-26T02:58:33+00:00",
+   "stamp": "2026-12-29T04:41:46+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -589,7 +561,7 @@
   "observations": {
    "age_days": 0.0,
    "name": "OBSERVER filings",
-   "stamp": "2026-12-26T02:58:11+00:00",
+   "stamp": "2026-12-29T04:39:20+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -701,7 +673,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-26T03:00:29+00:00",
+    "stamp": "2026-12-29T04:42:44+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -718,94 +690,94 @@
      "url": null
     },
     {
-     "text": "10-Q: 0 in the watched universe of 11 market-wide",
+     "text": "10-Q: 0 in the watched universe of 1 market-wide",
      "url": null
     },
     {
-     "text": "4: 43 in the watched universe of 445 market-wide",
+     "text": "4: 69 in the watched universe of 415 market-wide",
      "url": null
     },
     {
-     "text": "424B5: 5 in the watched universe of 8 market-wide",
+     "text": "424B5: 0 in the watched universe of 7 market-wide",
      "url": null
     },
     {
-     "text": "8-K: 29 in the watched universe of 226 market-wide",
+     "text": "8-K: 30 in the watched universe of 187 market-wide",
      "url": null
     },
     {
-     "text": "8-K items: 1.01 × 12, 1.02 × 1, 2.03 × 1, 2.04 × 1, 3.01 × 1, 3.02 × 4, 3.03 × 2, 5.02 × 4, 5.03 × 3, 5.07 × 3, 7.01 × 7, 8.01 × 16, 9.01 × 24",
+     "text": "8-K items: 1.01 × 7, 1.02 × 3, 2.01 × 2, 2.03 × 2, 3.01 × 2, 3.02 × 1, 3.03 × 2, 4.01 × 1, 4.02 × 1, 5.01 × 1, 5.02 × 7, 5.03 × 2, 5.07 × 2, 7.01 × 8, 8.01 × 9, 9.01 × 27",
      "url": null
     },
     {
-     "text": "AIFA — 8-K item 1.01, 1.02, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1708341/000121390026132457/"
+     "text": "ABX — 8-K item 4.02, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026081217/"
     },
     {
-     "text": "ALCO — 8-K item 5.02",
-     "url": "https://www.sec.gov/Archives/edgar/data/3545/000119312526508828/"
+     "text": "ADV — 8-K item 5.02, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1776661/000119312526510712/"
     },
     {
-     "text": "ATER — 8-K item 8.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926040687/"
+     "text": "AGPU — 8-K item 1.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326008281/"
     },
     {
-     "text": "BCTX — 8-K item 7.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226058145/"
+     "text": "AIFC — 8-K item 8.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/862861/000149315226058522/"
     },
     {
-     "text": "BGDE — 8-K item 1.01, 3.02, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/"
+     "text": "APYX — 8-K item 8.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/719135/000143774926040754/"
     },
     {
-     "text": "BLNK — 8-K item 7.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1429764/000149315226058150/"
+     "text": "ARTNA — 8-K item 5.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/863110/000086311026000128/"
     },
     {
-     "text": "BNAI — 8-K item 8.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226058101/"
+     "text": "BKKT — 8-K item 5.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026081309/"
     },
     {
-     "text": "BOF — 424B5",
-     "url": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226058006/"
+     "text": "CASS — 8-K item 8.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/708781/000070878126000040/"
     },
     {
-     "text": "CABO — 8-K item 2.04, 3.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/"
+     "text": "DERM — 8-K item 1.01, 1.02, 2.03, 8.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1867066/000110465926141034/"
     },
     {
-     "text": "CEPO — 8-K item 8.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026132468/"
+     "text": "DSAC — 8-K item 5.07, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/2082149/000121390026133121/"
     },
     {
-     "text": "CLNN — 424B5",
-     "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040622/"
+     "text": "IGC — 8-K item 1.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006235/"
     },
     {
-     "text": "CLNN — 424B5",
-     "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040623/"
+     "text": "III — 8-K item 5.02, 7.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1371489/000110465926141035/"
     },
     {
-     "text": "CLNN — 8-K item 1.01, 8.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/1822791/000143774926040629/"
+     "text": "MDXG — 8-K item 1.01, 1.02, 2.01, 2.03",
+     "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/"
     },
     {
-     "text": "CLRO — 8-K item 7.01, 9.01",
-     "url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002494/"
+     "text": "MIRA — 8-K item 7.01, 9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226058327/"
     }
    ],
-   "note": "Filing day 2026-12-23. Listed alphabetically — nothing here is ordered by importance.",
+   "note": "Filing day 2026-12-28. Listed alphabetically — nothing here is ordered by importance.",
    "shown": 20,
    "source": {
     "age_days": 0.0,
     "name": "OBSERVER filings",
-    "stamp": "2026-12-26T02:58:11+00:00",
+    "stamp": "2026-12-29T04:39:20+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
    },
    "title": "Filings in the watched universe",
-   "total": 43
+   "total": 36
   },
   {
    "dark": false,
@@ -821,7 +793,7 @@
    "source": {
     "age_days": 0.0,
     "name": "LIBRARIAN brief",
-    "stamp": "2026-12-26T02:58:38+00:00",
+    "stamp": "2026-12-29T04:41:50+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -834,15 +806,15 @@
    "id": "insiders",
    "lines": [
     {
-     "text": "44 Form 4 filing(s) on 2026-12-23 in the watched universe: 1 not observed, 18 other, 10 purchase, 15 sale",
+     "text": "69 Form 4 filing(s) on 2026-12-28 in the watched universe: 69 not observed",
      "url": null
     },
     {
-     "text": "⚠️ 1 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
+     "text": "⚠️ 69 have no observed direction YET — Finnhub reports direction about two days after EDGAR, so they resolve in a later brief. Until then they are filings, NOT purchases; insider sales outnumber buys.",
      "url": null
     },
     {
-     "text": "Resolved since the last brief: 1 Form 4 direction(s) for filings from 12-23: 1 other",
+     "text": "Resolved since the last brief: 0 Form 4 direction(s): none",
      "url": null
     }
    ],
@@ -851,7 +823,7 @@
    "source": {
     "age_days": 0.0,
     "name": "OBSERVER filings",
-    "stamp": "2026-12-26T02:58:11+00:00",
+    "stamp": "2026-12-29T04:39:20+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -864,7 +836,7 @@
    "id": "base_rates",
    "lines": [
     {
-     "text": "15 event type(s) observed; 10 have no base rate (8k_item_1.02, 8k_item_2.03, 8k_item_2.04, 8k_item_3.02, 8k_item_3.03, 8k_item_5.03, 8k_item_5.07, 8k_item_9.01, form4_direction_not_observed, form4_other)",
+     "text": "17 event type(s) observed; 12 have no base rate (8k_item_1.02, 8k_item_2.01, 8k_item_2.03, 8k_item_3.02, 8k_item_3.03, 8k_item_4.01, 8k_item_4.02, 8k_item_5.01, 8k_item_5.03, 8k_item_5.07, 8k_item_9.01, form4_direction_not_observed)",
      "url": null
     },
     {
@@ -872,23 +844,23 @@
      "url": null
     },
     {
-     "text": "8k_item_1.01 (12 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_1.01 (7 tonight) vs SPY: 21 bars n=2766 median -3.3%, middle half -15.0% to +6.2%, 39% positive; 63 bars n=2124 median -9.5%, middle half -27.0% to +7.3%, 34% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_3.01 (1 tonight) vs SPY: 21 bars n=510 median -5.0%, middle half -20.8% to +9.1%, 38% positive; 63 bars n=413 median -12.6%, middle half -38.7% to +15.6%, 36% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_3.01 (2 tonight) vs SPY: 21 bars n=510 median -5.0%, middle half -20.8% to +9.1%, 38% positive; 63 bars n=413 median -12.6%, middle half -38.7% to +15.6%, 36% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_5.02 (4 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_5.02 (7 tonight) vs SPY: 21 bars n=3622 median -2.4%, middle half -11.9% to +7.0%, 43% positive; 63 bars n=2724 median -6.1%, middle half -23.4% to +9.6%, 38% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_7.01 (7 tonight) vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_7.01 (8 tonight) vs SPY: 21 bars n=4754 median -2.3%, middle half -11.0% to +6.3%, 42% positive; 63 bars n=3153 median -5.6%, middle half -22.0% to +9.3%, 39% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
-     "text": "8k_item_8.01 (16 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
+     "text": "8k_item_8.01 (9 tonight) vs SPY: 21 bars n=3998 median -2.7%, middle half -12.4% to +5.6%, 41% positive; 63 bars n=2742 median -5.8%, middle half -22.4% to +8.7%, 38% positive — described, never tested — no read, no verdict",
      "url": null
     },
     {
@@ -909,7 +881,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-26T03:00:29+00:00",
+    "stamp": "2026-12-29T04:42:44+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -931,7 +903,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-26T03:00:29+00:00",
+    "stamp": "2026-12-29T04:42:44+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -944,11 +916,11 @@
    "id": "risk",
    "lines": [
     {
-     "text": "IWM (benchmark): 21%/yr now vs 22% over the last 3 months · 1-day 99% loss bound -3.0% · 1-month 90% band -10% to +10% · GJR-GARCH",
+     "text": "IWM (benchmark): 20%/yr now vs 22% over the last 3 months · 1-day 99% loss bound -2.9% · 1-month 90% band -9% to +10% · GJR-GARCH",
      "url": null
     },
     {
-     "text": "SPY (benchmark): 18%/yr now vs 22% over the last 3 months · 1-day 99% loss bound -2.9% · 1-month 90% band -8% to +9% · GJR-GARCH",
+     "text": "⚫ SPY: no price history — the price source returned an empty series",
      "url": null
     }
    ],
@@ -957,7 +929,7 @@
    "source": {
     "age_days": 0.0,
     "name": "ACTUARY analysis",
-    "stamp": "2026-12-26T03:00:29+00:00",
+    "stamp": "2026-12-29T04:42:44+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -970,31 +942,31 @@
    "id": "macro",
    "lines": [
     {
-     "text": "10-year Treasury yield: 5.02 % as of 2026-12-22 (+0 vs 2026-12-21)",
+     "text": "10-year Treasury yield: 5.04 % as of 2026-12-24 (+0.01 vs 2026-12-23)",
      "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
-     "text": "2-year Treasury yield: 4.85 % as of 2026-12-22 (-0.01 vs 2026-12-21)",
+     "text": "2-year Treasury yield: 4.85 % as of 2026-12-24 (-0.01 vs 2026-12-23)",
      "url": "https://fred.stlouisfed.org/series/DGS2"
     },
     {
-     "text": "10y minus 2y spread: 0.19 pp as of 2026-12-24 (+0.02 vs 2026-12-23)",
+     "text": "10y minus 2y spread: 0.19 pp as of 2026-12-28 (+0 vs 2026-12-24)",
      "url": "https://fred.stlouisfed.org/series/T10Y2Y"
     },
     {
-     "text": "Effective fed funds rate: 4.14 % as of 2026-12-22 (+0 vs 2026-12-21)",
+     "text": "Effective fed funds rate: 4.14 % as of 2026-12-25 (+0 vs 2026-12-24)",
      "url": "https://fred.stlouisfed.org/series/DFF"
     },
     {
-     "text": "High-yield credit spread (OAS): 3.55 pp as of 2026-12-23 (-0.03 vs 2026-12-22)",
+     "text": "High-yield credit spread (OAS): 3.53 pp as of 2026-12-24 (-0.02 vs 2026-12-23)",
      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
     },
     {
-     "text": "VIX: 15.68 index as of 2026-12-23 (-1.67 vs 2026-12-22)",
+     "text": "VIX: 14.82 index as of 2026-12-24 (-0.86 vs 2026-12-23)",
      "url": "https://fred.stlouisfed.org/series/VIXCLS"
     },
     {
-     "text": "Broad dollar index: 125.88 index as of 2026-12-18 (+0.0975 vs 2026-12-17)",
+     "text": "Broad dollar index: 125.375 index as of 2026-12-24 (-0.3334 vs 2026-12-23)",
      "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
     },
     {
@@ -1010,36 +982,36 @@
      "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
     },
     {
-     "text": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
+     "text": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
     },
     {
-     "text": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5"
+     "text": "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5"
     },
     {
-     "text": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5"
+     "text": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5"
     },
     {
-     "text": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5"
+     "text": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5"
     },
     {
-     "text": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5"
+     "text": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
     },
     {
-     "text": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5"
+     "text": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
     },
     {
-     "text": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5"
+     "text": "US prepared for Cuba retaliation that never came - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
     },
     {
-     "text": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5"
+     "text": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5"
     }
    ],
    "note": "Collected, not curated: series state their own age and headlines are newest-first, not most-important-first.",
@@ -1047,7 +1019,7 @@
    "source": {
     "age_days": 0.0,
     "name": "OBSERVER macro",
-    "stamp": "2026-12-26T02:58:33+00:00",
+    "stamp": "2026-12-29T04:41:46+00:00",
     "status": "fresh",
     "usable": true,
     "why": "ok"
@@ -1060,15 +1032,15 @@
    "id": "universe",
    "lines": [
     {
-     "text": "1036 names pass the declared screen for session 2026-12-24 (+18 entered, −13 left)",
+     "text": "1048 names pass the declared screen for session 2026-12-28 (+26 entered, −14 left)",
      "url": null
     },
     {
-     "text": "IWM 268.07 · 1d +0.49% · ytd +8.9%",
+     "text": "IWM 267.21 · 1d -0.32% · ytd +8.6%",
      "url": null
     },
     {
-     "text": "SPY 740.23 · 1d +0.79% · ytd +9.6%",
+     "text": "SPY 738.58 · 1d -0.22% · ytd +9.3%",
      "url": null
     },
     {
@@ -1079,9 +1051,9 @@
    "note": "",
    "shown": 4,
    "source": {
-    "age_days": 0.03,
+    "age_days": 0.02,
     "name": "daily snapshot",
-    "stamp": "2026-12-26T02:12:48Z",
+    "stamp": "2026-12-29T04:11:46Z",
     "status": "fresh",
     "usable": true,
     "why": "ok"
