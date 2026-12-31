@@ -1700,12 +1700,12 @@
    "complete_data": true,
    "current": true,
    "drop_peak_to_low": -0.6552,
-   "ends": "2026-12-31",
+   "ends": "2027-01-01",
    "halving": "2024-04-20",
    "low_after_peak": 43018.34,
    "low_date": "2026-12-05",
    "low_days_after": 959,
-   "n_days": 984,
+   "n_days": 985,
    "overlay": [
     [
      0,
@@ -2272,8 +2272,8 @@
      0.7585
     ],
     [
-     984,
-     0.7396
+     985,
+     0.7845
     ]
    ],
    "peak": 124752.53,
@@ -2285,8 +2285,8 @@
   }
  ],
  "data_from": "2014-09-17",
- "days_since_halving": 984,
- "generated_at": "2026-12-30T03:34:13+00:00",
+ "days_since_halving": 985,
+ "generated_at": "2026-12-31T03:44:20+00:00",
  "halvings": [
   "2012-11-28",
   "2016-07-09",
@@ -2295,12 +2295,12 @@
  ],
  "how_to_read": "A pattern that has repeated a few times, not a law. Past cycles peaked and bottomed at similar distances after each halving; that is the whole basis of the 'four-year cycle'. It has never been tested here, the sample is three or four cycles, and Bitcoin has fallen 70-85% from past peaks. Nothing here says which way the price goes next.",
  "is_not_a_recommendation": true,
- "last_session": "2026-12-30",
- "multiple_vs_halving": 0.74,
+ "last_session": "2026-12-31",
+ "multiple_vs_halving": 0.78,
  "next_halving_estimate": "2028-04-20",
- "off_cycle_high": -0.6147,
+ "off_cycle_high": -0.5913,
  "phase": {
-  "label": "low window",
+  "label": "recovering",
   "low_window": [
    829,
    984
@@ -2317,23 +2317,23 @@
    465,
    606
   ],
-  "text": "inside the stretch where past cycles hit their lows"
+  "text": "after past lows, where earlier cycles were recovering toward the next halving"
  },
- "price": 48073.09,
+ "price": 50987.07,
  "price_at_halving": 64994.44,
  "same_stage_past": [
   {
    "halving": "2016-07-09",
-   "multiple_vs_halving": 6.28,
-   "off_cycle_high": -0.7904
+   "multiple_vs_halving": 6.19,
+   "off_cycle_high": -0.7933
   },
   {
    "halving": "2020-05-11",
-   "multiple_vs_halving": 2.64,
-   "off_cycle_high": -0.6644
+   "multiple_vs_halving": 2.65,
+   "off_cycle_high": -0.6629
   }
  ],
- "share_of_cycle": 0.6735,
+ "share_of_cycle": 0.6742,
  "source": "yfinance BTC-USD daily close (UTC)",
  "status": "ok"
 }
