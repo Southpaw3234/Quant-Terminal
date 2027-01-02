@@ -1160,7 +1160,7 @@
   "total_dollars": null
  },
  "falsifiers": [],
- "generated_at": "2027-01-01T03:52:44+00:00",
+ "generated_at": "2027-01-02T03:30:54+00:00",
  "is_not_a_recommendation": "This document reports distributions with n, concentration figures and ledger status. It contains no buy, sell, hold, rating, target or confidence, and nothing in it should be read as one.",
  "ledger": {
   "ok": true,
@@ -2007,184 +2007,6 @@
    ],
    "count": 37,
    "event_type": "form4_direction_not_observed"
-  },
-  {
-   "base_rates": [
-    {
-     "event_type": "form4_mixed",
-     "n": 0,
-     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
-     "sufficient": false
-    }
-   ],
-   "count": 1,
-   "event_type": "form4_mixed"
-  },
-  {
-   "base_rates": [
-    {
-     "event_type": "form4_other",
-     "n": 0,
-     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
-     "sufficient": false
-    }
-   ],
-   "count": 33,
-   "event_type": "form4_other"
-  },
-  {
-   "base_rates": [
-    {
-     "event_type": "form4_purchase",
-     "n": 0,
-     "reason": "insufficient history: no frozen outcome ledger exists for this event type",
-     "sufficient": false
-    }
-   ],
-   "count": 4,
-   "event_type": "form4_purchase"
-  },
-  {
-   "base_rates": [
-    {
-     "abnormal": {
-      "best": 4.927428,
-      "mean": -0.009189,
-      "median": -0.022227,
-      "min_n": 30,
-      "n": 2877,
-      "p05": -0.251842,
-      "p95": 0.253258,
-      "q25": -0.095796,
-      "q75": 0.055633,
-      "share_positive": 0.4129,
-      "sufficient": true,
-      "worst": -0.852951
-     },
-     "abnormal_median_range": {
-      "clusters": 36,
-      "hi": -0.014812,
-      "level": 0.9,
-      "lo": -0.030025,
-      "method": "median resampled by whole calendar month of the event",
-      "reps": 200
-     },
-     "basis": "described",
-     "condition": null,
-     "control": "SPY",
-     "event_type": "form4_sale",
-     "exits": {
-      "delisted": 7,
-      "ok": 2870
-     },
-     "horizon_bars": 21,
-     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
-     "ledger_event_type": "form4_sale",
-     "n_events": 2877,
-     "raw": {
-      "best": 4.932204,
-      "mean": 0.005329,
-      "median": -0.005723,
-      "min_n": 30,
-      "n": 2877,
-      "p05": -0.247991,
-      "p95": 0.280323,
-      "q25": -0.084611,
-      "q75": 0.074483,
-      "share_positive": 0.4692,
-      "sufficient": true,
-      "worst": -0.808895
-     },
-     "registry": {
-      "basis": "described",
-      "decided_at": "2026-11-26",
-      "definition": "a Form 4 filing whose non-derivative transaction codes include S (open-market sale) and not P -- OBSERVER's direction_of() == 'sale'. One event per ticker per filing date, however many insiders filed. Source: Finnhub insider-transactions, the 1095-day pull of run 33927199851.",
-      "described_type": "form4_sale",
-      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
-      "refused": false,
-      "verdict": null
-     },
-     "sample": {
-      "from": "2023-09-05",
-      "to": "2026-08-31"
-     },
-     "source": {
-      "path": "data/events/described/outcomes_form4_sale_21.csv",
-      "rows": 2877,
-      "sha256": "2e2ae0d44012a2548e4695fced9265efbd477bb9f3564fe0578c239e4c2096c5"
-     }
-    },
-    {
-     "abnormal": {
-      "best": 25.531771,
-      "mean": -0.028533,
-      "median": -0.064016,
-      "min_n": 30,
-      "n": 1940,
-      "p05": -0.465774,
-      "p95": 0.441936,
-      "q25": -0.195711,
-      "q75": 0.076163,
-      "share_positive": 0.3727,
-      "sufficient": true,
-      "worst": -0.988922
-     },
-     "abnormal_median_range": {
-      "clusters": 36,
-      "hi": -0.053428,
-      "level": 0.9,
-      "lo": -0.078934,
-      "method": "median resampled by whole calendar month of the event",
-      "reps": 200
-     },
-     "basis": "described",
-     "condition": null,
-     "control": "SPY",
-     "event_type": "form4_sale",
-     "exits": {
-      "delisted": 7,
-      "ok": 1933
-     },
-     "horizon_bars": 63,
-     "how_to_read": "What followed past events of this type — a description, not a forecast. This type was NEVER TESTED: the operator forfeited it to description on 2026-11-26, so there is no read, no verdict, and the figures say nothing about whether the difference from zero is real.",
-     "ledger_event_type": "form4_sale",
-     "n_events": 1940,
-     "raw": {
-      "best": 25.503268,
-      "mean": 0.020708,
-      "median": -0.011238,
-      "min_n": 30,
-      "n": 1940,
-      "p05": -0.421088,
-      "p95": 0.504156,
-      "q25": -0.147414,
-      "q75": 0.12405,
-      "share_positive": 0.4763,
-      "sufficient": true,
-      "worst": -0.983429
-     },
-     "registry": {
-      "basis": "described",
-      "decided_at": "2026-11-26",
-      "definition": "a Form 4 filing whose non-derivative transaction codes include S (open-market sale) and not P -- OBSERVER's direction_of() == 'sale'. One event per ticker per filing date, however many insiders filed. Source: Finnhub insider-transactions, the 1095-day pull of run 33927199851.",
-      "described_type": "form4_sale",
-      "reason": "described, never tested: forfeited to description, so no read and no verdict exist",
-      "refused": false,
-      "verdict": null
-     },
-     "sample": {
-      "from": "2023-09-05",
-      "to": "2026-08-25"
-     },
-     "source": {
-      "path": "data/events/described/outcomes_form4_sale_63.csv",
-      "rows": 1940,
-      "sha256": "96684e333c8f437d10e9fcb42aef92ecea142d9b0eeaf68b978969d543b481da"
-     }
-    }
-   ],
-   "count": 5,
-   "event_type": "form4_sale"
   }
  ],
  "risk_dollars": {
@@ -2427,7 +2249,7 @@
   "librarian": {
    "age_days": 0.0,
    "name": "librarian brief",
-   "stamp": "2027-01-01T03:50:18+00:00",
+   "stamp": "2027-01-02T03:28:40+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -2435,7 +2257,7 @@
   "observations": {
    "age_days": 0.0,
    "name": "observations",
-   "stamp": "2027-01-01T03:47:47+00:00",
+   "stamp": "2027-01-02T03:27:21+00:00",
    "status": "fresh",
    "usable": true,
    "why": "ok"
@@ -2493,7 +2315,7 @@
    }
   },
   "source": {
-   "age_days": 1.16,
+   "age_days": 2.15,
    "name": "prices",
    "stamp": "2026-12-31",
    "status": "fresh",

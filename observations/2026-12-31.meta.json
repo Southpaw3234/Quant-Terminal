@@ -1,19 +1,19 @@
 {
- "added_this_run": 65,
+ "added_this_run": 0,
  "cik_cache": 15872,
  "direction": {
   "capped": false,
   "clusters": 0,
   "duplicate_clusters_suppressed": 0,
   "failed": 0,
-  "filled": 43,
-  "finalized": 7,
-  "first_purchases": 1,
+  "filled": 0,
+  "finalized": 0,
+  "first_purchases": 0,
   "key": true,
-  "note": "Form 4 bodies are on www.sec.gov, which answers 403 to this client; direction comes from Finnhub by accession, which lags EDGAR by about two days — 106 still pending and rechecked on later runs, 7 marked final after 5 rechecks",
+  "note": "Form 4 bodies are on www.sec.gov, which answers 403 to this client; direction comes from Finnhub by accession, which lags EDGAR by about two days — 106 still pending and rechecked on later runs",
   "pending": 106,
-  "tickers_checked": 74,
-  "tickers_needed": 74
+  "tickers_checked": 59,
+  "tickers_needed": 59
  },
  "filing_day": "2026-12-31",
  "forms": [
@@ -23,7 +23,7 @@
   "10-K",
   "424B5"
  ],
- "generated_at": "2027-01-01T03:47:47+00:00",
+ "generated_at": "2027-01-02T03:27:21+00:00",
  "records": 65,
  "thesis_added": 0,
  "totals": {

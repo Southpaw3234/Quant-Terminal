@@ -1700,12 +1700,12 @@
    "complete_data": true,
    "current": true,
    "drop_peak_to_low": -0.6552,
-   "ends": "2027-01-02",
+   "ends": "2027-01-03",
    "halving": "2024-04-20",
    "low_after_peak": 43018.34,
    "low_date": "2026-12-05",
    "low_days_after": 959,
-   "n_days": 986,
+   "n_days": 987,
    "overlay": [
     [
      0,
@@ -2272,8 +2272,8 @@
      0.7585
     ],
     [
-     986,
-     0.7572
+     987,
+     0.727
     ]
    ],
    "peak": 124752.53,
@@ -2285,8 +2285,8 @@
   }
  ],
  "data_from": "2014-09-17",
- "days_since_halving": 986,
- "generated_at": "2027-01-01T03:50:34+00:00",
+ "days_since_halving": 987,
+ "generated_at": "2027-01-02T03:29:02+00:00",
  "halvings": [
   "2012-11-28",
   "2016-07-09",
@@ -2295,10 +2295,10 @@
  ],
  "how_to_read": "A pattern that has repeated a few times, not a law. Past cycles peaked and bottomed at similar distances after each halving; that is the whole basis of the 'four-year cycle'. It has never been tested here, the sample is three or four cycles, and Bitcoin has fallen 70-85% from past peaks. Nothing here says which way the price goes next.",
  "is_not_a_recommendation": true,
- "last_session": "2027-01-01",
- "multiple_vs_halving": 0.76,
+ "last_session": "2027-01-02",
+ "multiple_vs_halving": 0.73,
  "next_halving_estimate": "2028-04-20",
- "off_cycle_high": -0.6055,
+ "off_cycle_high": -0.6212,
  "phase": {
   "label": "recovering",
   "low_window": [
@@ -2319,21 +2319,21 @@
   ],
   "text": "after past lows, where earlier cycles were recovering toward the next halving"
  },
- "price": 49213.81,
+ "price": 47250.17,
  "price_at_halving": 64994.44,
  "same_stage_past": [
   {
    "halving": "2016-07-09",
-   "multiple_vs_halving": 6.18,
-   "off_cycle_high": -0.7936
+   "multiple_vs_halving": 6.2,
+   "off_cycle_high": -0.793
   },
   {
    "halving": "2020-05-11",
-   "multiple_vs_halving": 2.64,
-   "off_cycle_high": -0.6637
+   "multiple_vs_halving": 2.67,
+   "off_cycle_high": -0.6606
   }
  ],
- "share_of_cycle": 0.6749,
+ "share_of_cycle": 0.6756,
  "source": "yfinance BTC-USD daily close (UTC)",
  "status": "ok"
 }

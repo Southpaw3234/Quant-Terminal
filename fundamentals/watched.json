@@ -37530,7 +37530,7 @@
      -18.5,
      22.7
     ],
-    "fallback_reason": "272 sessions of history, fewer than the 1000 GJR-GARCH needs; 10% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "fallback_reason": "272 sessions of history, fewer than the 1000 GJR-GARCH needs; 9% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
     "loss_1d_99_pct": -6.14,
     "model": "EWMA",
     "n": 272,
@@ -73295,7 +73295,7 @@
      -7.0,
      7.5
     ],
-    "fallback_reason": "272 sessions of history, fewer than the 1000 GJR-GARCH needs; 7% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
+    "fallback_reason": "272 sessions of history, fewer than the 1000 GJR-GARCH needs; 8% of sessions had no price change — the stock trades too thinly for GARCH (limit 6%)",
     "loss_1d_99_pct": -2.08,
     "model": "EWMA",
     "n": 272,
@@ -139962,7 +139962,7 @@
    "shares_class_shared": false
   }
  },
- "generated_at": "2027-01-01T03:51:04+00:00",
+ "generated_at": "2027-01-02T03:29:26+00:00",
  "is_not_a_recommendation": true,
  "last_session": "2026-12-31",
  "missing_prices": [],
